@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dust sensor detective</title>
+<meta name="description" content="Walk a building site at dusk, watch real dust readings from Pune, and work out which sensor is lying.">
+<style>
+:root{--paper:#f8f4ea;--ink:#1d2126;--soft:#5d6570;--line:#d9d2c1;--hot:#b83a06;--cool:#0b6377;--ok:#2f7d32}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#20242b;color:var(--ink);font:16px/1.45 "Segoe UI",system-ui,sans-serif}
+[hidden]{display:none!important}
+canvas#gl{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0;cursor:grab}canvas#gl:active{cursor:grabbing}
+button,select{font:inherit;color:inherit}
+button{border:1.5px solid var(--ink);background:none;border-radius:4px;padding:8px 14px;cursor:pointer;font-weight:600}
+button:hover{background:#1d212614}button.go{background:var(--ink);color:var(--paper)}button.go:hover{background:#3a4149}
+:focus-visible{outline:3px solid #f5a300;outline-offset:2px}
+header{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;gap:18px;align-items:center;justify-content:space-between;padding:12px 18px;pointer-events:none}
+header>*{pointer-events:auto}.brand{font-weight:700;color:#fff;text-shadow:0 1px 6px #000a}
+nav{display:flex;background:var(--paper);border-radius:6px;overflow:hidden;box-shadow:0 4px 18px #0006}
+nav button{border:0;border-radius:0;padding:10px 15px;border-bottom:4px solid transparent}nav button[aria-current=true]{border-bottom-color:#f5a300;background:#efe8d6}
+.pad{position:fixed;z-index:4;background:var(--paper);border-radius:6px;box-shadow:0 10px 34px #0007;padding:18px 20px}
+.pad:before{content:"";position:absolute;left:0;right:0;top:0;height:7px;border-radius:6px 6px 0 0;background:repeating-linear-gradient(135deg,#f5a300 0 12px,#1d2126 12px 24px)}
+h1{font-size:30px;line-height:1.15;margin:8px 0 10px;text-wrap:balance}h2{font-size:20px;margin:6px 0 6px}h3{font-size:16px;margin:18px 0 6px}p{margin:0 0 12px}
+.soft{color:var(--soft)}.num{font-variant-numeric:tabular-nums}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#intro{left:50%;top:50%;transform:translate(-50%,-50%);width:min(500px,92vw)}
+#story{left:18px;bottom:92px;width:330px}
+#meter{right:18px;top:74px;width:250px}#meter .big{font-size:42px;font-weight:700;line-height:1.05}
+#bar{left:18px;right:18px;bottom:16px;padding:14px 16px 10px;display:flex;gap:14px;align-items:center}
+#rail{flex:1;position:relative;height:36px}#rail svg{position:absolute;inset:0;width:100%;height:100%}#scrub{position:absolute;inset:0;width:100%;height:36px;margin:0;opacity:.001;cursor:ew-resize}
+#head{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--hot);pointer-events:none}#rail:focus-within{outline:3px solid #f5a300}
+#clock{min-width:150px;font-weight:700}
+.sheet{position:fixed;z-index:4;top:70px;right:18px;bottom:18px;width:min(760px,calc(100vw - 36px));background:var(--paper);border-radius:6px;overflow:auto;padding:22px 24px;box-shadow:0 10px 34px #0007}
+.tag{position:fixed;z-index:2;transform:translate(-50%,-100%);left:0;top:0;background:#14171bd9;color:#fff;border:0;border-radius:4px;padding:4px 9px;font-size:13px;font-weight:600;white-space:nowrap;will-change:transform}
+.tag:hover{background:#000}.tag b{font-size:15px;margin-left:6px}
+.six{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:12px 0}
+.six button{padding:8px 10px;text-align:left;border:1.5px solid var(--line);background:#fffdf7}.six button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.six button.liar{border-color:var(--hot);box-shadow:inset 0 0 0 1.5px var(--hot)}.six svg{width:100%;height:74px;display:block}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.kinds button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:600}td.r,th.r{text-align:right}
+label.s{display:grid;grid-template-columns:1fr auto;gap:0 10px;margin:14px 0}label.s input{grid-column:1/-1;width:100%;accent-color:var(--ink);height:26px}
+select{border:1.5px solid var(--ink);border-radius:4px;background:#fffdf7;padding:7px 9px}
+.hbar{height:16px;background:var(--cool);border-radius:2px;min-width:2px}.track{background:#e8e1cf;border-radius:2px}
+.key{display:inline-block;width:18px;height:4px;vertical-align:middle;margin-right:6px;border-radius:2px}
+.scroll{overflow-x:auto}#lb td:last-child{min-width:190px}#story:not([hidden])~#pads{display:none!important}
+#pads{position:fixed;z-index:3;right:18px;bottom:104px;display:none;gap:6px;grid-template-columns:repeat(3,52px)}#pads button{height:48px;padding:0;background:#f8f4eaE6}
+@media(pointer:coarse){#pads.on{display:grid}}
+@media(max-width:1000px) and (min-width:721px){.brand{display:none}header{justify-content:center}}
+@media(max-width:720px){.brand{display:none}header{padding:8px}nav{width:100%}nav button{flex:1;padding:8px 3px;font-size:14px;line-height:1.2}
+#meter{top:66px;right:8px;width:168px;padding:14px 12px 10px}#meter .big{font-size:30px}#meter p{font-size:14px;margin-bottom:4px}
+#story{left:8px;right:8px;width:auto;bottom:88px;padding:16px}#bar{left:8px;right:8px;bottom:8px;gap:8px;padding:12px 10px 8px}#clock{min-width:88px;font-size:14px}
+.sheet{top:62px;left:8px;right:8px;bottom:8px;width:auto;padding:18px 14px}h1{font-size:25px}#pads{right:8px;bottom:300px}.tag{font-size:12px;padding:3px 6px}.opt{display:none}}
+</style></head><body>
+<canvas id="gl" tabindex="0" aria-label="A 3D building site with fourteen dust sensors. Arrow keys walk and turn. Drag to look around."></canvas>
+<div id="tags"></div>
+<header><div class="brand">Dust sensor detective</div>
+<nav aria-label="Pages"><button data-m="walk">Walk</button><button data-m="liar">Find the liar</button><button data-m="clock">Fix the clock</button><button data-m="bench">Test bench</button><button data-m="log">Issue log</button></nav></header>
+<section class="pad" id="intro"><h1>One of these sensors is lying</h1>
+<p>Building sites raise dust, and sensors watch it. But sensors freeze, drift and fall silent. This site replays real 2026 readings from 14 official stations in Pune, faults included.</p>
+<div class="row"><button class="go" id="start">Start walking</button><button id="toGame">Find the liar</button></div>
+<p class="soft" style="margin:14px 0 0">The site is imaginary. The readings are real.</p></section>
+<section class="pad" id="story" hidden aria-live="polite"><h2 id="sName"></h2><p id="sText"></p><div class="row"><button class="go" id="next">Next</button><button id="roam">Walk freely</button></div></section>
+<section class="pad num" id="meter" hidden><p id="mName" style="font-weight:700"></p><div class="big" id="mBig"></div><p class="soft" id="mSub"></p><p id="mMore" class="opt"></p></section>
+<section class="pad" id="bar" hidden><button id="play">Pause</button><div id="clock" class="num"></div><div id="rail"><svg id="spark" preserveAspectRatio="none" viewBox="0 0 1000 36" aria-hidden="true"></svg><div id="head"></div><input id="scrub" type="range" min="0" step="1" aria-label="Time"></div></section>
+<div id="pads"><span></span><button data-k="ArrowUp" aria-label="Walk forward">▲</button><span></span><button data-k="ArrowLeft" aria-label="Turn left">◀</button><button data-k="ArrowDown" aria-label="Walk back">▼</button><button data-k="ArrowRight" aria-label="Turn right">▶</button></div>
+<section class="sheet" id="sheet" hidden></section>
+<script>
+"use strict";
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s),calm=matchMedia("(prefers-reduced-motion: reduce)").matches,esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const open_=(t,k)=>{let v=0;return t.split(",").map(p=>p==="_"?null:(v+=+p,k===1?v:v/k))};
+const median=a=>{const b=a.filter(v=>v!==null&&v===v).sort((x,y)=>x-y),n=b.length;return n?(n%2?b[n>>1]:(b[n/2-1]+b[n/2])/2):NaN};
+const R=D.replay.stations.map(s=>({name:s.name,city:s.city,pm10:open_(s.pm10,1),pm25:open_(s.pm25,1),temp:open_(s.temp,1),sun:open_(s.sun,1)})),N=R[0].pm10.length;
+const T0=Date.parse(D.replay.start+"T00:00Z"),STEP=D.replay.minutes*6e4,MID=Array.from({length:N},(_,i)=>median(R.map(s=>s.pm10[i])));
+const say=ms=>new Date(ms).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"UTC"});
+const NAME={stuck:"Stuck on one value",spike:"Single spike",drift:"Slow drift",clock:"Clock off by 5.5 hours",swapped:"PM2.5 and PM10 swapped"},KINDS=Object.keys(NAME);
+
+/* ---------- the checks: the same rules as checks.py ---------- */
+const DAY=96,SHIFT=22,ln=Math.log;
+function runs(on,least){const o=[];let a=-1;for(let i=0;i<=on.length;i++){if(i<on.length&&on[i]){if(a<0)a=i}else if(a>=0){if(i-a>=least)o.push([a,i]);a=-1}}return o}
+const stuck=(x,n)=>runs(x.map((v,i)=>i>0&&v!==null&&v===x[i-1]),n-1).map(([a,b])=>[a-1,b]);
+const swapped=(x,y)=>runs(x.map((v,i)=>v!==null&&y[i]!==null&&y[i]>v),2);
+function spike(x,k){const o=[];for(let i=1;i<x.length-1;i++){if(x[i]===null||x[i-1]===null||x[i+1]===null)continue;const s=Math.max(x[i-1],x[i+1]);if(x[i]>k*s&&x[i]-s>50)o.push([i,i+1])}return o}
+const gapOf=(x,p)=>x.map((v,i)=>{if(v===null||p[i]===null)return null;const g=ln(v/p[i]);return Number.isFinite(g)?g:null});
+function driftScores(x,p,usual){const g=gapOf(x,p),o=[];for(let e=DAY;e<=x.length;e+=4){const d=g.slice(e-DAY,e).filter(v=>v!==null);o.push([e,d.length>=DAY/2?Math.abs(median(d)-usual):NaN])}return o}
+const drift=(x,p,usual,k)=>{const s=driftScores(x,p,usual);return runs(s.map(v=>v[1]>ln(k)),3).map(([a,b])=>[s[a][0]-DAY,s[b-1][0]])};
+function match(a,b,da,db){let n=0,sa=0,sb=0;const m=a.length-Math.max(da,db),A=[],B=[];for(let i=0;i<m;i++){const u=a[i+da],v=b[i+db];if(u===null||v===null)continue;A.push(u);B.push(v);sa+=u;sb+=v;n++}if(n<DAY)return NaN;sa/=n;sb/=n;let ab=0,aa=0,bb=0;for(let i=0;i<n;i++){const u=A[i]-sa,v=B[i]-sb;ab+=u*v;aa+=u*u;bb+=v*v}return aa*bb>0?ab/Math.sqrt(aa*bb):NaN}
+function clockScore(x,p){const L=t=>t.map(v=>v!==null&&v>0?ln(v):null),a=L(x),b=L(p),now=match(a,b,0,0),c=[match(a,b,SHIFT,0),match(a,b,0,SHIFT)].filter(v=>v===v);if(!c.length||now!==now)return 0;const best=Math.max(...c);return best>.5?best-now:0}
+const check=(w,s)=>({swapped:swapped(w.pm10,w.pm25),stuck:stuck(w.pm10,s.stuck),spike:spike(w.pm10,s.spike),clock:clockScore(w.pm10,w.peers)>s.clock?[[0,w.pm10.length]]:[],drift:drift(w.pm10,w.peers,w.usual,s.drift)});
+const SC=D.scenes.map(s=>({...s,posts:s.posts.map(q=>({name:q.name,usual:q.usual,pm10:open_(q.pm10,100),pm25:open_(q.pm25,100),peers:open_(q.peers,100)}))}));
+const hits=(spans,s)=>spans.some(([a,b])=>a<s.b&&b>s.a);
+
+/* ---------- the sun ---------- */
+function sunAt(utcMs){const d=new Date(utcMs),doy=Math.floor((utcMs-Date.UTC(d.getUTCFullYear(),0,0))/864e5),b=2*Math.PI*(doy-81)/364,late=(9.87*Math.sin(2*b)-7.53*Math.cos(b)-1.5*Math.sin(b))/60,tilt=.40928*Math.sin(b),h=(d.getUTCHours()+d.getUTCMinutes()/60+d.getUTCSeconds()/3600+73.86/15+late-12)*Math.PI/12,la=.32323;
+const y=Math.sin(la)*Math.sin(tilt)+Math.cos(la)*Math.cos(tilt)*Math.cos(h),e=-Math.cos(tilt)*Math.sin(h),n=Math.cos(la)*Math.sin(tilt)-Math.sin(la)*Math.cos(tilt)*Math.cos(h);return[-e*.8+n*.35,y,-n*.6-Math.abs(e)*.55]}
+const norm=v=>{const l=Math.hypot(...v)||1;return v.map(x=>x/l)};
+
+/* ---------- state ---------- */
+const POST=[[-19,13],[-12,17],[-4,12],[4.5,15],[12,18],[21,12],[-25,1],[-15,3],[14.5,4],[26,0],[-22,-13],[-11,-27],[12,-28],[25,-15]];
+const S={mode:"intro",i:D.stops[0].i,play:false,at:null,stop:0,sky:null,eye:[0,1.75,29],yaw:0,pitch:.05,fly:null,keys:new Set,t:0,ring:null};
+const goTo=(k,still)=>{const[x,z]=POST[k],d=Math.hypot(x,z-6)||1;let ex=x-(x)/d*-3.6,ez=z+3.4;if(z<-5){ex=x+(x<0?-3:3);ez=z+3}const yaw=Math.atan2(x-ex,-(z-ez))+(innerWidth>900?.12:0);S.at=k;const to={eye:[ex,1.75,ez],yaw,pitch:innerWidth<=720?-.16:.02};if(still||calm){S.eye=to.eye;S.yaw=yaw;S.pitch=to.pitch;S.fly=null}else{let dy=(yaw-S.yaw)%(2*Math.PI);if(dy>Math.PI)dy-=2*Math.PI;if(dy<-Math.PI)dy+=2*Math.PI;S.fly={from:{eye:[...S.eye],yaw:S.yaw,pitch:S.pitch},to,dy,k:0}}};
+
+/* ---------- WebGL ---------- */
+const gl=$("#gl").getContext("webgl2",{antialias:true,stencil:true,powerPreference:"high-performance"});
+let draw=()=>{},project=()=>null;
+if(gl){
+const V=[],box=(x,y,z,w,h,d,c,e=0,r=0)=>{const C=Math.cos(r),Z=Math.sin(r),q=(a,b,k)=>[x+a*C+k*Z,y+b,z-a*Z+k*C];w/=2;h/=2;d/=2;
+for(const[n,u,v]of[[[1,0,0],[0,1,0],[0,0,1]],[[-1,0,0],[0,0,1],[0,1,0]],[[0,1,0],[0,0,1],[1,0,0]],[[0,-1,0],[1,0,0],[0,0,1]],[[0,0,1],[1,0,0],[0,1,0]],[[0,0,-1],[0,1,0],[1,0,0]]]){const m=[n[0]*C+n[2]*Z,n[1],-n[0]*Z+n[2]*C],P=(s,t)=>q((n[0]+u[0]*s+v[0]*t)*w,(n[1]+u[1]*s+v[1]*t)*h,(n[2]+u[2]*s+v[2]*t)*d);
+for(const[s,t]of[[-1,-1],[1,-1],[1,1],[-1,-1],[1,1],[-1,1]])OUT.push(...P(s,t),...m,...c,e)}};
+let OUT=V;
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const beam=(a,b,t,c)=>{const f=norm([b[0]-a[0],b[1]-a[1],b[2]-a[2]]),s=norm(cross(f,Math.abs(f[1])>.9?[1,0,0]:[0,1,0])),u=cross(s,f),k=[[1,1],[-1,1],[-1,-1],[1,-1]];
+for(let i=0;i<4;i++){const p=k[i],q=k[(i+1)%4],n=norm([0,1,2].map(j=>s[j]*(p[0]+q[0])+u[j]*(p[1]+q[1]))),P=(o,w)=>[0,1,2].map(j=>o[j]+(s[j]*w[0]+u[j]*w[1])*t/2);for(const v of[P(a,p),P(b,p),P(b,q),P(a,p),P(b,q),P(a,q)])OUT.push(...v,...n,...c,0)}};
+const cone=(x,z,r,h,c)=>{for(let i=0;i<14;i++){const a=i/14*6.2832,b=(i+1)/14*6.2832,ra=r*(1+.12*Math.sin(i*5.1)),rb=r*(1+.12*Math.sin((i+1)%14*5.1)),m=(a+b)/2,n=norm([Math.cos(m)*h,r,Math.sin(m)*h]);OUT.push(x,h,z,...n,...c,0,x+Math.cos(b)*rb,0,z+Math.sin(b)*rb,...n,...c,0,x+Math.cos(a)*ra,0,z+Math.sin(a)*ra,...n,...c,0)}};
+const tube=(a,b,ra,rb,c)=>{const f=norm([b[0]-a[0],b[1]-a[1],b[2]-a[2]]),s=norm(cross(f,Math.abs(f[1])>.9?[1,0,0]:[0,1,0])),u=cross(s,f),P=(o,r,k)=>[0,1,2].map(j=>o[j]+(s[j]*Math.cos(k)+u[j]*Math.sin(k))*r);for(let i=0;i<16;i++){const p=i/16*6.2832,q=(i+1)/16*6.2832,m=(p+q)/2,n=[0,1,2].map(j=>s[j]*Math.cos(m)+u[j]*Math.sin(m));for(const v of[P(a,ra,p),P(b,rb,p),P(b,rb,q),P(a,ra,p),P(b,rb,q),P(a,ra,q)])OUT.push(...v,...n,...c,0);OUT.push(...b,...f,...c,0,...P(b,rb,p),...f,...c,0,...P(b,rb,q),...f,...c,0)}};
+const con=[.55,.53,.5],conD=[.43,.41,.39],rust=[.5,.24,.12],yel=[.95,.62,.04],dark=[.12,.13,.15],wood=[.55,.38,.2],blue=[.1,.32,.5],red=[.72,.13,.08];
+/* the unfinished tower */
+for(let f=0;f<6;f++){const y=f*3.5;if(f)box(0,y,-12,18,.35,14,con);if(f<5)for(const x of[-8,-2.7,2.7,8])for(const z of[-18,-12,-6])box(x,y+1.75,z,.6,3.4,.6,conD);
+if(f<3)for(const[x,w]of[[-5.3,4.7],[5.3,4.7]])box(x,y+1.1,-18.2,w,1.9,.2,[.6,.32,.2]);if(f===1||f===2)box(-8.2,y+1.6,-12,.2,2.9,11,[.6,.32,.2])}
+for(const x of[-8,-2.7,2.7,8])for(const z of[-18,-12,-6])for(const[a,b]of[[-.2,-.2],[.2,-.2],[-.2,.2],[.2,.2]])box(x+a,18.6,z+b,.06,2.4,.06,rust);
+for(let k=0;k<=9;k++){beam([-9+k*2,0,-4.2],[-9+k*2,16,-4.2],.09,[.6,.62,.65]);if(k<9)beam([-9+k*2,(k%4)*3.5,-4.2],[-7+k*2,(k%4)*3.5+3.5,-4.2],.07,[.6,.62,.65])}
+for(let y=1;y<5;y++){beam([-9,y*3.5-.2,-4.2],[9,y*3.5-.2,-4.2],.09,[.6,.62,.65]);box(0,y*3.5-.3,-4.6,18,.07,.8,wood)}
+box(4.5,8.6,-4.05,8,5.6,.04,[.09,.34,.24]);box(-6,12.4,-4.05,5,4.6,.04,[.09,.34,.24]);
+/* crane mast */
+const CX=15.5,CZ=-10,CH=36;for(const[a,b]of[[-1,-1],[1,-1],[1,1],[-1,1]])beam([CX+a*.8,0,CZ+b*.8],[CX+a*.8,CH,CZ+b*.8],.2,yel);
+for(let y=0;y<CH;y+=2)for(const[a,b,c,d]of[[-1,-1,1,-1],[1,-1,1,1],[1,1,-1,1],[-1,1,-1,-1]]){beam([CX+a*.8,y,CZ+b*.8],[CX+c*.8,y+2,CZ+d*.8],.08,yel);beam([CX+a*.8,y,CZ+b*.8],[CX+c*.8,y,CZ+d*.8],.08,yel)}box(CX,.4,CZ,4.4,.8,4.4,con);
+/* piles, bricks, pipes, hut, fence */
+cone(-17,-3,4.2,2.9,[.66,.52,.33]);cone(-21,-6,3,2,[.45,.43,.42]);cone(18.5,-1,2.7,1.8,[.66,.52,.33]);
+for(let a=0;a<3;a++)for(let b=0;b<4-a;b++)tube([-9+b*1.05+a*.52,.5+a*.9,5],[-9+b*1.05+a*.52,.5+a*.9,9.5],.5,.5,[.62,.61,.58]);
+for(let k=0;k<4;k++)for(let y=0;y<3;y++)box(9.2+k*1.5,.35+y*.62,7.6,1.3,.55,.9,[.62+.04*((k+y)%2),.27,.16]);
+box(-28,1.5,12,7,2.9,3,blue,0,.5);box(-28,3.05,12,7.4,.18,3.4,[.7,.7,.72],0,.5);
+for(let k=0;k<44;k++){const x=-44+k*2.05;box(x,1.25,-38,1.95,2.5,.08,k%2?[.15,.38,.52]:[.18,.43,.58]);for(const q of[-44,44])box(q,1.25,-38+k*1.9,.08,2.5,1.8,k%2?[.15,.38,.52]:[.18,.43,.58])}
+/* concrete mixer lorry */
+const mx=8,mz=22.5;box(mx,1,mz,6.4,.35,2,dark);box(mx-3.4,1.75,mz,1.8,2,2.1,[.86,.84,.8]);box(mx-4.32,2.1,mz,.06,.8,1.7,[.1,.16,.2]);tube([mx-1.8,2.3,mz],[mx+.4,2.55,mz],.8,1.35,[.87,.3,.1]);tube([mx+.4,2.55,mz],[mx+3,3.2,mz],1.35,.55,[.95,.93,.88]);for(const x of[-3.3,.8,2.2])for(const z of[-1,1])tube([mx+x,.55,mz+z*.8],[mx+x,.55,mz+z*1.15],.55,.55,[.07,.07,.08]);
+/* digger body */
+const dx=-8.5,dz=-.5;box(dx,.45,dz-1,3.6,.8,.6,dark);box(dx,.45,dz+1,3.6,.8,.6,dark);box(dx-.3,1.6,dz,3,1.3,2.2,yel);box(dx+.4,2.7,dz+.5,1.3,1.3,1,[.13,.2,.24]);box(dx+.4,3.4,dz+.5,1.4,.12,1.1,yel);
+/* floodlights */
+const LAMPS=[[-30,14],[30,15],[-30,-30],[31,-30]];for(const[x,z]of LAMPS){box(x,4.5,z,.2,9,.2,[.5,.52,.55]);box(x,9.1,z,1.8,.7,.3,[.9,.9,.85],0,Math.atan2(-x,-z))}
+/* city */
+let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;for(let k=0;k<90;k++){const a=rnd()*6.283,r=75+rnd()*95,h=8+rnd()*rnd()*52,w=9+rnd()*11;box(Math.cos(a)*r,h/2,Math.sin(a)*r,w,h,9+rnd()*9,[.36+rnd()*.12,.33+rnd()*.1,.32+rnd()*.08],-1,rnd()*3)}
+/* posts */
+const SENS=V.length/10;POST.forEach(([x,z])=>{box(x,1.05,z,.09,2.1,.09,[.75,.77,.8]);box(x,.05,z,.5,.1,.5,con);box(x,1.75,z+.1,.5,.62,.26,[.95,.94,.9]);box(x,1.86,z+.24,.36,.2,.02,[.08,.2,.18]);box(x,2.24,z-.05,.72,.05,.46,[.07,.12,.25]);tube([x,1.42,z+.1],[x,1.3,z+.1],.09,.14,[.3,.3,.32])});
+/* moving parts: around their own origin */
+const J=[];OUT=J;const Jb=(a,b,t,c)=>beam(a,b,t,c);for(const[y,z]of[[0,-.6],[0,.6],[1.3,0]])Jb([-10,y,z],[27,y*(1),z],.13,yel);for(let x=-10;x<27;x+=1.5){Jb([x,0,-.6],[x+.75,1.3,0],.06,yel);Jb([x+.75,1.3,0],[x+1.5,0,.6],.06,yel);Jb([x,0,-.6],[x,0,.6],.06,yel)}box(-8.8,-.6,0,2.6,2,1.6,con);box(1.1,-1.2,1,1.5,1.8,1.4,[.9,.88,.82]);box(1.9,-1,1,.05,1,1.2,[.1,.2,.25]);Jb([0,0,0],[0,5.5,0],.3,yel);Jb([0,5.5,0],[20,1.3,0],.05,dark);Jb([0,5.5,0],[-9,1.3,0],.05,dark);
+const H=[];OUT=H;Jb([0,0,0],[0,-17,0],.05,dark);box(0,-17.3,0,.5,.7,.5,red);for(const a of[-1.4,1.4])Jb([0,-17.6,0],[a,-19.6,0],.04,dark);for(let k=0;k<4;k++)box(0,-19.8-k*.16,0,3.6,.13,1.2,k%2?wood:[.62,.44,.25]);
+const A=[];OUT=A;Jb([0,0,0],[3.2,2.6,0],.42,yel);Jb([3.2,2.6,0],[5.2,.7,0],.32,yel);box(5.3,.35,0,.9,.9,1.1,dark,0,0);
+const G=[];OUT=G;for(let a=-9;a<9;a++)for(let b=-9;b<9;b++){const k=t=>Math.sign(t)*Math.pow(Math.abs(t)/9,1.8)*260,[x,X,z,Z]=[k(a),k(a+1),k(b),k(b+1)];for(const[p,q]of[[x,z],[X,Z],[X,z],[x,z],[x,Z],[X,Z]])G.push(p,0,q,0,1,0,.47,.38,.28,-2)}
+const SKY=`vec3 mixSky(vec3 d,vec3 s,float murk){float day=smoothstep(-.12,.25,s.y),low=exp(-pow((s.y-.02)*5.5,2.));float up=clamp(d.y,0.,1.);
+vec3 top=mix(vec3(.015,.025,.065),vec3(.17,.38,.68),day),hor=mix(vec3(.05,.055,.1),vec3(.74,.78,.78),day);float to=max(dot(normalize(d+vec3(0.,.001,0.)),normalize(s)),0.);
+hor=mix(hor,vec3(1.,.42,.16),low*(.35+.6*pow(to,2.5)));top=mix(top,vec3(.26,.16,.38),low*.65);vec3 c=mix(hor,top,pow(up,.52));c+=vec3(1.,.62,.3)*pow(to,24.)*low*.5;
+vec3 smog=mix(vec3(.2,.135,.095),vec3(.67,.57,.43),day);smog=mix(smog,vec3(.78,.4,.2),low*.45);return mix(c,smog,murk*(1.-.62*up));}`;
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,"#version 300 es\nprecision highp float;\n"+s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(o)+s.slice(0,80));return o};
+const prog=(v,f)=>{const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,v));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,f));gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));const u={};for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){const n=gl.getActiveUniform(p,i).name;u[n.replace("[0]","")]=gl.getUniformLocation(p,n)}return{p,u}};
+const pSky=prog(`out vec2 q;void main(){q=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);gl_Position=vec4(q,.9999,1.);}`,`in vec2 q;out vec4 o;uniform vec3 R,U,F,s;uniform vec2 a;uniform float murk;${SKY}
+float hash(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5);}
+void main(){vec3 d=normalize(F+R*q.x*a.x+U*q.y*a.y);vec3 c=mixSky(d,s,murk);vec3 n=normalize(s);float t=dot(d,n);c+=vec3(1.,.86,.6)*smoothstep(.9993,.9996,t)*(1.-murk*.7)*step(-.05,s.y);
+float night=1.-smoothstep(-.15,.02,s.y);if(d.y>0.){vec2 g=d.xz/(d.y+.35)*70.;float h=hash(floor(g));c+=step(.985,h)*night*(1.-murk)*(1.-smoothstep(.1,.32,length(fract(g)-.5)))*.8;vec3 m=normalize(vec3(-.35,.45,-.8));c+=vec3(.85,.88,.95)*smoothstep(.9991,.9994,dot(d,m))*night*(1.-murk*.75);}
+o=vec4(c,1.);}`);
+const pMesh=prog(`layout(location=0)in vec3 p;layout(location=1)in vec3 n;layout(location=2)in vec3 c;layout(location=3)in float e;uniform mat4 VP,M;uniform vec3 s;uniform float shade;out vec3 w,N,C;out float E;
+void main(){vec4 q=M*vec4(p,1.);if(shade>.5){vec3 l=normalize(vec3(s.x,max(s.y,.16),s.z));q.xz-=l.xz/l.y*q.y;q.y=.02;}w=q.xyz;N=mat3(M)*n;C=c;E=e;gl_Position=VP*q;}`,`in vec3 w,N,C;in float E;out vec4 o;uniform vec3 s,eye;uniform float shade,murk,t;uniform vec2 lamp[4];${SKY}
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5);}float nz(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
+void main(){float day=smoothstep(-.12,.25,s.y),dist=length(w-eye);if(shade>.5){o=vec4(.03,.03,.06,.42*smoothstep(.0,.2,s.y)*exp(-dist*.012));return;}
+vec3 n=normalize(N),base=C;if(E<-1.5){float a=nz(w.xz*.22),b=nz(w.xz*1.7),g=nz(w.xz*9.);base*=.72+.32*a+.2*b+.14*g;float track=smoothstep(.16,.02,abs(abs(w.x-2.-sin(w.z*.08)*3.)-1.1));base*=1.-.3*track*(.6+.4*sin(w.z*9.));}else if(E>-.5)base*=.88+.2*nz(w.xy*2.+w.zz*2.3);
+vec3 l=normalize(vec3(s.x,max(s.y,.05),s.z));float sunny=smoothstep(-.03,.16,s.y)*(1.-murk*.5);vec3 warm=mix(vec3(1.35,.62,.3),vec3(1.12,1.04,.92),smoothstep(.02,.4,s.y));
+vec3 amb=mix(vec3(.085,.1,.17),vec3(.4,.46,.55),day)*(.72+.28*n.y);vec3 col=base*(amb+warm*max(dot(n,l),0.)*sunny);
+float night=1.-smoothstep(-.06,.12,s.y);for(int i=0;i<4;i++){vec3 L=vec3(lamp[i].x,9.,lamp[i].y)-w;float r=length(L);col+=base*vec3(1.,.86,.62)*night*max(dot(n,L/r),0.)*230./(60.+r*r);}
+if(E<-.5&&E>-1.5){vec2 g=vec2((abs(n.x)>.5?w.z:w.x)*.55,w.y*.42);float on=step(.52,hash(floor(g)+floor(w.xz*.02)));vec2 f=fract(g);float win=step(.22,f.x)*step(f.x,.78)*step(.25,f.y)*step(f.y,.75)*step(abs(n.y),.5);col=mix(col,col*.6,win*.5);col+=vec3(1.,.72,.36)*win*on*night*.75;}
+vec3 d=normalize(w-eye);vec3 fog=mixSky(vec3(d.x,max(d.y,.0),d.z),s,murk);float k=1.-exp(-dist*(.0035+.042*murk)*exp(-max(w.y,0.)*.012));o=vec4(mix(col,fog,k),1.);}`);
+const pDust=prog(`layout(location=0)in vec2 b;layout(location=1)in vec4 r;layout(location=2)in float k;uniform mat4 VP;uniform float t,level[15],px;uniform vec3 eye;out float a;out float g;
+void main(){float L=level[int(k)];a=0.;gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=1.;g=r.x;if(r.w>L)return;float life=fract(r.z+t*(.018+.02*r.x));vec3 p;if(k>13.5){p=vec3((r.x-.5)*44.,r.y*7.,(fract(r.z*7.3)-.5)*44.);p.x+=t*.7;p.xz=mod(p.xz-eye.xz+22.,44.)-22.+eye.xz;life=.5;}
+else{float q=r.x*6.283+t*.12*(r.y-.3),R=.5+sqrt(r.y)*4.6*(.5+life);p=vec3(b.x+cos(q)*R+life*4.-2.,.15+life*(1.+3.6*r.w)+.35*sin(t*.6+r.x*20.),b.y+sin(q)*R*.8);}
+vec4 c=VP*vec4(p,1.);float d=c.w;gl_Position=c;gl_PointSize=clamp(px*(.05+.13*r.x)/d,1.2,px*.12);a=sin(life*3.1416)*smoothstep(.5,2.2,d)*(k>13.5?.34:.5);}`,`in float a,g;out vec4 o;uniform vec3 tint;void main(){float r=length(gl_PointCoord-.5)*2.;float m=smoothstep(1.,.1,r)*a;if(m<.01)discard;o=vec4(tint*(.8+.4*g),m);}`);
+const pGlow=prog(`layout(location=0)in vec3 p;layout(location=1)in vec4 c;layout(location=2)in float z;uniform mat4 VP;uniform float px;out vec4 C;void main(){gl_Position=VP*vec4(p,1.);gl_PointSize=clamp(px*z/gl_Position.w,2.,px*.6);C=c;}`,`in vec4 C;out vec4 o;void main(){float r=length(gl_PointCoord-.5)*2.;float m=pow(max(1.-r,0.),2.2)+smoothstep(.22,.12,r)*.8;o=vec4(C.rgb*C.a*m,1.);}`);
+const vao=(arr,parts,dyn)=>{const v=gl.createVertexArray(),b=gl.createBuffer(),st=parts.reduce((x,y)=>x+y,0);gl.bindVertexArray(v);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,arr,dyn?gl.DYNAMIC_DRAW:gl.STATIC_DRAW);let o=0;parts.forEach((n,i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,st*4,o*4);o+=n});return{v,b,n:arr.length/st}};
+const m3=a=>vao(new Float32Array(a),[3,3,3,1]),mS=m3(V),mG=m3(G),mJ=m3(J),mH=m3(H),mA=m3(A),none=gl.createVertexArray();
+const small=innerWidth<720,per=small?420:950,du=[];POST.forEach(([x,z],k)=>{for(let i=0;i<per;i++)du.push(x,z,rnd(),rnd(),rnd(),(i+.5)/per,k)});for(let i=0;i<(small?900:2600);i++)du.push(0,0,rnd(),rnd(),rnd(),rnd(),14);const mD=vao(new Float32Array(du),[2,4,1]);
+const GL_N=1200,gb=new Float32Array(GL_N*8),mW=vao(gb,[3,4,1],true);
+const I4=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]),mul=(a,b)=>{const o=new Float32Array(16);for(let c=0;c<4;c++)for(let r=0;r<4;r++)o[c*4+r]=a[r]*b[c*4]+a[4+r]*b[c*4+1]+a[8+r]*b[c*4+2]+a[12+r]*b[c*4+3];return o};
+const place=(x,y,z,yaw=0,roll=0)=>{const C=Math.cos(yaw),s=Math.sin(yaw),c=Math.cos(roll),q=Math.sin(roll);return new Float32Array([C*c,q,-s*c,0,-C*q,c,s*q,0,s,0,C,0,x,y,z,1])};
+let VPm=I4,scale=1,W=0,Hh=0;
+const size=()=>{const r=Math.min(devicePixelRatio||1,1.5)*scale;W=Math.round(innerWidth*r);Hh=Math.round(innerHeight*r);const c=$("#gl");if(c.width!==W||c.height!==Hh){c.width=W;c.height=Hh}};
+project=p=>{const m=VPm,w=m[3]*p[0]+m[7]*p[1]+m[11]*p[2]+m[15];if(w<.3)return null;return[(m[0]*p[0]+m[4]*p[1]+m[8]*p[2]+m[12])/w*.5+.5,.5-(m[1]*p[0]+m[5]*p[1]+m[9]*p[2]+m[13])/w*.5,w]};
+const bursts=[];let nextB=0;const levels=new Float32Array(15).fill(.1);let murk=.2;
+draw=(dt,now)=>{size();const i=Math.floor(S.i),j=Math.min(N-1,i+1),f=S.i-i,mix=(a,b)=>a===null?b:b===null?a:a+(b-a)*f;
+const file=T0+S.i*STEP,s=sunAt(S.sky??file-5.5*36e5),mid=MID[i]===MID[i]?MID[i]:100,want=Math.min(1,Math.max(.05,Math.pow(mid/900,.8)));murk+=(want-murk)*Math.min(1,dt*2.5);
+R.forEach((r,k)=>{const v=r.pm10[i]===null?0:mix(r.pm10[i],r.pm10[j]);const g=S.mode==="liar"&&!(S.ring||[]).includes(k)?.02:Math.min(1,Math.pow(v/1000,.62));levels[k]+=(g-levels[k])*Math.min(1,dt*3)});levels[14]=.12+murk*.88;
+const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sp=Math.sin(S.pitch),F=[sy*cp,sp,-cy*cp],Rr=[cy,0,sy],U=[-sy*sp,cp,cy*sp],asp=W/Hh,fov=asp<1?1.25:.98,ty=Math.tan(fov/2),e=S.eye,n=.15,far=420;
+const view=new Float32Array([Rr[0],U[0],-F[0],0,Rr[1],U[1],-F[1],0,Rr[2],U[2],-F[2],0,-(Rr[0]*e[0]+Rr[1]*e[1]+Rr[2]*e[2]),-(U[0]*e[0]+U[1]*e[1]+U[2]*e[2]),F[0]*e[0]+F[1]*e[1]+F[2]*e[2],1]),P=new Float32Array([1/(ty*asp),0,0,0,0,1/ty,0,0,0,0,-(far+n)/(far-n),-1,0,0,-2*far*n/(far-n),0]);VPm=mul(P,view);
+gl.viewport(0,0,W,Hh);gl.clearStencil(0);gl.clear(gl.DEPTH_BUFFER_BIT|gl.STENCIL_BUFFER_BIT|gl.COLOR_BUFFER_BIT);gl.disable(gl.BLEND);gl.disable(gl.DEPTH_TEST);gl.useProgram(pSky.p);gl.bindVertexArray(none);gl.uniform3fv(pSky.u.R,Rr);gl.uniform3fv(pSky.u.U,U);gl.uniform3fv(pSky.u.F,F);gl.uniform3fv(pSky.u.s,s);gl.uniform2f(pSky.u.a,ty*asp,ty);gl.uniform1f(pSky.u.murk,murk*.85);gl.drawArrays(gl.TRIANGLES,0,3);
+gl.enable(gl.DEPTH_TEST);const m=pMesh.u;gl.useProgram(pMesh.p);gl.uniformMatrix4fv(m.VP,false,VPm);gl.uniform3fv(m.s,s);gl.uniform3fv(m.eye,e);gl.uniform1f(m.murk,murk*.85);gl.uniform1f(m.t,now);gl.uniform2fv(m.lamp,LAMPS.flat());
+const turn=.9+Math.sin(now*.045)*1.5,trol=12+7*Math.sin(now*.07),sway=Math.sin(now*.8)*.02,jx=CX+Math.cos(turn)*trol,jz=CZ-Math.sin(turn)*trol,dig=-.15+.3*Math.sin(now*.5);
+const part=(q,M,sh)=>{gl.uniform1f(m.shade,sh);gl.uniformMatrix4fv(m.M,false,M);gl.bindVertexArray(q.v);gl.drawArrays(gl.TRIANGLES,0,q.n)},all=h=>{part(mS,I4,h);part(mJ,place(CX,CH+.4,CZ,turn),h);part(mH,place(jx,CH+.2,jz,turn+.6,sway),h);part(mA,place(dx+1,1.7,dz-.4,.5,dig),h)};
+part(mG,I4,0);if(s.y!==0&&s[1]>0){gl.enable(gl.STENCIL_TEST);gl.stencilFunc(gl.EQUAL,0,255);gl.stencilOp(gl.KEEP,gl.KEEP,gl.INCR);gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);all(1);gl.depthMask(true);gl.disable(gl.BLEND);gl.disable(gl.STENCIL_TEST)}all(0);
+const day=Math.max(0,Math.min(1,(s[1]+.12)/.37)),px=Hh/ty/2*1.6;gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);gl.useProgram(pDust.p);gl.uniformMatrix4fv(pDust.u.VP,false,VPm);gl.uniform1f(pDust.u.t,now);gl.uniform1f(pDust.u.px,px);gl.uniform3fv(pDust.u.eye,e);gl.uniform1fv(pDust.u.level,levels);const lo=Math.exp(-Math.pow((s[1]-.02)*5.5,2));gl.uniform3f(pDust.u.tint,.3+.52*day+.25*lo,.25+.42*day+.05*lo,.2+.27*day);gl.bindVertexArray(mD.v);gl.drawArrays(gl.POINTS,0,mD.n);
+let g=0;const put=(x,y,z,r,G_,b,a,sz)=>{if(g<GL_N){gb.set([x,y,z,r,G_,b,a,sz],g*8);g++}},night=1-day;
+POST.forEach(([x,z],k)=>{const v=R[k].pm10[i],off=S.mode==="liar"&&!(S.ring||[]).includes(k),c=S.mode==="liar"||S.mode==="clock"?[.9,.75,.4]:v===null?[.35,.4,.5]:v<=100?[.2,.95,.45]:v<=250?[1,.68,.1]:[1,.2,.08];if(!off)put(x,2.42,z,...c,v===null?.35:.95,.55+.1*Math.sin(now*3+k))});
+if(night>.4)for(const[x,z]of LAMPS)put(x,9.1,z,1,.86,.6,night,4.2);put(CX,CH+6.2,CZ,1,.1,.05,Math.sin(now*2.4)>.3?.9:.1,1.4);
+/* fireworks on the two Diwali nights */
+const hr=new Date(file).getUTCHours(),dd=new Date(file).getUTCDate(),party=S.sky===null&&((dd===8&&hr>=19)||(dd===9&&hr<3));if(party&&now>nextB&&!calm&&bursts.length<7){nextB=now+.25+Math.random()*.8;const a=S.yaw+(Math.random()-.5)*1.9,q=60+Math.random()*60;bursts.push({t:now,x:e[0]+Math.sin(a)*q,z:e[2]-Math.cos(a)*q,y:26+Math.random()*26,c:[[1,.75,.3],[1,.3,.25],[.4,1,.55],[.5,.6,1],[1,.45,.95]][Math.floor(Math.random()*5)],s:Math.random()*99})}
+for(let q=bursts.length-1;q>=0;q--){const b=bursts[q],T=now-b.t;if(T>3||T<0){bursts.splice(q,1);continue}if(T<.8){put(b.x,b.y*(T/.8),b.z,1,.8,.5,.8,1.1);continue}const u=T-.8,r=11*(1-Math.exp(-u*2.2)),al=Math.max(0,1-u/2.1);for(let k=0;k<90;k++){const th=k*2.39996+b.s,y=1-2*(k+.5)/90,w=Math.sqrt(1-y*y);put(b.x+Math.cos(th)*w*r,b.y+y*r-u*u*2.4,b.z+Math.sin(th)*w*r,...b.c,al*(.6+.4*Math.sin(k*7+now*20)),1.15)}if(u<.18)put(b.x,b.y,b.z,...b.c,1-u*5,26)}
+gl.bindBuffer(gl.ARRAY_BUFFER,mW.b);gl.bufferSubData(gl.ARRAY_BUFFER,0,gb,0,g*8);gl.blendFunc(gl.ONE,gl.ONE);gl.useProgram(pGlow.p);gl.uniformMatrix4fv(pGlow.u.VP,false,VPm);gl.uniform1f(pGlow.u.px,px);gl.bindVertexArray(mW.v);gl.drawArrays(gl.POINTS,0,g);gl.depthMask(true);
+draw.fps=draw.fps?draw.fps*.95+.05/Math.max(dt,.001):40;if(!draw.hold&&now-(draw.last||0)>2.5){draw.last=now;if(draw.fps<26&&scale>.55)scale-=.12;else if(draw.fps>52&&scale<1)scale=Math.min(1,scale+.06)}};
+}else{document.body.style.background="linear-gradient(#2c2540,#a4532c)"}
+
+/* ---------- labels on posts ---------- */
+const tags=R.map((r,k)=>{const b=document.createElement("button");b.className="tag num";b.onclick=()=>{S.at=k;goTo(k);S.stop=-1;$("#story").hidden=true;meter()};$("#tags").append(b);return b});let tagI=-1;
+function labels(){const show=S.mode==="walk",i=Math.floor(S.i);if(show&&tagI!==i){tagI=i;tags.forEach((b,k)=>{const v=R[k].pm10[i];b.innerHTML=`${esc(R[k].name)}<b>${v===null?"silent":v}</b>`;b.setAttribute("aria-label",`${R[k].name}, PM10 ${v===null?"no reading":v}. Walk to it.`)})}
+const used=[];const order=tags.map((_,k)=>[k,show?project([POST[k][0],2.75,POST[k][1]]):null]).sort((a,b)=>(a[1]?a[1][2]:1e9)-(b[1]?b[1][2]:1e9));
+for(const[k,q]of order){const b=tags[k];if(!q||q[2]>48||q[0]<.03||q[0]>.97||q[1]<.09||q[1]>.86){b.style.display="none";continue}const x=q[0]*innerWidth,y=q[1]*innerHeight;b.style.display="";const w=b.offsetWidth||110;if(used.some(u=>Math.abs(u[0]-x)<(u[2]+w)/2+5&&Math.abs(u[1]-y)<30)||blocked(x,y,w)){b.style.display="none";continue}used.push([x,y,w]);b.style.transform=`translate(${x}px,${y}px) translate(-50%,-100%)`}}
+let zones=[],zoneAt=0;function blocked(x,y,w){if(performance.now()-zoneAt>300){zoneAt=performance.now();zones=["#meter","#story"].map(s=>$(s)).filter(e=>!e.hidden).map(e=>e.getBoundingClientRect())}return zones.some(r=>x+w/2>r.left-4&&x-w/2<r.right+4&&y>r.top-4&&y-26<r.bottom+4)}
+function meter(){if(S.mode!=="walk"||S.at===null){$("#meter").hidden=true;return}const r=R[S.at],i=Math.floor(S.i),v=r.pm10[i],q=r.pm25[i],t=r.temp[i];$("#meter").hidden=false;$("#mName").textContent=r.name;$("#mBig").textContent=v===null?"Silent":v;$("#mSub").textContent=v===null?"No PM10 reading right now":`PM10, µg/m³. City middle: ${MID[i]===MID[i]?Math.round(MID[i]):"none"}`;$("#mMore").textContent=`PM2.5 ${q===null?"silent":q}. Temperature ${t===null?"silent":t+"\u00a0°C"}${t!==null&&(t<2||t>48)?", impossible here":""}.`}
+
+/* ---------- walk ---------- */
+const nav=[...document.querySelectorAll("nav button")];
+function mode(m){S.mode=m;S.sky=null;S.ring=null;$("#intro").hidden=true;nav.forEach(b=>b.setAttribute("aria-current",b.dataset.m===m));const walk=m==="walk";$("#bar").hidden=!walk;$("#pads").classList.toggle("on",walk);$("#story").hidden=true;$("#sheet").hidden=walk;$("#sheet").scrollTop=0;zoneAt=0;if(!walk)S.play=false;
+if(walk){stop(Math.max(0,S.stop))}if(m==="liar")game();if(m==="clock")clockPage();if(m==="bench")bench();if(m==="log")logPage();meter()}
+function stop(k){S.stop=k;const s=D.stops[k];S.i=s.i;S.play=false;goTo(s.post);$("#story").hidden=false;$("#sName").textContent=s.name;$("#sText").textContent=s.text;$("#next").textContent=k<D.stops.length-1?"Next":"Find the liar";syncBar();meter()}
+$("#next").onclick=()=>S.stop<D.stops.length-1?stop(S.stop+1):mode("liar");
+$("#roam").onclick=()=>{$("#story").hidden=true;S.stop=-1;S.play=!calm;S.fly=null;syncBar();$("#gl").focus()};
+$("#start").onclick=()=>mode("walk");$("#toGame").onclick=()=>mode("liar");nav.forEach(b=>b.onclick=()=>mode(b.dataset.m));
+$("#scrub").max=N-1;$("#scrub").oninput=e=>{S.i=+e.target.value;S.play=false;$("#story").hidden=true;S.stop=-1;syncBar();meter()};$("#play").onclick=()=>{S.play=!S.play;if(S.play&&S.i>=N-1)S.i=0;$("#story").hidden=true;S.stop=-1;syncBar()};
+{let d="",p=false;MID.forEach((v,i)=>{if(v!==v){p=false;return}d+=(p?"L":"M")+(i/(N-1)*1000).toFixed(1)+" "+(34-Math.min(1,v/950)*31).toFixed(1);p=true});$("#spark").innerHTML=`<path d="${d}" fill="none" stroke="#5d6570" stroke-width="2" vector-effect="non-scaling-stroke"/>`}
+let barI=-1;function syncBar(){const i=Math.floor(S.i);$("#play").textContent=S.play?"Pause":"Play";$("#head").style.left=S.i/(N-1)*100+"%";if(barI!==i){barI=i;$("#clock").textContent=say(T0+i*STEP);$("#scrub").value=i;$("#scrub").setAttribute("aria-valuetext",say(T0+i*STEP)+", middle PM10 "+Math.round(MID[i]))}}
+addEventListener("keydown",e=>{if(S.mode!=="walk"||/INPUT|SELECT|BUTTON/.test(document.activeElement.tagName))return;const k=e.key.length===1?e.key.toLowerCase():e.key;if("wasd".includes(k)||k.startsWith("Arrow")){S.keys.add(k);S.fly=null;e.preventDefault()}if(k===" "){$("#play").click();e.preventDefault()}});
+addEventListener("keyup",e=>S.keys.delete(e.key.length===1?e.key.toLowerCase():e.key));addEventListener("blur",()=>S.keys.clear());
+document.querySelectorAll("#pads button").forEach(b=>{const k=b.dataset.k;b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);S.fly=null;S.keys.add(k)};b.onpointerup=b.onpointercancel=()=>S.keys.delete(k)});
+{const c=$("#gl");let d=null;c.onpointerdown=e=>{d=[e.clientX,e.clientY];c.setPointerCapture(e.pointerId);S.fly=null};c.onpointermove=e=>{if(!d)return;S.yaw-=(e.clientX-d[0])*.0042;S.pitch=Math.max(-.6,Math.min(1.1,S.pitch+(e.clientY-d[1])*.0036));d=[e.clientX,e.clientY]};c.onpointerup=c.onpointercancel=()=>d=null}
+function move(dt){const k=S.keys;if(S.fly){const f=S.fly;f.k=Math.min(1,f.k+dt/1.6);const e=f.k*f.k*(3-2*f.k);S.eye=f.from.eye.map((v,j)=>v+(f.to.eye[j]-v)*e);S.eye[1]+=Math.sin(e*Math.PI)*2.4;S.yaw=f.from.yaw+f.dy*e;S.pitch=f.from.pitch+(f.to.pitch-f.from.pitch)*e-Math.sin(e*Math.PI)*.08;if(f.k===1)S.fly=null;return}
+const fwd=(k.has("w")||k.has("ArrowUp")?1:0)-(k.has("s")||k.has("ArrowDown")?1:0),side=(k.has("d")?1:0)-(k.has("a")?1:0),turn=(k.has("ArrowRight")?1:0)-(k.has("ArrowLeft")?1:0);S.yaw+=turn*dt*1.5;if(fwd||side){const v=6.5*dt;let x=S.eye[0]+(Math.sin(S.yaw)*fwd+Math.cos(S.yaw)*side)*v,z=S.eye[2]+(-Math.cos(S.yaw)*fwd+Math.sin(S.yaw)*side)*v;x=Math.max(-41,Math.min(41,x));z=Math.max(-35,Math.min(40,z));if(Math.abs(x)<9.9&&z>-19.8&&z<-3.4){if(Math.abs(S.eye[0])<9.9)z=S.eye[2];else x=S.eye[0]}S.eye=[x,1.75+Math.sin(S.t*9)*.035,z];let b=null,q=9;POST.forEach(([a,c],n)=>{const d=Math.hypot(a-x,c-z);if(d<q){q=d;b=n}});if(b!==null&&b!==S.at){S.at=b;meter()}}}
+
+/* ---------- small charts ---------- */
+const path=(x,W,H,top,lo=0)=>{let d="",p=false;x.forEach((v,i)=>{if(v===null){p=false;return}d+=(p?"L":"M")+(i/(x.length-1)*W).toFixed(1)+" "+(H-2-(Math.min(v,top)-lo)/(top-lo)*(H-6)).toFixed(1);p=true});return d};
+const chart=(w,mark,both)=>{const top=Math.max(60,...w.pm10.filter(v=>v!==null),...w.peers.filter(v=>v!==null))*1.04,W=300,H=74;return`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">${mark?`<rect x="${mark[0]/384*W}" width="${Math.max(3,(mark[1]-mark[0])/384*W)}" y="0" height="${H}" fill="#b83a06" opacity=".16"/>`:""}<path d="${path(w.peers,W,H,top)}" fill="none" stroke="#a49c8a" stroke-width="1.4" vector-effect="non-scaling-stroke"/>${both?`<path d="${path(w.pm25,W,H,top)}" fill="none" stroke="#c98a00" stroke-width="1.3" vector-effect="non-scaling-stroke"/>`:""}<path d="${path(w.pm10,W,H,top)}" fill="none" stroke="#0b6377" stroke-width="1.7" vector-effect="non-scaling-stroke"/></svg>`};
+
+/* ---------- find the liar ---------- */
+const ROUNDS=8;let Gm=null;
+function shuffled(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function game(){Gm={n:0,you:0,it:0,order:shuffled(SC.length).slice(0,ROUNDS)};round()}
+function round(){const g=Gm,s=SC[g.order[g.n]];g.pick=null;g.kind=null;g.done=false;S.ring=s.posts.map(q=>D.stations.indexOf(q.name));S.i=35;if(gl){S.eye=[-7,3.4,34];S.yaw=.36;S.pitch=-.02;S.fly=null}
+const v=new Date(s.start+"Z"),h=$("#sheet");h.innerHTML=`<p class="soft num" style="margin:0">Round ${g.n+1} of ${ROUNDS}. You ${g.you}, checker ${g.it}</p><h1>Which sensor is lying?</h1>
+<p>Six stations, four days from ${v.toLocaleDateString("en-GB",{day:"numeric",month:"long",timeZone:"UTC"})}. We planted one fault in real readings. Pick the sensor, then the fault.</p>
+<p class="soft"><span class="key" style="background:#0b6377"></span>PM10 <span class="key" style="background:#c98a00;margin-left:12px"></span>PM2.5 <span class="key" style="background:#a49c8a;margin-left:12px"></span>Middle of the other stations</p>
+<div class="six" role="group" aria-label="Sensors">${s.posts.map((q,k)=>`<button data-p="${k}" aria-pressed="false">${esc(q.name)}${chart(q,null,true)}</button>`).join("")}</div>
+<h3>What is wrong with it?</h3><div class="kinds" role="group" aria-label="Fault">${KINDS.map(k=>`<button data-f="${k}" aria-pressed="false">${NAME[k]}</button>`).join("")}</div>
+<div class="row"><button class="go" id="answer" disabled>Check my answer</button></div><div id="told" aria-live="polite"></div>`;h.scrollTop=0;
+h.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>{if(g.done)return;g.pick=+b.dataset.p;h.querySelectorAll("[data-p]").forEach(x=>x.setAttribute("aria-pressed",x===b));ready()});
+h.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{if(g.done)return;g.kind=b.dataset.f;h.querySelectorAll("[data-f]").forEach(x=>x.setAttribute("aria-pressed",x===b));ready()});const ready=()=>$("#answer").disabled=g.pick===null||!g.kind;$("#answer").onclick=tell}
+const sizeSay=s=>s.kind==="drift"?`readings moved ${s.size.toFixed(1)} times away from where they should be`:s.kind==="spike"?`one reading was made ${s.size.toFixed(1)} times too high`:s.kind==="clock"?"its readings were moved by 5.5 hours":s.kind==="stuck"?`one value was repeated for ${s.size} hours`:`PM2.5 and PM10 were swapped for ${s.size} hours`;
+function tell(){const g=Gm,s=SC[g.order[g.n]];if(g.done)return;g.done=true;const right=g.pick===s.liar&&g.kind===s.kind,flagged=s.posts.map(q=>check(q,D.study.settings)),got=hits(flagged[s.liar][s.kind],s),also=flagged.map((f,k)=>k!==s.liar&&KINDS.some(n=>f[n].length)?s.posts[k].name:null).filter(Boolean);g.you+=right;g.it+=got;
+const b=$("#sheet").querySelectorAll("[data-p]");b[s.liar].classList.add("liar");b[s.liar].innerHTML=esc(s.posts[s.liar].name)+chart(s.posts[s.liar],[s.a,s.b],true);$("#answer").hidden=true;
+$("#told").innerHTML=`<h2>${right?"You caught it":g.pick===s.liar?"Right sensor, wrong fault":"That was not the one"}</h2><p>It was ${esc(s.posts[s.liar].name)}: ${sizeSay(s)}. The checker ${got?"caught it too":"missed it"}${also.length?`, and it also flagged ${esc(also.join(" and "))}`:""}.</p><button class="go" id="on">${g.n<ROUNDS-1?"Next round":"See the result"}</button>`;$("#on").onclick=()=>{g.n++;g.n<ROUNDS?round():result()};$("#on").focus();$("#told").scrollIntoView({block:"nearest"})}
+function result(){const g=Gm,L=D.study.late,c=KINDS.reduce((a,k)=>a+L[k].caught,0),n=KINDS.reduce((a,k)=>a+L[k].planted,0);$("#sheet").innerHTML=`<h1>You ${g.you}, checker ${g.it}</h1><p>${g.you>g.it?"You beat the checker.":g.you===g.it?"A draw with the checker.":"The checker was ahead this time."} Over ${n.toLocaleString("en-GB")} planted faults it catches ${Math.round(c/n*100)}%, so a person still has work to do.</p><div class="row"><button class="go" id="again">Play again</button><button id="see">See where it fails</button></div>`;$("#again").onclick=game;$("#see").onclick=()=>mode("bench")}
+
+/* ---------- fix the clock ---------- */
+function clockPage(){const sn=D.sunlight,top=Math.max(...sn.sensor),tt=Math.max(...sn.true),d=D.days,h=$("#sheet");h.innerHTML=`<h1>What time is it really?</h1>
+<p>The file says its times are in UTC. At <b>12:30</b> in the file, ${esc(sn.station)}’s light sensor is close to its brightest. Look at the sky outside: if the label were right, it would be evening in Pune.</p>
+<svg id="cs" viewBox="0 0 700 210" role="img" aria-label="Sunlight sensor compared with the real sun" style="width:100%"></svg>
+<p class="soft"><span class="key" style="background:#b83a06"></span>Light sensor <span class="key" style="background:#5d6570;margin-left:12px"></span>Real sun over Pune, UTC</p>
+<label class="s"><span>File clock is ahead of UTC by</span><b class="num" id="cv"></b><input id="cr" type="range" min="0" max="8" step="0.25" value="0"></label><p id="ct" aria-live="polite"></p>
+<div id="why" hidden><h2>Why it matters</h2><p>Trust the label and 5.5 hours of each day land on the wrong date. That changes whether a day broke India’s 24-hour limit:</p>
+<table class="num"><tr><th>Reading</th><th class="r">Station-days</th><th class="r">Verdict changed</th><th class="r">Breaches missed</th><th class="r">False breaches</th></tr>${[["pm10","PM10"],["pm25","PM2.5"]].map(([k,n])=>`<tr><td>${n}</td><td class="r">${d[k].station_days.toLocaleString("en-GB")}</td><td class="r">${d[k].changed}</td><td class="r">${d[k].missed}</td><td class="r">${d[k].false}</td></tr>`).join("")}</table>
+<h3>Five stations agree</h3><table class="num"><tr><th>Light sensor</th><th class="r">Best offset</th><th class="r">Match</th><th class="r">Match if really UTC</th></tr>${D.clock.stations.map(s=>`<tr><td>${esc(s.station)}</td><td class="r">${s.hours_ahead_of_utc} h</td><td class="r">${s.fit.toFixed(2)}</td><td class="r">${s.fit_if_utc.toFixed(2)}</td></tr>`).join("")}</table><p class="soft" style="margin-top:10px">A match of 1 is perfect. The middle offset is ${D.clock.median_hours} hours, which is Indian time. Buildings and tilt can shade a sensor, so single stations differ. The label belongs to the public copy of the data used here, not to the stations.</p></div>`;
+if(gl){S.eye=[-2,3,31];S.yaw=.3;S.pitch=.12;S.fly=null;S.i=20}const paint=()=>{const o=+$("#cr").value,W=700,H=170,X=k=>k/96*W,L=(v,m,sh)=>v.map((_,k)=>{const q=k+sh*4;return q<0||q>95?null:v[Math.round(q)]/m}),P=x=>path(x,W,H,1.06);S.sky=Date.UTC(2026,2,21)+(12.5-o)*36e5;
+$("#cs").innerHTML=[0,6,12,18,24].map(t=>`<line x1="${Math.min(699,X(t*4))}" x2="${Math.min(699,X(t*4))}" y1="0" y2="${H}" stroke="#d9d2c1"/><text x="${X(t*4)}" y="${H+24}" font-size="15" fill="#5d6570" text-anchor="${t===0?"start":t===24?"end":"middle"}">${t}:00</text>`).join("")+`<path d="${P(sn.true.map(v=>v/tt))}" fill="none" stroke="#5d6570" stroke-width="2.5" stroke-dasharray="6 5"/><path d="${P(L(sn.sensor,top,o))}" fill="none" stroke="#b83a06" stroke-width="3"/>`;
+$("#cv").textContent=o+" hours";const ist=(12.5-o+5.5+24)%24,cl=`${Math.floor(ist)}:${String(Math.round(ist%1*60)).padStart(2,"0")}`,good=Math.abs(o-5.5)<=.5;$("#ct").innerHTML=good?`<b>The two curves meet.</b> The file is on Indian time, not UTC.`:`With this offset, the sensor is brightest at ${cl} in Pune. ${o<5?"Slide right":"Slide left"} until the curves meet.`;if(good)$("#why").hidden=false};$("#cr").oninput=paint;paint()}
+
+/* ---------- test bench ---------- */
+let ST=null;function strengths(){if(ST)return ST;const spikeS=x=>{let m=0;for(let i=1;i<x.length-1;i++){if(x[i]===null||x[i-1]===null||x[i+1]===null)continue;const s=Math.max(x[i-1],x[i+1]);if(s>0&&x[i]-s>50)m=Math.max(m,x[i]/s)}return m};return ST=SC.flatMap((s,a)=>s.posts.map((q,k)=>({s,k,q,bad:k===s.liar,clock:clockScore(q.pm10,q.peers),ds:driftScores(q.pm10,q.peers,q.usual),sp:spikeS(q.pm10)})))}
+const KNOB={stuck:["Equal readings in a row",v=>`${v} (${v/4} hours)`,3,40,1],spike:["Spike, times its neighbours",v=>v+"×",1.2,6,.1],drift:["Drift, times the usual gap",v=>v+"×",1.1,4,.1],clock:["How much better a 5.5-hour move must match",v=>v.toFixed(2),0,.5,.01]};
+function judge(s){let caught=0,wrong=0;const by={};for(const w of strengths()){const f={swapped:swapped(w.q.pm10,w.q.pm25),stuck:stuck(w.q.pm10,s.stuck),spike:spike(w.q.pm10,s.spike),clock:w.clock>s.clock?[[0,384]]:[],drift:runs(w.ds.map(v=>v[1]>ln(s.drift)),3).map(([a,b])=>[w.ds[a][0]-DAY,w.ds[b-1][0]])};if(w.bad){const k=w.s.kind,h=hits(f[k],w.s);by[k]=by[k]||[0,0];by[k][1]++;by[k][0]+=h;caught+=h}else wrong+=KINDS.some(k=>f[k].length)}return{caught,wrong,by}}
+function bench(){const s={...D.study.settings},h=$("#sheet"),L=D.study.late,bad=SC.length,clean=SC.length*5;h.innerHTML=`<h1>Tune the checker</h1><p>Catch more faults and you also raise more false alarms. Move a slider to rerun every check on ${bad+clean} four-day windows.</p>
+<div class="row" style="gap:34px;align-items:flex-end;margin-bottom:6px"><div><div class="num" id="bC" style="font-size:44px;font-weight:700;line-height:1"></div>of ${bad} planted faults caught</div><div><div class="num" id="bW" style="font-size:44px;font-weight:700;line-height:1"></div>of ${clean} untouched windows flagged</div></div>
+<div>${Object.entries(KNOB).map(([k,[n,f,lo,hi,st]])=>`<label class="s"><span>${n}</span><b class="num" id="v_${k}"></b><input data-k="${k}" type="range" min="${lo}" max="${hi}" step="${st}" value="${s[k]}"></label>`).join("")}</div><div class="row"><button id="reset">Back to the chosen settings</button></div>
+<h2 style="margin-top:22px">The full test</h2><p>Settings were chosen on January to June, then tested once on July to December: ${KINDS.reduce((a,k)=>a+L[k].planted,0).toLocaleString("en-GB")} planted faults the checker had never seen.</p>
+<table class="num"><tr><th>Fault</th><th style="width:40%">Caught</th><th class="r"></th><th class="r">Untouched windows flagged</th></tr>${KINDS.map(k=>`<tr><td>${NAME[k]}</td><td><div class="track"><div class="hbar" style="width:${L[k].share*100}%"></div></div></td><td class="r"><b>${Math.round(L[k].share*100)}%</b></td><td class="r">${(L[k].untouched_flagged*100).toFixed(1)}%</td></tr>`).join("")}</table>
+<h3>It misses small faults</h3><div class="scroll"><table class="num">${[["stuck","Stuck for","h"],["spike","Spike of","×"],["drift","Drift of","×"]].map(([k,n,u])=>`<tr><td>${n}</td>${L[k].by_size.map(b=>`<td class="r"><span class="soft">${b.from} to ${b.to}${u==="h"?" h":u}</span><br><b>${Math.round(b.share*100)}%</b></td>`).join("")}</tr>`).join("")}</table></div>
+<p class="soft" style="margin-top:12px">Real readings hold real faults, so some flags on untouched windows are correct. The rates here are an upper bound on false alarms.</p>`;
+const paint=()=>{const r=judge(s);$("#bC").textContent=r.caught;$("#bW").textContent=r.wrong;for(const k in KNOB)$("#v_"+k).textContent=KNOB[k][1](s[k])};h.querySelectorAll("[data-k]").forEach(e=>e.oninput=()=>{s[e.dataset.k]=+e.value;paint()});$("#reset").onclick=()=>{Object.assign(s,D.study.settings);h.querySelectorAll("[data-k]").forEach(e=>e.value=s[e.dataset.k]);paint()};paint()}
+
+/* ---------- issue log ---------- */
+const LAB={missing:"Missing",stuck:"Stuck",limits:"At its limit",swapped:"Swapped",spike:"Spike",drift:"Drift",clock:"Clock",temperature:"Temperature",humidity:"Humidity",sunlight:"Light at night"};
+function logPage(){const h=$("#sheet"),W=Object.keys(D.what);let st="",ki="",n=40;const f=D.festival;h.innerHTML=`<h1>${D.issues.length.toLocaleString("en-GB")} problems in 2026</h1><p>Every issue the checks found in ${D.readings.toLocaleString("en-GB")} dust readings and their weather sensors. On Diwali night ${Math.round(f.missing*100)}% of PM10 readings were missing, against ${Math.round(f.usual*100)}% on the seven nights before.</p>
+<div class="row"><select id="fs" aria-label="Station"><option value="">All stations</option>${D.stations.map((s,k)=>`<option value="${k}">${esc(s)}</option>`).join("")}</select><select id="fk" aria-label="Problem"><option value="">All problems</option>${W.map((k,i)=>`<option value="${i}">${LAB[k]} (${D.totals[k].issues})</option>`).join("")}</select><button id="csv">Download CSV</button></div><p id="lw" class="soft" style="margin:12px 0"></p><div class="scroll"><table class="num"><thead><tr><th>Station</th><th>Problem</th><th>Started</th><th class="r">Hours</th><th>What was seen</th></tr></thead><tbody id="lb"></tbody></table></div><button id="more" style="margin-top:14px">Show more</button>`;
+const rows=()=>D.issues.filter(e=>(st===""||e[0]===+st)&&(ki===""||e[1]===+ki));const paint=()=>{const r=rows();$("#lw").textContent=`${r.length.toLocaleString("en-GB")} shown${ki!==""?". "+D.what[W[+ki]]+".":""}`;$("#lb").innerHTML=r.slice(0,n).map(e=>`<tr><td>${esc(D.stations[e[0]])}</td><td>${LAB[W[e[1]]]}${e[5]?"<br><b style='color:var(--ok)'>Probably real</b>":""}</td><td>${say(Date.parse(e[2]+"Z"))}</td><td class="r">${e[3]}</td><td>${esc(e[4])}</td></tr>`).join("");$("#more").hidden=r.length<=n};
+$("#fs").onchange=e=>{st=e.target.value;n=40;paint()};$("#fk").onchange=e=>{ki=e.target.value;n=40;paint()};$("#more").onclick=()=>{n+=80;paint()};$("#csv").onclick=()=>{const q=v=>`"${String(v).replace(/"/g,'""')}"`,t="station,problem,started,hours,what_was_seen,verdict\n"+rows().map(e=>[D.stations[e[0]],W[e[1]],e[2],e[3],e[4],e[5]?"probably real":"fault"].map(q).join(",")).join("\n"),a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+t],{type:"text/csv"}));a.download="dust-sensor-issues.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};paint()}
+
+/* ---------- loop ---------- */
+let last=performance.now(),acc=0;function frame(now){const dt=Math.min(.1,(now-last)/1000);last=now;S.t+=dt;if(S.play){S.i=Math.min(N-1,S.i+dt*1.15);if(S.i>=N-1)S.play=false;syncBar();acc+=dt;if(acc>.2){acc=0;meter()}}if(S.mode==="intro"&&!calm){S.eye=[Math.sin(S.t*.06)*7,3.2,31];S.yaw=-Math.sin(S.t*.06)*.2}move(dt);draw(dt,S.t);labels();requestAnimationFrame(frame)}
+window.SITE={S,D,SC,check,judge,mode,stop,goTo,strengths,draw:()=>draw,R,MID};requestAnimationFrame(frame);
+</script></body></html>
