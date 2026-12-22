@@ -1,0 +1,524 @@
+{
+ "data": {
+  "stations": 14,
+  "readings": 786171,
+  "first": "2026-01-01 00:00:00",
+  "last": "2026-12-16 23:45:00"
+ },
+ "clock": {
+  "stations": [
+   {
+    "station": "Gavalinagar",
+    "hours_ahead_of_utc": 5.75,
+    "fit": 0.911,
+    "fit_if_utc": -0.17
+   },
+   {
+    "station": "Katraj Dairy",
+    "hours_ahead_of_utc": 5.0,
+    "fit": 0.974,
+    "fit_if_utc": 0.047
+   },
+   {
+    "station": "Park Street Wakad",
+    "hours_ahead_of_utc": 5.5,
+    "fit": 0.97,
+    "fit_if_utc": -0.083
+   },
+   {
+    "station": "Pune University",
+    "hours_ahead_of_utc": 6.0,
+    "fit": 0.899,
+    "fit_if_utc": -0.218
+   },
+   {
+    "station": "Thergaon",
+    "hours_ahead_of_utc": 4.0,
+    "fit": 0.935,
+    "fit_if_utc": 0.307
+   }
+  ],
+  "median_hours": 5.5
+ },
+ "days": {
+  "pm10": {
+   "station_days": 4003,
+   "over": 1617,
+   "changed": 99,
+   "missed": 47,
+   "false": 52
+  },
+  "pm25": {
+   "station_days": 4059,
+   "over": 909,
+   "changed": 91,
+   "missed": 49,
+   "false": 42
+  }
+ },
+ "festival": {
+  "missing": 0.339,
+  "usual": 0.192,
+  "stations_with_gaps": 14,
+  "over_900": 10,
+  "median_peak": 968.0
+ },
+ "totals": {
+  "missing": {
+   "issues": 1037,
+   "hours": 15265.8,
+   "stations": 14
+  },
+  "stuck": {
+   "issues": 39,
+   "hours": 397.0,
+   "stations": 7
+  },
+  "limits": {
+   "issues": 33,
+   "hours": 28.8,
+   "stations": 13
+  },
+  "swapped": {
+   "issues": 7,
+   "hours": 6.8,
+   "stations": 4
+  },
+  "spike": {
+   "issues": 11,
+   "hours": 2.8,
+   "stations": 2
+  },
+  "drift": {
+   "issues": 29,
+   "hours": 1798.0,
+   "stations": 6
+  },
+  "clock": {
+   "issues": 1,
+   "hours": 96.0,
+   "stations": 1
+  },
+  "temperature": {
+   "issues": 87,
+   "hours": 10471.5,
+   "stations": 7
+  },
+  "humidity": {
+   "issues": 40,
+   "hours": 4393.2,
+   "stations": 5
+  },
+  "sunlight": {
+   "issues": 136,
+   "hours": 19235.2,
+   "stations": 7
+  }
+ },
+ "study": {
+  "settings": {
+   "stuck": 12,
+   "spike": 2,
+   "drift": 2,
+   "clock": 0.05
+  },
+  "tried": {
+   "stuck": [
+    {
+     "setting": 24,
+     "flagged": 0.004
+    },
+    {
+     "setting": 20,
+     "flagged": 0.006
+    },
+    {
+     "setting": 16,
+     "flagged": 0.006
+    },
+    {
+     "setting": 12,
+     "flagged": 0.016
+    },
+    {
+     "setting": 10,
+     "flagged": 0.072
+    },
+    {
+     "setting": 8,
+     "flagged": 0.304
+    },
+    {
+     "setting": 6,
+     "flagged": 0.648
+    }
+   ],
+   "spike": [
+    {
+     "setting": 5,
+     "flagged": 0.0
+    },
+    {
+     "setting": 4,
+     "flagged": 0.0
+    },
+    {
+     "setting": 3,
+     "flagged": 0.0
+    },
+    {
+     "setting": 2.5,
+     "flagged": 0.004
+    },
+    {
+     "setting": 2,
+     "flagged": 0.006
+    },
+    {
+     "setting": 1.7,
+     "flagged": 0.022
+    },
+    {
+     "setting": 1.5,
+     "flagged": 0.04
+    }
+   ],
+   "drift": [
+    {
+     "setting": 3,
+     "flagged": 0.008
+    },
+    {
+     "setting": 2.5,
+     "flagged": 0.012
+    },
+    {
+     "setting": 2.2,
+     "flagged": 0.018
+    },
+    {
+     "setting": 2,
+     "flagged": 0.02
+    },
+    {
+     "setting": 1.8,
+     "flagged": 0.032
+    },
+    {
+     "setting": 1.6,
+     "flagged": 0.076
+    },
+    {
+     "setting": 1.4,
+     "flagged": 0.156
+    }
+   ],
+   "clock": [
+    {
+     "setting": 0.5,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.4,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.3,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.2,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.15,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.1,
+     "flagged": 0.0
+    },
+    {
+     "setting": 0.05,
+     "flagged": 0.0
+    }
+   ]
+  },
+  "early": {
+   "stuck": {
+    "planted": 500,
+    "caught": 404,
+    "share": 0.808,
+    "untouched_flagged": 0.016,
+    "by_size": [
+     {
+      "from": 1,
+      "to": 2,
+      "planted": 49,
+      "share": 0.02
+     },
+     {
+      "from": 2,
+      "to": 4,
+      "planted": 117,
+      "share": 0.59
+     },
+     {
+      "from": 4,
+      "to": 6,
+      "planted": 101,
+      "share": 1.0
+     },
+     {
+      "from": 6,
+      "to": 10,
+      "planted": 233,
+      "share": 1.0
+     }
+    ]
+   },
+   "spike": {
+    "planted": 500,
+    "caught": 457,
+    "share": 0.914,
+    "untouched_flagged": 0.006,
+    "by_size": [
+     {
+      "from": 1.5,
+      "to": 2,
+      "planted": 32,
+      "share": 0.0
+     },
+     {
+      "from": 2,
+      "to": 3,
+      "planted": 75,
+      "share": 0.88
+     },
+     {
+      "from": 3,
+      "to": 5,
+      "planted": 140,
+      "share": 0.986
+     },
+     {
+      "from": 5,
+      "to": 8,
+      "planted": 253,
+      "share": 1.0
+     }
+    ]
+   },
+   "drift": {
+    "planted": 500,
+    "caught": 338,
+    "share": 0.676,
+    "untouched_flagged": 0.02,
+    "by_size": [
+     {
+      "from": 1.3,
+      "to": 1.6,
+      "planted": 71,
+      "share": 0.113
+     },
+     {
+      "from": 1.6,
+      "to": 2,
+      "planted": 113,
+      "share": 0.327
+     },
+     {
+      "from": 2,
+      "to": 2.5,
+      "planted": 161,
+      "share": 0.857
+     },
+     {
+      "from": 2.5,
+      "to": 3,
+      "planted": 155,
+      "share": 1.0
+     }
+    ]
+   },
+   "clock": {
+    "planted": 500,
+    "caught": 422,
+    "share": 0.844,
+    "untouched_flagged": 0.0,
+    "by_size": []
+   },
+   "swapped": {
+    "planted": 500,
+    "caught": 500,
+    "share": 1.0,
+    "untouched_flagged": 0.004,
+    "by_size": [
+     {
+      "from": 1,
+      "to": 2,
+      "planted": 52,
+      "share": 1.0
+     },
+     {
+      "from": 2,
+      "to": 4,
+      "planted": 95,
+      "share": 1.0
+     },
+     {
+      "from": 4,
+      "to": 6,
+      "planted": 107,
+      "share": 1.0
+     },
+     {
+      "from": 6,
+      "to": 10,
+      "planted": 246,
+      "share": 1.0
+     }
+    ]
+   },
+   "any_untouched": 0.044
+  },
+  "late": {
+   "stuck": {
+    "planted": 500,
+    "caught": 393,
+    "share": 0.786,
+    "untouched_flagged": 0.006,
+    "by_size": [
+     {
+      "from": 1,
+      "to": 2,
+      "planted": 67,
+      "share": 0.0
+     },
+     {
+      "from": 2,
+      "to": 4,
+      "planted": 98,
+      "share": 0.592
+     },
+     {
+      "from": 4,
+      "to": 6,
+      "planted": 109,
+      "share": 1.0
+     },
+     {
+      "from": 6,
+      "to": 10,
+      "planted": 226,
+      "share": 1.0
+     }
+    ]
+   },
+   "spike": {
+    "planted": 500,
+    "caught": 445,
+    "share": 0.89,
+    "untouched_flagged": 0.01,
+    "by_size": [
+     {
+      "from": 1.5,
+      "to": 2,
+      "planted": 42,
+      "share": 0.0
+     },
+     {
+      "from": 2,
+      "to": 3,
+      "planted": 70,
+      "share": 0.829
+     },
+     {
+      "from": 3,
+      "to": 5,
+      "planted": 145,
+      "share": 0.993
+     },
+     {
+      "from": 5,
+      "to": 8,
+      "planted": 243,
+      "share": 1.0
+     }
+    ]
+   },
+   "drift": {
+    "planted": 500,
+    "caught": 324,
+    "share": 0.648,
+    "untouched_flagged": 0.046,
+    "by_size": [
+     {
+      "from": 1.3,
+      "to": 1.6,
+      "planted": 89,
+      "share": 0.124
+     },
+     {
+      "from": 1.6,
+      "to": 2,
+      "planted": 123,
+      "share": 0.374
+     },
+     {
+      "from": 2,
+      "to": 2.5,
+      "planted": 149,
+      "share": 0.879
+     },
+     {
+      "from": 2.5,
+      "to": 3,
+      "planted": 139,
+      "share": 0.978
+     }
+    ]
+   },
+   "clock": {
+    "planted": 500,
+    "caught": 365,
+    "share": 0.73,
+    "untouched_flagged": 0.006,
+    "by_size": []
+   },
+   "swapped": {
+    "planted": 500,
+    "caught": 500,
+    "share": 1.0,
+    "untouched_flagged": 0.004,
+    "by_size": [
+     {
+      "from": 1,
+      "to": 2,
+      "planted": 60,
+      "share": 1.0
+     },
+     {
+      "from": 2,
+      "to": 4,
+      "planted": 108,
+      "share": 1.0
+     },
+     {
+      "from": 4,
+      "to": 6,
+      "planted": 115,
+      "share": 1.0
+     },
+     {
+      "from": 6,
+      "to": 10,
+      "planted": 217,
+      "share": 1.0
+     }
+    ]
+   },
+   "any_untouched": 0.068
+  }
+ }
+}

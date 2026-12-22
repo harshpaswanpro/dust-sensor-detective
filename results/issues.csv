@@ -1,0 +1,1421 @@
+station,problem,started,hours,what_was_seen,verdict
+Bhosari,missing,2026-01-01 00:00:00,63.75,255 readings missing,fault
+Dhankawadi,humidity,2026-01-01 00:00:00,207.5,190 to 227 %,fault
+Dhankawadi,sunlight,2026-01-01 00:00:00,199.0,28 to 29 W/m²,fault
+Dhankawadi,temperature,2026-01-01 00:00:00,207.5,80 to 80 °C,fault
+Gavalinagar,sunlight,2026-01-01 00:00:00,3.25,21 to 34 W/m²,fault
+Panchawati Pashan,clock,2026-01-01 00:00:00,96.0,for about 4.0 days,fault
+Park Street Wakad,sunlight,2026-01-01 00:00:00,2766.0,26 to 746 W/m²,fault
+Shivajinagar,missing,2026-01-01 00:00:00,23.0,92 readings missing,fault
+Katraj Dairy,missing,2026-01-01 02:45:00,6.0,24 readings missing,fault
+Katraj Dairy,missing,2026-01-01 14:45:00,18.0,72 readings missing,fault
+Gavalinagar,missing,2026-01-01 18:00:00,20.25,81 readings missing,fault
+Pune University,stuck,2026-01-01 23:15:00,3.0,"38 µg/m³, 12 times in a row",fault
+Shivajinagar,missing,2026-01-01 23:30:00,72.5,290 readings missing,fault
+Mhada Colony,stuck,2026-01-02 15:00:00,8.75,"168 µg/m³, 35 times in a row",fault
+Hadapsar,missing,2026-01-02 22:45:00,2.75,11 readings missing,fault
+Mhada Colony,stuck,2026-01-03 00:00:00,23.75,"168 µg/m³, 95 times in a row",fault
+Gavalinagar,sunlight,2026-01-03 01:45:00,22.5,0 to 412 W/m²,fault
+Hadapsar,missing,2026-01-03 06:45:00,3.75,15 readings missing,fault
+Dhankawadi,stuck,2026-01-03 12:30:00,37.25,"153 µg/m³, 149 times in a row",fault
+Savta Mali Nagar,missing,2026-01-03 13:15:00,51.25,205 readings missing,fault
+Bhosari,temperature,2026-01-03 15:30:00,0.5,-11 to -11 °C,fault
+Bhosari,missing,2026-01-03 16:00:00,95.0,380 readings missing,fault
+Bhumkar Nagar,missing,2026-01-03 16:30:00,3.75,15 readings missing,fault
+Hadapsar,missing,2026-01-03 19:45:00,16.75,67 readings missing,fault
+Mhada Colony,stuck,2026-01-04 00:00:00,23.75,"168 µg/m³, 95 times in a row",fault
+Bhumkar Nagar,missing,2026-01-04 07:30:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-01-04 19:45:00,8.75,35 readings missing,fault
+Mhada Colony,stuck,2026-01-05 00:00:00,10.75,"168 µg/m³, 43 times in a row",fault
+Dhankawadi,missing,2026-01-05 03:30:00,5.25,21 readings missing,fault
+Park Street Wakad,missing,2026-01-05 09:30:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-01-05 17:30:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-01-05 18:15:00,3.5,14 readings missing,fault
+Hadapsar,missing,2026-01-05 21:45:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-01-05 22:00:00,9.5,38 readings missing,fault
+Mhada Colony,missing,2026-01-06 01:00:00,5.75,23 readings missing,fault
+Gavalinagar,sunlight,2026-01-06 04:45:00,1.75,43 to 55 W/m²,fault
+Mhada Colony,missing,2026-01-06 09:00:00,4.25,17 readings missing,fault
+Transport Nagar,missing,2026-01-06 10:15:00,29.25,117 readings missing,fault
+Savta Mali Nagar,missing,2026-01-06 10:30:00,4.25,17 readings missing,fault
+Dhankawadi,missing,2026-01-06 14:45:00,2.0,8 readings missing,fault
+Bhumkar Nagar,missing,2026-01-06 16:30:00,4.75,19 readings missing,fault
+Hadapsar,missing,2026-01-06 21:45:00,6.75,27 readings missing,fault
+Savta Mali Nagar,missing,2026-01-06 22:45:00,11.25,45 readings missing,fault
+Hadapsar,missing,2026-01-07 05:45:00,2.75,11 readings missing,fault
+Bhumkar Nagar,missing,2026-01-07 06:30:00,3.75,15 readings missing,fault
+Savta Mali Nagar,limits,2026-01-07 10:30:00,0.25,0 to 0 µg/m³,fault
+Hadapsar,humidity,2026-01-07 12:45:00,23.75,0 to 0 %,fault
+Hadapsar,temperature,2026-01-07 12:45:00,23.75,0 to 0 °C,fault
+Bhosari,temperature,2026-01-07 15:15:00,50.75,-25 to 25 °C,fault
+Bhosari,missing,2026-01-07 15:30:00,24.25,97 readings missing,fault
+Bhumkar Nagar,missing,2026-01-07 16:30:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-01-07 16:30:00,119.75,479 readings missing,fault
+Gavalinagar,sunlight,2026-01-07 18:45:00,126.75,0 to 667 W/m²,fault
+Hadapsar,missing,2026-01-07 21:45:00,3.75,15 readings missing,fault
+Shivajinagar,missing,2026-01-07 23:00:00,24.0,96 readings missing,fault
+Bhumkar Nagar,missing,2026-01-07 23:30:00,5.75,23 readings missing,fault
+Hadapsar,missing,2026-01-08 08:00:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-01-08 14:00:00,12.0,48 readings missing,fault
+Dhankawadi,stuck,2026-01-08 22:00:00,17.5,"161 µg/m³, 70 times in a row",fault
+Hadapsar,missing,2026-01-08 22:00:00,8.75,35 readings missing,fault
+Bhumkar Nagar,missing,2026-01-09 07:15:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-01-09 15:30:00,68.75,275 readings missing,fault
+Bhumkar Nagar,missing,2026-01-09 16:15:00,6.75,27 readings missing,fault
+Bhosari,missing,2026-01-09 18:00:00,232.75,931 readings missing,fault
+Hadapsar,missing,2026-01-09 21:00:00,7.75,31 readings missing,fault
+Shivajinagar,missing,2026-01-09 23:30:00,24.5,98 readings missing,fault
+Gavalinagar,missing,2026-01-10 10:00:00,6.25,25 readings missing,fault
+Hadapsar,missing,2026-01-10 21:00:00,6.75,27 readings missing,fault
+Bhumkar Nagar,missing,2026-01-10 22:15:00,5.75,23 readings missing,fault
+Mhada Colony,missing,2026-01-11 03:00:00,35.5,142 readings missing,fault
+Bhumkar Nagar,missing,2026-01-11 16:15:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-01-11 21:00:00,5.75,23 readings missing,fault
+Shivajinagar,missing,2026-01-11 23:30:00,24.5,98 readings missing,fault
+Bhumkar Nagar,missing,2026-01-12 11:15:00,2.75,11 readings missing,fault
+Dhankawadi,humidity,2026-01-12 12:15:00,38.5,-21 to 226 %,fault
+Dhankawadi,temperature,2026-01-12 12:15:00,38.5,78 to 80 °C,fault
+Thergaon,limits,2026-01-12 14:15:00,0.25,0 to 0 µg/m³,fault
+Panchawati Pashan,missing,2026-01-12 14:45:00,17.25,69 readings missing,fault
+Hadapsar,humidity,2026-01-12 15:30:00,5.25,0 to 0 %,fault
+Hadapsar,missing,2026-01-12 15:30:00,5.25,21 readings missing,fault
+Hadapsar,temperature,2026-01-12 15:30:00,5.25,0 to 0 °C,fault
+Bhumkar Nagar,missing,2026-01-12 16:15:00,4.75,19 readings missing,fault
+Dhankawadi,sunlight,2026-01-12 18:45:00,32.0,26 to 29 W/m²,fault
+Pune University,missing,2026-01-13 09:00:00,4.0,16 readings missing,fault
+Shivajinagar,humidity,2026-01-13 16:15:00,0.5,0 to 0 %,fault
+Shivajinagar,temperature,2026-01-13 16:15:00,0.5,0 to 0 °C,fault
+Katraj Dairy,missing,2026-01-14 01:45:00,3.25,13 readings missing,fault
+Dhankawadi,missing,2026-01-14 02:45:00,156.0,624 readings missing,fault
+Hadapsar,missing,2026-01-14 08:00:00,3.75,15 readings missing,fault
+Savta Mali Nagar,missing,2026-01-14 08:00:00,2.25,9 readings missing,fault
+Katraj Dairy,missing,2026-01-14 11:45:00,19.25,77 readings missing,fault
+Shivajinagar,missing,2026-01-14 23:00:00,25.0,100 readings missing,fault
+Hadapsar,missing,2026-01-15 00:45:00,10.25,41 readings missing,fault
+Hadapsar,humidity,2026-01-15 10:30:00,0.5,0 to 0 %,fault
+Hadapsar,temperature,2026-01-15 10:30:00,0.5,0 to 0 °C,fault
+Bhumkar Nagar,missing,2026-01-15 11:00:00,3.0,12 readings missing,fault
+Hadapsar,missing,2026-01-15 21:00:00,5.75,23 readings missing,fault
+Bhumkar Nagar,missing,2026-01-16 15:15:00,4.75,19 readings missing,fault
+Gavalinagar,missing,2026-01-16 21:00:00,4.25,17 readings missing,fault
+Gavalinagar,missing,2026-01-17 20:45:00,38.25,153 readings missing,fault
+Shivajinagar,humidity,2026-01-19 09:45:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-01-19 09:45:00,0.25,0 to 0 °C,fault
+Transport Nagar,missing,2026-01-20 06:00:00,12.75,51 readings missing,fault
+Hadapsar,missing,2026-01-20 08:00:00,2.75,11 readings missing,fault
+Shivajinagar,missing,2026-01-20 08:15:00,10.0,40 readings missing,fault
+Bhosari,temperature,2026-01-20 13:30:00,124.0,-4 to 45 °C,fault
+Dhankawadi,humidity,2026-01-20 14:45:00,25.25,193 to 227 %,fault
+Dhankawadi,temperature,2026-01-20 14:45:00,25.25,80 to 80 °C,fault
+Dhankawadi,sunlight,2026-01-20 18:45:00,1547.5,-15 to 238 W/m²,fault
+Transport Nagar,missing,2026-01-20 19:15:00,17.0,68 readings missing,fault
+Shivajinagar,missing,2026-01-20 21:15:00,6.0,24 readings missing,fault
+Shivajinagar,missing,2026-01-21 04:00:00,12.25,49 readings missing,fault
+Hadapsar,missing,2026-01-21 06:00:00,2.75,11 readings missing,fault
+Savta Mali Nagar,missing,2026-01-21 14:30:00,43.0,172 readings missing,fault
+Bhumkar Nagar,missing,2026-01-21 15:15:00,4.75,19 readings missing,fault
+Transport Nagar,missing,2026-01-21 15:30:00,4.75,19 readings missing,fault
+Katraj Dairy,sunlight,2026-01-22 06:00:00,0.25,128 to 128 W/m²,fault
+Katraj Dairy,missing,2026-01-22 06:15:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-01-22 15:30:00,2.75,11 readings missing,fault
+Bhumkar Nagar,missing,2026-01-22 16:15:00,4.75,19 readings missing,fault
+Hadapsar,missing,2026-01-22 23:00:00,2.75,11 readings missing,fault
+Shivajinagar,missing,2026-01-22 23:00:00,25.0,100 readings missing,fault
+Bhumkar Nagar,missing,2026-01-23 07:45:00,2.25,9 readings missing,fault
+Hadapsar,missing,2026-01-23 08:00:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-01-23 11:30:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-01-23 23:30:00,2.5,10 readings missing,fault
+Hadapsar,missing,2026-01-24 11:30:00,72.25,289 readings missing,fault
+Transport Nagar,missing,2026-01-24 11:30:00,2.75,11 readings missing,fault
+Katraj Dairy,missing,2026-01-24 15:30:00,20.0,80 readings missing,fault
+Transport Nagar,missing,2026-01-24 15:30:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-01-24 22:45:00,12.0,48 readings missing,fault
+Gavalinagar,missing,2026-01-25 00:30:00,5.25,21 readings missing,fault
+Gavalinagar,sunlight,2026-01-25 06:30:00,0.5,29 to 32 W/m²,fault
+Transport Nagar,missing,2026-01-25 11:30:00,2.75,11 readings missing,fault
+Shivajinagar,humidity,2026-01-26 01:45:00,0.5,0 to 0 %,fault
+Shivajinagar,temperature,2026-01-26 01:45:00,0.5,0 to 0 °C,fault
+Shivajinagar,missing,2026-01-26 13:30:00,3.75,15 readings missing,fault
+Thergaon,missing,2026-01-26 15:15:00,4.0,16 readings missing,fault
+Pune University,missing,2026-01-26 19:00:00,49.5,198 readings missing,fault
+Shivajinagar,missing,2026-01-26 22:30:00,25.5,102 readings missing,fault
+Gavalinagar,sunlight,2026-01-27 04:15:00,50.75,0 to 622 W/m²,fault
+Hadapsar,humidity,2026-01-27 10:45:00,0.75,0 to 0 %,fault
+Hadapsar,temperature,2026-01-27 10:45:00,0.75,0 to 0 °C,fault
+Transport Nagar,missing,2026-01-27 11:30:00,2.75,11 readings missing,fault
+Bhumkar Nagar,missing,2026-01-27 14:15:00,3.25,13 readings missing,fault
+Thergaon,sunlight,2026-01-28 06:45:00,0.25,78 to 78 W/m²,fault
+Shivajinagar,missing,2026-01-28 10:30:00,4.25,17 readings missing,fault
+Dhankawadi,missing,2026-01-28 13:00:00,6.5,26 readings missing,fault
+Bhosari,temperature,2026-01-28 14:30:00,580.25,-10 to 44 °C,fault
+Katraj Dairy,missing,2026-01-28 19:00:00,27.0,108 readings missing,fault
+Transport Nagar,missing,2026-01-29 11:30:00,2.0,8 readings missing,fault
+Hadapsar,humidity,2026-01-29 14:15:00,0.25,0 to 0 %,fault
+Hadapsar,temperature,2026-01-29 14:15:00,0.25,0 to 0 °C,fault
+Mhada Colony,missing,2026-01-29 23:15:00,12.25,49 readings missing,fault
+Bhumkar Nagar,missing,2026-01-30 16:00:00,4.75,19 readings missing,fault
+Shivajinagar,missing,2026-01-30 23:00:00,24.0,96 readings missing,fault
+Gavalinagar,sunlight,2026-01-31 03:30:00,27.5,0 to 546 W/m²,fault
+Dhankawadi,missing,2026-01-31 10:45:00,11.5,46 readings missing,fault
+Transport Nagar,missing,2026-01-31 10:45:00,7.75,31 readings missing,fault
+Bhumkar Nagar,missing,2026-01-31 11:45:00,12.25,49 readings missing,fault
+Shivajinagar,missing,2026-01-31 23:30:00,71.5,286 readings missing,fault
+Hadapsar,missing,2026-02-01 01:00:00,3.75,15 readings missing,fault
+Hadapsar,missing,2026-02-01 06:00:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-02-01 10:45:00,2.75,11 readings missing,fault
+Gavalinagar,limits,2026-02-01 11:45:00,0.75,0 to 0 µg/m³,fault
+Mhada Colony,missing,2026-02-02 10:45:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-02-02 10:45:00,8.75,35 readings missing,fault
+Hadapsar,humidity,2026-02-02 13:30:00,0.25,0 to 0 %,fault
+Hadapsar,temperature,2026-02-02 13:30:00,0.25,0 to 0 °C,fault
+Shivajinagar,humidity,2026-02-02 13:45:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-02-02 13:45:00,0.25,0 to 0 °C,fault
+Gavalinagar,missing,2026-02-02 14:45:00,3.25,13 readings missing,fault
+Thergaon,missing,2026-02-02 15:15:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-02-02 17:00:00,3.75,15 readings missing,fault
+Hadapsar,missing,2026-02-02 22:00:00,18.25,73 readings missing,fault
+Dhankawadi,missing,2026-02-03 03:45:00,5.5,22 readings missing,fault
+Gavalinagar,sunlight,2026-02-03 05:30:00,1.5,26 to 47 W/m²,fault
+Bhumkar Nagar,missing,2026-02-03 10:45:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-02-03 10:45:00,6.5,26 readings missing,fault
+Pune University,missing,2026-02-03 15:30:00,6.25,25 readings missing,fault
+Bhumkar Nagar,missing,2026-02-03 15:45:00,8.25,33 readings missing,fault
+Thergaon,missing,2026-02-03 18:30:00,2.25,9 readings missing,fault
+Hadapsar,missing,2026-02-03 21:45:00,7.75,31 readings missing,fault
+Thergaon,limits,2026-02-03 22:15:00,1.0,985 to 988 µg/m³,fault
+Shivajinagar,missing,2026-02-03 23:30:00,71.5,286 readings missing,fault
+Thergaon,sunlight,2026-02-04 06:45:00,0.25,52 to 52 W/m²,fault
+Bhumkar Nagar,missing,2026-02-04 07:15:00,5.0,20 readings missing,fault
+Park Street Wakad,missing,2026-02-04 09:30:00,3.25,13 readings missing,fault
+Thergaon,missing,2026-02-04 12:15:00,4.0,16 readings missing,fault
+Bhumkar Nagar,missing,2026-02-04 12:30:00,11.5,46 readings missing,fault
+Park Street Wakad,missing,2026-02-04 13:00:00,2.75,11 readings missing,fault
+Hadapsar,humidity,2026-02-04 16:30:00,1561.0,0 to 0 %,fault
+Hadapsar,temperature,2026-02-04 16:30:00,1561.0,-32 to 0 °C,fault
+Thergaon,missing,2026-02-04 17:15:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-02-04 21:45:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-02-05 00:15:00,6.5,26 readings missing,fault
+Mhada Colony,missing,2026-02-05 01:00:00,7.5,30 readings missing,fault
+Pune University,sunlight,2026-02-05 02:15:00,1.0,45 to 75 W/m²,fault
+Bhosari,missing,2026-02-05 10:15:00,2.25,9 readings missing,fault
+Savta Mali Nagar,missing,2026-02-05 12:00:00,5.25,21 readings missing,fault
+Thergaon,missing,2026-02-05 12:30:00,4.25,17 readings missing,fault
+Bhosari,missing,2026-02-05 16:00:00,2.5,10 readings missing,fault
+Dhankawadi,swapped,2026-02-05 19:30:00,3.25,"PM2.5 58, PM10 47 µg/m³",fault
+Hadapsar,missing,2026-02-05 21:45:00,3.75,15 readings missing,fault
+Dhankawadi,swapped,2026-02-05 23:15:00,0.5,"PM2.5 86, PM10 7 µg/m³",fault
+Dhankawadi,missing,2026-02-05 23:45:00,38.5,154 readings missing,fault
+Mhada Colony,missing,2026-02-06 03:45:00,3.75,15 readings missing,fault
+Gavalinagar,sunlight,2026-02-06 04:30:00,26.5,0 to 588 W/m²,fault
+Hadapsar,missing,2026-02-06 06:45:00,2.75,11 readings missing,fault
+Shivajinagar,humidity,2026-02-06 08:15:00,1.0,0 to 0 %,fault
+Shivajinagar,temperature,2026-02-06 08:15:00,1.0,0 to 0 °C,fault
+Thergaon,missing,2026-02-06 09:45:00,5.5,22 readings missing,fault
+Mhada Colony,missing,2026-02-06 17:15:00,6.75,27 readings missing,fault
+Hadapsar,missing,2026-02-06 19:45:00,2.75,11 readings missing,fault
+Shivajinagar,missing,2026-02-06 23:30:00,24.5,98 readings missing,fault
+Hadapsar,missing,2026-02-06 23:45:00,5.75,23 readings missing,fault
+Bhumkar Nagar,missing,2026-02-07 02:15:00,3.25,13 readings missing,fault
+Pune University,missing,2026-02-07 02:30:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-02-07 06:45:00,5.75,23 readings missing,fault
+Hadapsar,missing,2026-02-07 19:45:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-02-07 23:30:00,11.0,44 readings missing,fault
+Hadapsar,missing,2026-02-08 03:45:00,6.75,27 readings missing,fault
+Pune University,missing,2026-02-08 12:00:00,70.0,280 readings missing,fault
+Gavalinagar,missing,2026-02-08 12:30:00,2.5,10 readings missing,fault
+Hadapsar,missing,2026-02-08 20:00:00,15.0,60 readings missing,fault
+Gavalinagar,sunlight,2026-02-09 05:30:00,49.25,16 to 679 W/m²,fault
+Bhumkar Nagar,missing,2026-02-09 09:15:00,3.25,13 readings missing,fault
+Dhankawadi,missing,2026-02-09 09:15:00,3.25,13 readings missing,fault
+Transport Nagar,missing,2026-02-09 10:15:00,3.75,15 readings missing,fault
+Bhumkar Nagar,missing,2026-02-09 12:45:00,20.25,81 readings missing,fault
+Hadapsar,missing,2026-02-09 21:00:00,5.5,22 readings missing,fault
+Hadapsar,missing,2026-02-10 07:45:00,5.75,23 readings missing,fault
+Thergaon,missing,2026-02-10 15:00:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-02-10 15:45:00,3.75,15 readings missing,fault
+Hadapsar,missing,2026-02-10 19:45:00,17.75,71 readings missing,fault
+Shivajinagar,missing,2026-02-10 23:00:00,24.0,96 readings missing,fault
+Bhosari,missing,2026-02-11 13:45:00,4.25,17 readings missing,fault
+Bhumkar Nagar,missing,2026-02-11 17:30:00,4.0,16 readings missing,fault
+Dhankawadi,missing,2026-02-11 17:45:00,14.75,59 readings missing,fault
+Savta Mali Nagar,missing,2026-02-11 18:45:00,16.75,67 readings missing,fault
+Pune University,sunlight,2026-02-11 19:00:00,11.25,0 to 48 W/m²,fault
+Hadapsar,missing,2026-02-11 21:45:00,4.75,19 readings missing,fault
+Shivajinagar,missing,2026-02-11 23:30:00,95.5,382 readings missing,fault
+Transport Nagar,missing,2026-02-12 03:00:00,10.0,40 readings missing,fault
+Bhosari,missing,2026-02-12 13:15:00,4.5,18 readings missing,fault
+Bhosari,missing,2026-02-12 18:30:00,18.0,72 readings missing,fault
+Hadapsar,missing,2026-02-12 21:45:00,13.75,55 readings missing,fault
+Bhumkar Nagar,missing,2026-02-13 10:15:00,23.5,94 readings missing,fault
+Dhankawadi,missing,2026-02-13 10:15:00,2.0,8 readings missing,fault
+Dhankawadi,missing,2026-02-13 13:00:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-02-13 19:00:00,11.75,30 to 42 W/m²,fault
+Hadapsar,missing,2026-02-13 22:45:00,12.75,51 readings missing,fault
+Bhumkar Nagar,missing,2026-02-14 10:00:00,49.0,196 readings missing,fault
+Hadapsar,missing,2026-02-14 21:45:00,7.75,31 readings missing,fault
+Hadapsar,missing,2026-02-15 07:45:00,2.75,11 readings missing,fault
+Gavalinagar,sunlight,2026-02-15 23:00:00,7.75,21 to 48 W/m²,fault
+Shivajinagar,missing,2026-02-15 23:30:00,72.5,290 readings missing,fault
+Hadapsar,missing,2026-02-16 00:45:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-02-16 07:45:00,2.75,11 readings missing,fault
+Bhumkar Nagar,missing,2026-02-16 11:45:00,73.5,294 readings missing,fault
+Gavalinagar,missing,2026-02-16 15:00:00,3.25,13 readings missing,fault
+Hadapsar,missing,2026-02-17 07:45:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-02-17 15:00:00,4.0,16 readings missing,fault
+Hadapsar,missing,2026-02-17 16:15:00,3.5,14 readings missing,fault
+Pune University,sunlight,2026-02-17 23:30:00,27.0,0 to 360 W/m²,fault
+Katraj Dairy,missing,2026-02-18 17:45:00,17.5,70 readings missing,fault
+Thergaon,stuck,2026-02-18 21:15:00,3.0,"103 µg/m³, 12 times in a row",fault
+Dhankawadi,missing,2026-02-19 09:45:00,6.0,24 readings missing,fault
+Bhosari,stuck,2026-02-19 14:45:00,3.0,"87 µg/m³, 12 times in a row",fault
+Bhumkar Nagar,sunlight,2026-02-19 19:00:00,107.75,51 to 208 W/m²,fault
+Dhankawadi,missing,2026-02-19 19:45:00,19.0,76 readings missing,fault
+Gavalinagar,sunlight,2026-02-19 20:15:00,47.5,0 to 704 W/m²,fault
+Pune University,missing,2026-02-19 23:00:00,2.5,10 readings missing,fault
+Shivajinagar,missing,2026-02-19 23:30:00,96.5,386 readings missing,fault
+Mhada Colony,missing,2026-02-20 03:00:00,5.75,23 readings missing,fault
+Hadapsar,missing,2026-02-20 15:00:00,4.5,18 readings missing,fault
+Mhada Colony,missing,2026-02-20 19:00:00,14.75,59 readings missing,fault
+Hadapsar,missing,2026-02-20 19:45:00,3.25,13 readings missing,fault
+Hadapsar,missing,2026-02-21 04:00:00,3.75,15 readings missing,fault
+Pune University,missing,2026-02-21 04:30:00,2.0,8 readings missing,fault
+Pune University,missing,2026-02-21 09:30:00,2.25,9 readings missing,fault
+Shivajinagar,humidity,2026-02-21 12:45:00,0.5,0 to 0 %,fault
+Shivajinagar,temperature,2026-02-21 12:45:00,0.5,0 to 0 °C,fault
+Bhosari,missing,2026-02-21 20:45:00,23.0,92 readings missing,fault
+Bhosari,temperature,2026-02-22 19:45:00,408.5,-16 to 40 °C,fault
+Gavalinagar,sunlight,2026-02-22 20:30:00,31.0,2 to 612 W/m²,fault
+Pune University,sunlight,2026-02-23 20:45:00,31.0,0 to 418 W/m²,fault
+Bhumkar Nagar,missing,2026-02-24 11:45:00,30.0,120 readings missing,fault
+Shivajinagar,missing,2026-02-24 23:30:00,23.5,94 readings missing,fault
+Bhumkar Nagar,sunlight,2026-02-25 19:00:00,347.5,0 to 643 W/m²,fault
+Park Street Wakad,missing,2026-02-25 22:45:00,8.5,34 readings missing,fault
+Katraj Dairy,missing,2026-02-25 23:30:00,9.0,36 readings missing,fault
+Shivajinagar,missing,2026-02-25 23:30:00,17.75,71 readings missing,fault
+Bhumkar Nagar,spike,2026-02-26 06:15:00,0.25,"74, then 154, then 63 µg/m³",fault
+Katraj Dairy,missing,2026-02-26 11:45:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-02-26 18:15:00,3.25,13 readings missing,fault
+Gavalinagar,sunlight,2026-02-26 19:45:00,35.0,0 to 782 W/m²,fault
+Katraj Dairy,missing,2026-02-26 21:30:00,12.0,48 readings missing,fault
+Transport Nagar,missing,2026-02-27 00:30:00,88.25,353 readings missing,fault
+Pune University,sunlight,2026-02-27 03:45:00,73.5,0 to 468 W/m²,fault
+Bhumkar Nagar,spike,2026-02-28 06:15:00,0.25,"65, then 138, then 55 µg/m³",fault
+Gavalinagar,sunlight,2026-03-02 04:15:00,2.5,20 to 25 W/m²,fault
+Bhosari,missing,2026-03-02 10:30:00,2.5,10 readings missing,fault
+Shivajinagar,humidity,2026-03-02 11:15:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-03-02 11:15:00,0.25,0 to 0 °C,fault
+Park Street Wakad,missing,2026-03-02 15:45:00,2.0,8 readings missing,fault
+Transport Nagar,temperature,2026-03-02 16:45:00,289.75,-29 to -21 °C,fault
+Gavalinagar,sunlight,2026-03-03 20:45:00,176.0,0 to 702 W/m²,fault
+Katraj Dairy,missing,2026-03-03 21:00:00,12.0,48 readings missing,fault
+Savta Mali Nagar,missing,2026-03-04 03:30:00,6.0,24 readings missing,fault
+Bhumkar Nagar,missing,2026-03-04 12:30:00,9.25,37 readings missing,fault
+Savta Mali Nagar,swapped,2026-03-05 07:30:00,0.75,"PM2.5 80, PM10 77 µg/m³",fault
+Pune University,missing,2026-03-05 09:45:00,100.25,401 readings missing,fault
+Katraj Dairy,missing,2026-03-05 18:45:00,2.25,9 readings missing,fault
+Katraj Dairy,missing,2026-03-05 21:15:00,3.25,13 readings missing,fault
+Katraj Dairy,missing,2026-03-06 00:45:00,7.0,28 readings missing,fault
+Dhankawadi,missing,2026-03-06 07:30:00,5.0,20 readings missing,fault
+Katraj Dairy,missing,2026-03-06 09:30:00,2.5,10 readings missing,fault
+Savta Mali Nagar,missing,2026-03-06 14:45:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-03-06 17:00:00,3.25,13 readings missing,fault
+Park Street Wakad,missing,2026-03-08 04:15:00,7.0,28 readings missing,fault
+Bhumkar Nagar,spike,2026-03-08 11:15:00,0.25,"225, then 514, then 225 µg/m³",fault
+Shivajinagar,humidity,2026-03-08 15:30:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-03-08 15:30:00,0.25,0 to 0 °C,fault
+Park Street Wakad,missing,2026-03-08 23:30:00,9.25,37 readings missing,fault
+Park Street Wakad,missing,2026-03-09 10:15:00,3.25,13 readings missing,fault
+Katraj Dairy,missing,2026-03-09 10:30:00,191.0,764 readings missing,fault
+Mhada Colony,missing,2026-03-09 10:30:00,2.5,10 readings missing,fault
+Savta Mali Nagar,missing,2026-03-09 10:45:00,5.0,20 readings missing,fault
+Hadapsar,missing,2026-03-09 11:30:00,3.25,13 readings missing,fault
+Pune University,sunlight,2026-03-09 19:45:00,202.75,0 to 504 W/m²,fault
+Thergaon,missing,2026-03-10 10:00:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-03-10 16:45:00,4.25,17 readings missing,fault
+Bhumkar Nagar,missing,2026-03-11 04:45:00,5.5,22 readings missing,fault
+Savta Mali Nagar,missing,2026-03-11 16:30:00,17.0,68 readings missing,fault
+Panchawati Pashan,missing,2026-03-11 17:45:00,14.5,58 readings missing,fault
+Gavalinagar,sunlight,2026-03-12 06:15:00,120.25,0 to 645 W/m²,fault
+Bhumkar Nagar,missing,2026-03-12 06:45:00,2.0,8 readings missing,fault
+Bhosari,missing,2026-03-12 09:45:00,25.0,100 readings missing,fault
+Gavalinagar,missing,2026-03-12 11:30:00,2.0,8 readings missing,fault
+Bhumkar Nagar,missing,2026-03-12 13:15:00,18.5,74 readings missing,fault
+Savta Mali Nagar,missing,2026-03-12 13:15:00,4.25,17 readings missing,fault
+Shivajinagar,missing,2026-03-12 14:15:00,3.5,14 readings missing,fault
+Hadapsar,drift,2026-03-13 08:00:00,62.0,for about 2.6 days,fault
+Bhosari,temperature,2026-03-13 10:45:00,579.75,-16 to 52 °C,fault
+Bhumkar Nagar,sunlight,2026-03-13 19:15:00,443.0,25 to 684 W/m²,fault
+Gavalinagar,missing,2026-03-14 15:15:00,5.25,21 readings missing,fault
+Transport Nagar,missing,2026-03-14 19:45:00,25.25,101 readings missing,fault
+Hadapsar,missing,2026-03-15 02:45:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-03-15 22:30:00,10.5,42 readings missing,fault
+Transport Nagar,temperature,2026-03-16 09:00:00,1780.5,-30 to -19 °C,fault
+Transport Nagar,missing,2026-03-16 10:15:00,3.75,15 readings missing,fault
+Savta Mali Nagar,missing,2026-03-17 04:45:00,6.75,27 readings missing,fault
+Savta Mali Nagar,missing,2026-03-17 17:00:00,19.5,78 readings missing,fault
+Thergaon,missing,2026-03-17 17:15:00,4.25,17 readings missing,fault
+Katraj Dairy,missing,2026-03-17 20:45:00,7.25,29 readings missing,fault
+Hadapsar,missing,2026-03-18 11:45:00,2.25,9 readings missing,fault
+Bhumkar Nagar,missing,2026-03-18 12:00:00,8.0,32 readings missing,fault
+Savta Mali Nagar,missing,2026-03-18 12:45:00,4.25,17 readings missing,fault
+Park Street Wakad,missing,2026-03-18 21:15:00,11.75,47 readings missing,fault
+Katraj Dairy,drift,2026-03-18 22:00:00,27.0,for about 1.1 days,fault
+Savta Mali Nagar,missing,2026-03-19 12:45:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-03-19 14:00:00,16.5,66 readings missing,fault
+Savta Mali Nagar,missing,2026-03-19 20:30:00,3.5,14 readings missing,fault
+Pune University,sunlight,2026-03-20 22:45:00,4.5,28 to 45 W/m²,fault
+Savta Mali Nagar,missing,2026-03-21 00:30:00,24.0,96 readings missing,fault
+Transport Nagar,missing,2026-03-21 18:45:00,2.0,8 readings missing,fault
+Mhada Colony,missing,2026-03-22 03:00:00,30.25,121 readings missing,fault
+Thergaon,missing,2026-03-22 18:15:00,19.5,78 readings missing,fault
+Pune University,sunlight,2026-03-22 20:30:00,0.25,33 to 33 W/m²,fault
+Hadapsar,missing,2026-03-23 06:00:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-03-23 13:15:00,2.0,8 readings missing,fault
+Savta Mali Nagar,missing,2026-03-24 03:00:00,8.5,34 readings missing,fault
+Mhada Colony,stuck,2026-03-24 05:30:00,3.0,"117 µg/m³, 12 times in a row",fault
+Katraj Dairy,missing,2026-03-24 15:45:00,2.25,9 readings missing,fault
+Pune University,missing,2026-03-24 19:30:00,21.75,87 readings missing,fault
+Thergaon,stuck,2026-03-25 14:30:00,3.0,"75 µg/m³, 12 times in a row",fault
+Pune University,sunlight,2026-03-25 21:15:00,102.25,1 to 615 W/m²,fault
+Park Street Wakad,missing,2026-03-26 05:45:00,4.75,19 readings missing,fault
+Bhosari,missing,2026-03-26 13:15:00,24.0,96 readings missing,fault
+Katraj Dairy,missing,2026-03-26 13:45:00,2.5,10 readings missing,fault
+Dhankawadi,missing,2026-03-26 15:30:00,21.25,85 readings missing,fault
+Dhankawadi,sunlight,2026-03-27 19:15:00,3154.75,183 to 236.4 W/m²,fault
+Thergaon,missing,2026-03-29 09:00:00,24.75,99 readings missing,fault
+Bhosari,missing,2026-03-29 10:15:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-03-29 23:30:00,74.0,0 to 712 W/m²,fault
+Pune University,missing,2026-03-30 03:30:00,5.5,22 readings missing,fault
+Pune University,missing,2026-03-30 11:00:00,5.25,21 readings missing,fault
+Bhosari,missing,2026-03-30 11:15:00,3.25,13 readings missing,fault
+Dhankawadi,temperature,2026-03-30 13:00:00,0.25,0 to 0 °C,fault
+Park Street Wakad,missing,2026-03-30 14:30:00,15.0,60 readings missing,fault
+Katraj Dairy,missing,2026-03-30 15:45:00,3.0,12 readings missing,fault
+Pune University,missing,2026-03-30 17:30:00,58.0,232 readings missing,fault
+Park Street Wakad,missing,2026-03-31 12:45:00,21.25,85 readings missing,fault
+Mhada Colony,missing,2026-04-01 10:30:00,2.25,9 readings missing,fault
+Bhosari,missing,2026-04-01 10:45:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-04-01 12:00:00,3.25,13 readings missing,fault
+Katraj Dairy,missing,2026-04-01 13:00:00,4.5,18 readings missing,fault
+Bhumkar Nagar,missing,2026-04-01 19:15:00,16.0,64 readings missing,fault
+Park Street Wakad,missing,2026-04-02 02:45:00,2.25,9 readings missing,fault
+Dhankawadi,missing,2026-04-02 03:15:00,2.25,9 readings missing,fault
+Pune University,sunlight,2026-04-02 03:30:00,242.5,0 to 928 W/m²,fault
+Gavalinagar,missing,2026-04-02 04:45:00,29.25,117 readings missing,fault
+Bhosari,missing,2026-04-02 07:15:00,7.75,31 readings missing,fault
+Shivajinagar,missing,2026-04-02 09:30:00,5.0,20 readings missing,fault
+Katraj Dairy,missing,2026-04-02 14:45:00,5.75,23 readings missing,fault
+Hadapsar,missing,2026-04-02 15:15:00,6.0,24 readings missing,fault
+Pune University,missing,2026-04-02 15:15:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-04-02 19:00:00,2.25,9 readings missing,fault
+Bhumkar Nagar,sunlight,2026-04-02 19:15:00,35.0,0 to 676 W/m²,fault
+Bhumkar Nagar,missing,2026-04-03 10:15:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-04-03 17:30:00,16.75,67 readings missing,fault
+Shivajinagar,humidity,2026-04-04 06:00:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-04-04 06:00:00,0.25,0 to 0 °C,fault
+Thergaon,drift,2026-04-04 13:00:00,36.0,for about 1.5 days,fault
+Park Street Wakad,missing,2026-04-05 09:30:00,4.25,17 readings missing,fault
+Park Street Wakad,missing,2026-04-05 18:00:00,4.25,17 readings missing,fault
+Bhumkar Nagar,sunlight,2026-04-05 19:15:00,202.75,14 to 894 W/m²,fault
+Park Street Wakad,stuck,2026-04-06 03:00:00,3.0,"30 µg/m³, 12 times in a row",fault
+Bhosari,missing,2026-04-06 09:15:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-04-06 14:30:00,25.0,100 readings missing,fault
+Hadapsar,missing,2026-04-06 16:00:00,24.0,96 readings missing,fault
+Savta Mali Nagar,missing,2026-04-06 23:45:00,11.0,44 readings missing,fault
+Gavalinagar,missing,2026-04-07 11:45:00,23.5,94 readings missing,fault
+Transport Nagar,missing,2026-04-07 11:45:00,2.5,10 readings missing,fault
+Savta Mali Nagar,missing,2026-04-07 12:30:00,5.75,23 readings missing,fault
+Shivajinagar,humidity,2026-04-07 15:00:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-04-07 15:00:00,0.25,0 to 0 °C,fault
+Bhosari,temperature,2026-04-07 15:30:00,699.0,-17 to 44 °C,fault
+Bhosari,missing,2026-04-07 16:15:00,17.5,70 readings missing,fault
+Panchawati Pashan,missing,2026-04-07 17:45:00,6.25,25 readings missing,fault
+Park Street Wakad,missing,2026-04-08 11:30:00,9.0,36 readings missing,fault
+Gavalinagar,sunlight,2026-04-08 20:30:00,3.25,27 to 49 W/m²,fault
+Park Street Wakad,missing,2026-04-09 10:15:00,8.5,34 readings missing,fault
+Thergaon,missing,2026-04-09 12:30:00,3.25,13 readings missing,fault
+Bhosari,missing,2026-04-09 17:00:00,20.25,81 readings missing,fault
+Hadapsar,missing,2026-04-10 02:45:00,7.5,30 readings missing,fault
+Gavalinagar,missing,2026-04-10 17:15:00,8.25,33 readings missing,fault
+Hadapsar,missing,2026-04-10 17:30:00,68.25,273 readings missing,fault
+Katraj Dairy,missing,2026-04-12 00:00:00,7.5,30 readings missing,fault
+Park Street Wakad,missing,2026-04-12 07:00:00,2.0,8 readings missing,fault
+Pune University,missing,2026-04-12 10:45:00,66.75,267 readings missing,fault
+Park Street Wakad,missing,2026-04-12 13:15:00,3.25,13 readings missing,fault
+Bhosari,missing,2026-04-12 14:00:00,18.5,74 readings missing,fault
+Park Street Wakad,missing,2026-04-13 02:15:00,2.0,8 readings missing,fault
+Hadapsar,humidity,2026-04-13 10:00:00,76.5,0 to 0 %,fault
+Hadapsar,temperature,2026-04-13 10:00:00,76.5,-32 to 0 °C,fault
+Panchawati Pashan,missing,2026-04-13 12:15:00,5.0,20 readings missing,fault
+Gavalinagar,sunlight,2026-04-13 21:30:00,31.5,0 to 758 W/m²,fault
+Katraj Dairy,missing,2026-04-13 21:30:00,3.5,14 readings missing,fault
+Savta Mali Nagar,missing,2026-04-14 12:30:00,19.5,78 readings missing,fault
+Hadapsar,missing,2026-04-14 18:30:00,16.0,64 readings missing,fault
+Pune University,sunlight,2026-04-15 05:30:00,24.5,0 to 846 W/m²,fault
+Savta Mali Nagar,missing,2026-04-15 11:30:00,2.25,9 readings missing,fault
+Bhumkar Nagar,missing,2026-04-15 17:45:00,17.25,69 readings missing,fault
+Bhumkar Nagar,sunlight,2026-04-15 19:30:00,24.25,15 to 819 W/m²,fault
+Mhada Colony,missing,2026-04-15 21:00:00,15.0,60 readings missing,fault
+Hadapsar,missing,2026-04-16 12:15:00,95.0,380 readings missing,fault
+Bhosari,missing,2026-04-16 13:00:00,6.0,24 readings missing,fault
+Gavalinagar,missing,2026-04-16 13:15:00,3.25,13 readings missing,fault
+Katraj Dairy,missing,2026-04-17 12:45:00,237.0,948 readings missing,fault
+Gavalinagar,sunlight,2026-04-17 21:45:00,8.0,16 to 68 W/m²,fault
+Pune University,sunlight,2026-04-17 22:00:00,80.0,0 to 696 W/m²,fault
+Thergaon,drift,2026-04-18 02:00:00,63.0,for about 2.6 days,fault
+Park Street Wakad,missing,2026-04-18 15:00:00,2.5,10 readings missing,fault
+Bhumkar Nagar,spike,2026-04-18 16:15:00,0.25,"187, then 408, then 187 µg/m³",fault
+Shivajinagar,missing,2026-04-19 01:00:00,34.5,138 readings missing,fault
+Dhankawadi,missing,2026-04-19 01:30:00,30.5,122 readings missing,fault
+Savta Mali Nagar,missing,2026-04-19 05:45:00,31.75,127 readings missing,fault
+Panchawati Pashan,missing,2026-04-20 01:45:00,13.25,53 readings missing,fault
+Thergaon,missing,2026-04-20 02:30:00,5.0,20 readings missing,fault
+Bhumkar Nagar,spike,2026-04-20 07:15:00,0.25,"99, then 243, then 85 µg/m³",fault
+Thergaon,limits,2026-04-20 07:30:00,0.75,0 to 0 µg/m³,fault
+Shivajinagar,humidity,2026-04-20 10:30:00,24.25,0 to 14 %,fault
+Shivajinagar,temperature,2026-04-20 10:30:00,24.25,0 to 39 °C,fault
+Hadapsar,humidity,2026-04-20 11:15:00,942.25,0 to 0 %,fault
+Hadapsar,temperature,2026-04-20 11:15:00,942.25,-32 to 0 °C,fault
+Gavalinagar,missing,2026-04-20 12:30:00,4.0,16 readings missing,fault
+Gavalinagar,sunlight,2026-04-21 00:15:00,5.75,18 to 38 W/m²,fault
+Shivajinagar,missing,2026-04-21 00:15:00,9.75,39 readings missing,fault
+Gavalinagar,limits,2026-04-21 09:45:00,0.25,918 to 918 µg/m³,fault
+Gavalinagar,missing,2026-04-21 11:15:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-04-22 17:30:00,5.75,23 readings missing,fault
+Bhumkar Nagar,sunlight,2026-04-22 19:30:00,24.25,0 to 687 W/m²,fault
+Pune University,sunlight,2026-04-23 03:15:00,1.25,23 to 30 W/m²,fault
+Bhosari,missing,2026-04-23 12:45:00,9.75,39 readings missing,fault
+Bhumkar Nagar,missing,2026-04-23 12:45:00,3.25,13 readings missing,fault
+Gavalinagar,missing,2026-04-23 12:45:00,2.25,9 readings missing,fault
+Mhada Colony,stuck,2026-04-23 18:15:00,5.5,"69 µg/m³, 22 times in a row",fault
+Mhada Colony,stuck,2026-04-24 00:00:00,11.5,"69 µg/m³, 46 times in a row",fault
+Park Street Wakad,missing,2026-04-24 01:30:00,2.0,8 readings missing,fault
+Thergaon,missing,2026-04-24 09:30:00,2.25,9 readings missing,fault
+Mhada Colony,missing,2026-04-24 11:30:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-04-24 16:00:00,7.75,31 readings missing,fault
+Thergaon,limits,2026-04-25 12:45:00,0.25,0 to 0 µg/m³,fault
+Park Street Wakad,drift,2026-04-25 15:00:00,36.0,for about 1.5 days,fault
+Hadapsar,spike,2026-04-25 19:15:00,0.25,"41, then 117, then 41 µg/m³",fault
+Bhumkar Nagar,sunlight,2026-04-25 19:30:00,96.25,0 to 726 W/m²,fault
+Shivajinagar,missing,2026-04-25 20:45:00,17.0,68 readings missing,fault
+Shivajinagar,missing,2026-04-26 14:00:00,22.0,88 readings missing,fault
+Park Street Wakad,missing,2026-04-26 15:30:00,48.5,194 readings missing,fault
+Hadapsar,swapped,2026-04-27 02:45:00,0.5,"PM2.5 42, PM10 36 µg/m³",fault
+Dhankawadi,missing,2026-04-27 04:00:00,7.0,28 readings missing,fault
+Bhumkar Nagar,missing,2026-04-27 10:45:00,3.0,12 readings missing,fault
+Shivajinagar,stuck,2026-04-27 14:15:00,3.0,"82 µg/m³, 12 times in a row",fault
+Park Street Wakad,sunlight,2026-04-28 19:30:00,442.0,28 to 683 W/m²,fault
+Transport Nagar,missing,2026-04-29 00:30:00,7.75,31 readings missing,fault
+Shivajinagar,humidity,2026-04-29 12:00:00,5.25,0 to 12 %,fault
+Shivajinagar,temperature,2026-04-29 12:00:00,5.25,0 to 39 °C,fault
+Dhankawadi,missing,2026-04-30 06:45:00,4.75,19 readings missing,fault
+Gavalinagar,missing,2026-04-30 07:30:00,4.5,18 readings missing,fault
+Savta Mali Nagar,missing,2026-04-30 13:15:00,2.0,8 readings missing,fault
+Bhumkar Nagar,missing,2026-04-30 15:30:00,88.75,355 readings missing,fault
+Mhada Colony,missing,2026-04-30 21:30:00,2.0,8 readings missing,fault
+Thergaon,sunlight,2026-05-01 05:30:00,0.25,73 to 73 W/m²,fault
+Pune University,missing,2026-05-02 12:00:00,3.0,12 readings missing,fault
+Gavalinagar,sunlight,2026-05-03 04:15:00,0.25,22 to 22 W/m²,fault
+Gavalinagar,missing,2026-05-04 07:30:00,2.0,8 readings missing,fault
+Mhada Colony,missing,2026-05-04 14:30:00,2.75,11 readings missing,fault
+Bhumkar Nagar,sunlight,2026-05-04 19:30:00,648.25,0 to 723.2 W/m²,fault
+Gavalinagar,missing,2026-05-05 06:30:00,3.25,13 readings missing,fault
+Park Street Wakad,missing,2026-05-05 13:00:00,6.5,26 readings missing,fault
+Hadapsar,missing,2026-05-06 10:30:00,2.5,10 readings missing,fault
+Shivajinagar,humidity,2026-05-06 11:45:00,6.75,0 to 13 %,fault
+Shivajinagar,temperature,2026-05-06 11:45:00,6.75,0 to 38 °C,fault
+Katraj Dairy,missing,2026-05-06 23:45:00,2.5,10 readings missing,fault
+Gavalinagar,sunlight,2026-05-07 05:30:00,0.25,29 to 29 W/m²,fault
+Bhosari,missing,2026-05-07 09:45:00,14.25,57 readings missing,fault
+Park Street Wakad,missing,2026-05-07 10:00:00,2.25,9 readings missing,fault
+Shivajinagar,stuck,2026-05-07 12:15:00,3.0,"103 µg/m³, 12 times in a row",fault
+Bhosari,temperature,2026-05-08 10:00:00,264.0,-14 to 38.27 °C,fault
+Gavalinagar,missing,2026-05-08 13:00:00,2.25,9 readings missing,fault
+Katraj Dairy,missing,2026-05-08 14:30:00,25.25,101 readings missing,fault
+Gavalinagar,sunlight,2026-05-08 22:45:00,6.75,8 to 50 W/m²,fault
+Park Street Wakad,missing,2026-05-09 12:00:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-05-09 14:45:00,40.5,162 readings missing,fault
+Transport Nagar,missing,2026-05-10 23:45:00,16.25,65 readings missing,fault
+Dhankawadi,missing,2026-05-11 12:15:00,3.75,15 readings missing,fault
+Savta Mali Nagar,missing,2026-05-11 23:00:00,16.75,67 readings missing,fault
+Transport Nagar,missing,2026-05-12 14:00:00,23.25,93 readings missing,fault
+Savta Mali Nagar,missing,2026-05-12 16:00:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-05-12 22:30:00,7.25,48 to 66 W/m²,fault
+Bhumkar Nagar,missing,2026-05-13 06:45:00,2.5,10 readings missing,fault
+Bhumkar Nagar,missing,2026-05-13 11:00:00,3.75,15 readings missing,fault
+Park Street Wakad,missing,2026-05-13 20:00:00,2.0,8 readings missing,fault
+Bhosari,missing,2026-05-13 20:45:00,9.5,38 readings missing,fault
+Savta Mali Nagar,missing,2026-05-14 09:00:00,2.5,10 readings missing,fault
+Shivajinagar,missing,2026-05-14 10:00:00,2.25,9 readings missing,fault
+Gavalinagar,missing,2026-05-14 11:45:00,2.25,9 readings missing,fault
+Savta Mali Nagar,missing,2026-05-15 17:00:00,3.75,15 readings missing,fault
+Gavalinagar,sunlight,2026-05-16 04:30:00,1.25,36.9 to 43.4 W/m²,fault
+Gavalinagar,missing,2026-05-17 01:00:00,2.0,8 readings missing,fault
+Katraj Dairy,missing,2026-05-17 15:00:00,118.0,472 readings missing,fault
+Park Street Wakad,missing,2026-05-17 15:00:00,55.0,220 readings missing,fault
+Savta Mali Nagar,missing,2026-05-19 12:00:00,4.75,19 readings missing,fault
+Park Street Wakad,sunlight,2026-05-19 22:00:00,29.25,28.6 to 538.8 W/m²,fault
+Park Street Wakad,missing,2026-05-19 23:30:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-05-20 05:30:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-05-20 11:00:00,20.25,81 readings missing,fault
+Bhumkar Nagar,missing,2026-05-20 12:15:00,4.5,18 readings missing,fault
+Park Street Wakad,missing,2026-05-21 03:15:00,6.75,27 readings missing,fault
+Dhankawadi,missing,2026-05-21 06:15:00,2.0,8 readings missing,fault
+Savta Mali Nagar,missing,2026-05-21 06:30:00,4.75,19 readings missing,fault
+Transport Nagar,missing,2026-05-21 08:15:00,2.75,11 readings missing,fault
+Thergaon,missing,2026-05-21 08:45:00,3.25,13 readings missing,fault
+Park Street Wakad,missing,2026-05-21 11:00:00,97.0,388 readings missing,fault
+Shivajinagar,missing,2026-05-21 12:00:00,5.0,20 readings missing,fault
+Gavalinagar,missing,2026-05-21 22:30:00,9.0,36 readings missing,fault
+Dhankawadi,missing,2026-05-22 09:15:00,2.25,9 readings missing,fault
+Thergaon,drift,2026-05-22 10:00:00,84.0,for about 3.5 days,fault
+Dhankawadi,temperature,2026-05-22 16:00:00,18.5,48.61 to 69.97 °C,fault
+Bhosari,temperature,2026-05-22 16:15:00,7.25,48.03 to 53.37 °C,fault
+Shivajinagar,missing,2026-05-22 18:30:00,3.75,15 readings missing,fault
+Gavalinagar,sunlight,2026-05-22 22:00:00,7.75,12.1 to 60.5 W/m²,fault
+Bhosari,missing,2026-05-22 22:15:00,2.0,8 readings missing,fault
+Mhada Colony,missing,2026-05-23 01:30:00,56.0,224 readings missing,fault
+Dhankawadi,missing,2026-05-23 03:15:00,2.25,9 readings missing,fault
+Bhosari,missing,2026-05-23 04:15:00,2.0,8 readings missing,fault
+Bhosari,missing,2026-05-23 23:15:00,2.0,8 readings missing,fault
+Panchawati Pashan,missing,2026-05-24 09:15:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-05-24 11:30:00,21.25,85 readings missing,fault
+Dhankawadi,missing,2026-05-24 14:30:00,2.0,8 readings missing,fault
+Shivajinagar,missing,2026-05-24 17:30:00,6.5,26 readings missing,fault
+Shivajinagar,missing,2026-05-25 00:15:00,4.25,17 readings missing,fault
+Dhankawadi,missing,2026-05-25 06:15:00,2.25,9 readings missing,fault
+Katraj Dairy,missing,2026-05-25 10:45:00,4.0,16 readings missing,fault
+Park Street Wakad,sunlight,2026-05-25 19:30:00,226.25,28.6 to 677.3 W/m²,fault
+Dhankawadi,missing,2026-05-26 03:15:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-05-26 03:30:00,2.75,11 readings missing,fault
+Pune University,missing,2026-05-26 17:00:00,17.75,71 readings missing,fault
+Dhankawadi,missing,2026-05-26 17:45:00,3.5,14 readings missing,fault
+Park Street Wakad,missing,2026-05-27 12:00:00,5.75,23 readings missing,fault
+Gavalinagar,sunlight,2026-05-27 21:00:00,32.5,0 to 783.5 W/m²,fault
+Transport Nagar,missing,2026-05-28 07:00:00,3.0,12 readings missing,fault
+Transport Nagar,missing,2026-05-28 10:15:00,7.0,28 readings missing,fault
+Bhosari,temperature,2026-05-28 13:15:00,2.5,0.07 to 1.98 °C,fault
+Transport Nagar,missing,2026-05-28 17:30:00,5.25,21 readings missing,fault
+Transport Nagar,missing,2026-05-28 23:00:00,10.75,43 readings missing,fault
+Gavalinagar,missing,2026-05-29 01:30:00,2.0,8 readings missing,fault
+Bhumkar Nagar,missing,2026-05-29 02:45:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-05-29 10:45:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-05-29 13:30:00,52.0,208 readings missing,fault
+Hadapsar,missing,2026-05-29 17:30:00,281.75,1127 readings missing,fault
+Bhosari,temperature,2026-05-30 16:15:00,0.25,1.99 to 1.99 °C,fault
+Gavalinagar,sunlight,2026-05-30 22:00:00,3.25,17.8 to 25.3 W/m²,fault
+Transport Nagar,temperature,2026-05-31 17:30:00,1.25,-29.86 to -26.64 °C,fault
+Transport Nagar,missing,2026-05-31 18:45:00,3.0,12 readings missing,fault
+Transport Nagar,missing,2026-05-31 22:00:00,24.0,96 readings missing,fault
+Dhankawadi,missing,2026-06-01 12:45:00,3.25,13 readings missing,fault
+Panchawati Pashan,missing,2026-06-01 13:15:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-06-01 13:45:00,20.0,80 readings missing,fault
+Thergaon,missing,2026-06-01 13:45:00,20.25,81 readings missing,fault
+Transport Nagar,temperature,2026-06-02 08:15:00,338.5,-29.99 to -20.23 °C,fault
+Shivajinagar,missing,2026-06-02 10:00:00,2.75,11 readings missing,fault
+Savta Mali Nagar,missing,2026-06-02 10:30:00,2.5,10 readings missing,fault
+Bhosari,temperature,2026-06-02 13:00:00,26.5,-0.76 to 39.88 °C,fault
+Dhankawadi,missing,2026-06-03 03:30:00,7.75,31 readings missing,fault
+Mhada Colony,missing,2026-06-03 10:30:00,4.75,19 readings missing,fault
+Bhumkar Nagar,missing,2026-06-03 10:45:00,5.0,20 readings missing,fault
+Bhosari,missing,2026-06-03 14:00:00,4.5,18 readings missing,fault
+Gavalinagar,missing,2026-06-04 11:15:00,11.25,45 readings missing,fault
+Transport Nagar,missing,2026-06-04 11:15:00,5.0,20 readings missing,fault
+Park Street Wakad,missing,2026-06-04 17:30:00,16.0,64 readings missing,fault
+Gavalinagar,sunlight,2026-06-04 19:45:00,30.75,0 to 759 W/m²,fault
+Shivajinagar,humidity,2026-06-05 11:30:00,12.75,0 to 14.13 %,fault
+Shivajinagar,temperature,2026-06-05 11:30:00,12.75,0 to 36.66 °C,fault
+Park Street Wakad,missing,2026-06-05 13:15:00,21.0,84 readings missing,fault
+Katraj Dairy,missing,2026-06-05 14:45:00,47.75,191 readings missing,fault
+Park Street Wakad,sunlight,2026-06-05 19:45:00,706.0,28.6 to 722.3 W/m²,fault
+Park Street Wakad,drift,2026-06-06 06:00:00,48.0,for about 2.0 days,fault
+Park Street Wakad,missing,2026-06-06 10:45:00,3.75,15 readings missing,fault
+Pune University,missing,2026-06-07 04:00:00,56.75,227 readings missing,fault
+Gavalinagar,sunlight,2026-06-07 05:00:00,0.75,22.7 to 30 W/m²,fault
+Bhumkar Nagar,sunlight,2026-06-08 19:45:00,10.0,34.5 to 35.8 W/m²,fault
+Savta Mali Nagar,missing,2026-06-09 05:30:00,10.75,43 readings missing,fault
+Bhosari,missing,2026-06-09 17:30:00,16.25,65 readings missing,fault
+Savta Mali Nagar,missing,2026-06-09 21:30:00,15.25,61 readings missing,fault
+Pune University,missing,2026-06-10 10:00:00,3.25,13 readings missing,fault
+Thergaon,missing,2026-06-10 10:15:00,9.25,37 readings missing,fault
+Hadapsar,humidity,2026-06-10 12:15:00,651.0,0 to 0 %,fault
+Hadapsar,temperature,2026-06-10 12:15:00,651.0,-32 to 0 °C,fault
+Park Street Wakad,missing,2026-06-10 17:45:00,3.25,13 readings missing,fault
+Gavalinagar,missing,2026-06-11 05:45:00,3.25,13 readings missing,fault
+Dhankawadi,missing,2026-06-11 06:00:00,9.5,38 readings missing,fault
+Transport Nagar,missing,2026-06-12 12:30:00,3.0,12 readings missing,fault
+Savta Mali Nagar,missing,2026-06-12 15:45:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-06-13 21:15:00,6.25,25 readings missing,fault
+Gavalinagar,missing,2026-06-14 04:45:00,13.0,52 readings missing,fault
+Dhankawadi,missing,2026-06-14 07:15:00,4.75,19 readings missing,fault
+Dhankawadi,swapped,2026-06-14 12:00:00,0.75,"PM2.5 18.12, PM10 6.62 µg/m³",fault
+Dhankawadi,missing,2026-06-14 12:45:00,3.5,14 readings missing,fault
+Thergaon,missing,2026-06-14 14:30:00,4.0,16 readings missing,fault
+Dhankawadi,missing,2026-06-14 18:15:00,6.0,24 readings missing,fault
+Gavalinagar,missing,2026-06-14 19:30:00,2.75,11 readings missing,fault
+Gavalinagar,missing,2026-06-14 23:30:00,5.25,21 readings missing,fault
+Shivajinagar,missing,2026-06-14 23:30:00,3.5,14 readings missing,fault
+Dhankawadi,missing,2026-06-15 05:15:00,11.0,44 readings missing,fault
+Bhumkar Nagar,missing,2026-06-15 11:45:00,5.5,22 readings missing,fault
+Transport Nagar,missing,2026-06-15 12:00:00,3.5,14 readings missing,fault
+Gavalinagar,missing,2026-06-15 13:30:00,2.5,10 readings missing,fault
+Park Street Wakad,missing,2026-06-15 16:00:00,12.0,48 readings missing,fault
+Transport Nagar,missing,2026-06-15 16:00:00,17.75,71 readings missing,fault
+Shivajinagar,missing,2026-06-15 18:00:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-06-15 18:45:00,41.75,167 readings missing,fault
+Transport Nagar,missing,2026-06-16 10:45:00,25.25,101 readings missing,fault
+Gavalinagar,sunlight,2026-06-16 23:15:00,5.75,6.3 to 22.4 W/m²,fault
+Mhada Colony,missing,2026-06-17 03:15:00,4.5,18 readings missing,fault
+Transport Nagar,temperature,2026-06-17 12:00:00,388.25,-29.99 to -18.21 °C,fault
+Panchawati Pashan,missing,2026-06-18 12:15:00,3.5,14 readings missing,fault
+Gavalinagar,missing,2026-06-18 13:15:00,2.0,8 readings missing,fault
+Bhosari,missing,2026-06-18 13:30:00,4.0,16 readings missing,fault
+Bhosari,temperature,2026-06-19 12:15:00,3.25,-1.05 to 3.48 °C,fault
+Thergaon,missing,2026-06-19 13:15:00,13.0,52 readings missing,fault
+Shivajinagar,humidity,2026-06-19 18:45:00,46.25,0 to 14.66 %,fault
+Shivajinagar,temperature,2026-06-19 18:45:00,46.25,0 to 35.39 °C,fault
+Thergaon,missing,2026-06-20 04:15:00,21.0,84 readings missing,fault
+Park Street Wakad,drift,2026-06-20 05:00:00,28.0,for about 1.2 days,fault
+Pune University,missing,2026-06-20 17:00:00,2.25,9 readings missing,fault
+Thergaon,missing,2026-06-21 02:15:00,5.0,20 readings missing,fault
+Katraj Dairy,drift,2026-06-21 04:00:00,68.0,for about 2.8 days,fault
+Thergaon,missing,2026-06-21 09:15:00,9.0,36 readings missing,fault
+Transport Nagar,missing,2026-06-21 13:00:00,9.5,38 readings missing,fault
+Savta Mali Nagar,missing,2026-06-21 15:15:00,20.75,83 readings missing,fault
+Shivajinagar,missing,2026-06-21 16:00:00,3.25,13 readings missing,fault
+Shivajinagar,missing,2026-06-21 20:00:00,3.0,12 readings missing,fault
+Thergaon,missing,2026-06-21 21:15:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-06-21 22:45:00,9.5,38 readings missing,fault
+Thergaon,missing,2026-06-22 05:15:00,15.0,60 readings missing,fault
+Shivajinagar,missing,2026-06-22 20:00:00,2.0,8 readings missing,fault
+Shivajinagar,drift,2026-06-22 21:00:00,51.0,for about 2.1 days,fault
+Thergaon,missing,2026-06-22 21:15:00,4.0,16 readings missing,fault
+Shivajinagar,missing,2026-06-23 01:00:00,8.0,32 readings missing,fault
+Hadapsar,missing,2026-06-23 04:45:00,2.0,8 readings missing,fault
+Panchawati Pashan,missing,2026-06-23 08:15:00,2.0,8 readings missing,fault
+Savta Mali Nagar,missing,2026-06-23 10:45:00,8.25,33 readings missing,fault
+Shivajinagar,humidity,2026-06-23 16:00:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-06-23 16:00:00,0.25,0 to 0 °C,fault
+Savta Mali Nagar,missing,2026-06-23 19:30:00,20.0,80 readings missing,fault
+Bhosari,temperature,2026-06-23 19:45:00,14.75,43.01 to 52.52 °C,fault
+Pune University,missing,2026-06-23 20:30:00,4.5,18 readings missing,fault
+Bhumkar Nagar,missing,2026-06-23 21:15:00,4.25,17 readings missing,fault
+Mhada Colony,missing,2026-06-23 23:45:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-06-24 05:00:00,24.75,0 to 374.7 W/m²,fault
+Bhumkar Nagar,missing,2026-06-24 07:15:00,1532.5,6130 readings missing,fault
+Shivajinagar,missing,2026-06-24 07:15:00,9.75,39 readings missing,fault
+Dhankawadi,missing,2026-06-24 10:15:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-06-24 11:45:00,8.75,35 readings missing,fault
+Park Street Wakad,limits,2026-06-24 20:30:00,0.5,983.89 to 983.89 µg/m³,fault
+Park Street Wakad,missing,2026-06-25 12:00:00,2.5,10 readings missing,fault
+Dhankawadi,temperature,2026-06-26 00:30:00,3.0,51.06 to 65.88 °C,fault
+Thergaon,missing,2026-06-26 16:00:00,2.25,9 readings missing,fault
+Thergaon,missing,2026-06-26 19:00:00,3.25,13 readings missing,fault
+Thergaon,missing,2026-06-27 01:00:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-06-27 07:45:00,2.0,8 readings missing,fault
+Thergaon,missing,2026-06-27 09:00:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-06-28 15:00:00,26.75,107 readings missing,fault
+Shivajinagar,missing,2026-06-28 15:45:00,2.25,9 readings missing,fault
+Bhosari,temperature,2026-06-28 16:00:00,0.25,48.29 to 48.29 °C,fault
+Shivajinagar,missing,2026-06-28 23:30:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-06-29 02:15:00,3.5,42.6 to 52.6 W/m²,fault
+Shivajinagar,missing,2026-06-29 09:45:00,2.0,8 readings missing,fault
+Bhosari,temperature,2026-06-29 20:30:00,226.25,26.84 to 57.38 °C,fault
+Dhankawadi,temperature,2026-06-30 04:00:00,0.5,-0.51 to 1.56 °C,fault
+Thergaon,missing,2026-07-01 08:00:00,4.0,16 readings missing,fault
+Savta Mali Nagar,missing,2026-07-01 10:15:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-07-01 10:45:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-07-01 11:30:00,20.75,83 readings missing,fault
+Pune University,missing,2026-07-01 18:45:00,40.25,161 readings missing,fault
+Bhosari,missing,2026-07-01 20:45:00,3.25,13 readings missing,fault
+Gavalinagar,sunlight,2026-07-01 22:45:00,7.0,3.7 to 36.9 W/m²,fault
+Shivajinagar,missing,2026-07-02 10:00:00,4.25,17 readings missing,fault
+Bhosari,missing,2026-07-02 10:15:00,5.5,22 readings missing,fault
+Transport Nagar,missing,2026-07-02 11:30:00,175.0,700 readings missing,fault
+Dhankawadi,temperature,2026-07-02 22:45:00,0.5,0.41 to 0.63 °C,fault
+Katraj Dairy,missing,2026-07-02 23:15:00,2.5,10 readings missing,fault
+Park Street Wakad,missing,2026-07-03 03:00:00,5.75,23 readings missing,fault
+Mhada Colony,missing,2026-07-03 11:00:00,3.0,12 readings missing,fault
+Katraj Dairy,missing,2026-07-03 12:45:00,24.75,99 readings missing,fault
+Bhosari,missing,2026-07-03 14:45:00,6.0,24 readings missing,fault
+Shivajinagar,missing,2026-07-04 08:00:00,2.0,8 readings missing,fault
+Pune University,missing,2026-07-04 12:00:00,5.0,20 readings missing,fault
+Katraj Dairy,missing,2026-07-05 02:30:00,4.25,17 readings missing,fault
+Thergaon,missing,2026-07-05 08:00:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-07-05 18:30:00,13.75,55 readings missing,fault
+Savta Mali Nagar,missing,2026-07-05 18:45:00,21.0,84 readings missing,fault
+Shivajinagar,missing,2026-07-05 21:00:00,3.0,12 readings missing,fault
+Shivajinagar,humidity,2026-07-05 23:30:00,11.5,0 to 15.26 %,fault
+Shivajinagar,temperature,2026-07-05 23:30:00,11.5,0 to 23.79 °C,fault
+Gavalinagar,missing,2026-07-06 03:45:00,14.0,56 readings missing,fault
+Thergaon,temperature,2026-07-06 04:30:00,3.5,37.76 to 51.39 °C,fault
+Thergaon,missing,2026-07-06 09:45:00,54.25,217 readings missing,fault
+Katraj Dairy,missing,2026-07-06 13:15:00,6.5,26 readings missing,fault
+Gavalinagar,sunlight,2026-07-06 19:45:00,58.0,30.8 to 267.3 W/m²,fault
+Hadapsar,missing,2026-07-06 19:45:00,67.25,269 readings missing,fault
+Park Street Wakad,sunlight,2026-07-06 19:45:00,610.25,28.5 to 694 W/m²,fault
+Gavalinagar,missing,2026-07-07 03:45:00,5.0,20 readings missing,fault
+Katraj Dairy,missing,2026-07-07 11:00:00,47.5,190 readings missing,fault
+Shivajinagar,missing,2026-07-07 11:00:00,4.0,16 readings missing,fault
+Savta Mali Nagar,missing,2026-07-07 12:45:00,2.5,10 readings missing,fault
+Shivajinagar,humidity,2026-07-07 18:30:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-07-07 18:30:00,0.25,0 to 0 °C,fault
+Savta Mali Nagar,missing,2026-07-07 23:30:00,7.75,31 readings missing,fault
+Transport Nagar,temperature,2026-07-08 04:45:00,227.25,-30 to -23.14 °C,fault
+Savta Mali Nagar,missing,2026-07-08 09:45:00,5.75,23 readings missing,fault
+Dhankawadi,missing,2026-07-08 12:15:00,3.25,13 readings missing,fault
+Bhosari,missing,2026-07-08 14:45:00,7.75,31 readings missing,fault
+Dhankawadi,missing,2026-07-08 15:45:00,3.5,14 readings missing,fault
+Thergaon,temperature,2026-07-08 16:00:00,0.5,53.6 to 56.77 °C,fault
+Thergaon,stuck,2026-07-08 17:00:00,5.75,"40 µg/m³, 23 times in a row",fault
+Hadapsar,humidity,2026-07-09 12:30:00,71.75,0 to 0 %,fault
+Hadapsar,temperature,2026-07-09 12:30:00,71.75,-32 to 0 °C,fault
+Katraj Dairy,missing,2026-07-09 14:00:00,49.0,196 readings missing,fault
+Hadapsar,spike,2026-07-09 17:30:00,0.25,"12, then 81.29, then 12 µg/m³",fault
+Hadapsar,spike,2026-07-09 18:15:00,0.25,"44.8, then 135.01, then 12 µg/m³",fault
+Hadapsar,missing,2026-07-09 21:15:00,17.5,70 readings missing,fault
+Gavalinagar,missing,2026-07-10 00:15:00,7.75,31 readings missing,fault
+Thergaon,drift,2026-07-10 03:00:00,75.0,for about 3.1 days,fault
+Dhankawadi,temperature,2026-07-10 06:30:00,0.5,1.06 to 1.58 °C,fault
+Thergaon,missing,2026-07-10 10:00:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-07-10 12:45:00,7.0,28 readings missing,fault
+Gavalinagar,sunlight,2026-07-10 19:45:00,34.0,0 to 684 W/m²,fault
+Park Street Wakad,drift,2026-07-10 20:00:00,60.0,for about 2.5 days,fault
+Dhankawadi,missing,2026-07-11 08:15:00,10.5,42 readings missing,fault
+Thergaon,missing,2026-07-11 15:45:00,3.75,15 readings missing,fault
+Hadapsar,missing,2026-07-12 01:15:00,10.5,42 readings missing,fault
+Thergaon,missing,2026-07-12 11:45:00,7.0,28 readings missing,fault
+Hadapsar,missing,2026-07-12 12:15:00,727.5,2910 readings missing,fault
+Gavalinagar,missing,2026-07-12 21:30:00,16.75,67 readings missing,fault
+Thergaon,missing,2026-07-13 10:45:00,9.0,36 readings missing,fault
+Bhosari,missing,2026-07-13 12:00:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-07-14 02:15:00,4.5,18 readings missing,fault
+Katraj Dairy,missing,2026-07-14 05:30:00,56.25,225 readings missing,fault
+Thergaon,missing,2026-07-14 11:30:00,7.25,29 readings missing,fault
+Savta Mali Nagar,missing,2026-07-15 09:30:00,4.25,17 readings missing,fault
+Panchawati Pashan,missing,2026-07-15 14:00:00,2.0,8 readings missing,fault
+Thergaon,missing,2026-07-15 14:45:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-07-15 15:45:00,8.25,33 readings missing,fault
+Savta Mali Nagar,missing,2026-07-15 17:30:00,5.75,23 readings missing,fault
+Park Street Wakad,missing,2026-07-16 07:00:00,5.75,23 readings missing,fault
+Shivajinagar,missing,2026-07-16 13:15:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-07-16 15:30:00,2.0,8 readings missing,fault
+Mhada Colony,missing,2026-07-16 16:45:00,3.0,12 readings missing,fault
+Gavalinagar,sunlight,2026-07-17 05:15:00,72.75,0 to 619.9 W/m²,fault
+Bhosari,missing,2026-07-17 06:00:00,18.0,72 readings missing,fault
+Thergaon,missing,2026-07-17 12:45:00,5.0,20 readings missing,fault
+Thergaon,missing,2026-07-17 23:30:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-07-17 23:45:00,7.25,29 readings missing,fault
+Transport Nagar,missing,2026-07-18 07:30:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-07-18 11:15:00,12.75,51 readings missing,fault
+Bhosari,temperature,2026-07-18 18:45:00,92.5,27 to 53.27 °C,fault
+Transport Nagar,missing,2026-07-19 00:15:00,6.5,26 readings missing,fault
+Transport Nagar,missing,2026-07-19 09:00:00,2.5,10 readings missing,fault
+Thergaon,temperature,2026-07-19 10:00:00,0.5,51.17 to 53.5 °C,fault
+Transport Nagar,missing,2026-07-19 11:45:00,2.5,10 readings missing,fault
+Transport Nagar,temperature,2026-07-19 14:15:00,47.75,-29.96 to -29.03 °C,fault
+Savta Mali Nagar,missing,2026-07-19 15:15:00,17.5,70 readings missing,fault
+Dhankawadi,missing,2026-07-19 18:45:00,5.25,21 readings missing,fault
+Savta Mali Nagar,missing,2026-07-20 09:00:00,3.0,12 readings missing,fault
+Savta Mali Nagar,missing,2026-07-20 12:15:00,2.25,9 readings missing,fault
+Shivajinagar,humidity,2026-07-20 17:45:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-07-20 17:45:00,0.25,0 to 0 °C,fault
+Shivajinagar,missing,2026-07-20 20:00:00,2.0,8 readings missing,fault
+Thergaon,temperature,2026-07-21 13:45:00,32.0,0.06 to 58.63 °C,fault
+Shivajinagar,missing,2026-07-21 22:00:00,2.0,8 readings missing,fault
+Shivajinagar,missing,2026-07-22 05:00:00,2.25,9 readings missing,fault
+Thergaon,humidity,2026-07-22 05:00:00,6.75,0.07 to 36.82 %,fault
+Shivajinagar,missing,2026-07-22 08:00:00,4.0,16 readings missing,fault
+Savta Mali Nagar,missing,2026-07-22 13:15:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-07-22 22:00:00,2.0,8 readings missing,fault
+Transport Nagar,temperature,2026-07-23 12:00:00,5.25,-29.86 to -29.48 °C,fault
+Bhosari,missing,2026-07-23 14:30:00,3.25,13 readings missing,fault
+Panchawati Pashan,missing,2026-07-23 15:45:00,8.25,33 readings missing,fault
+Bhosari,temperature,2026-07-23 17:45:00,136.0,29.43 to 54.47 °C,fault
+Bhosari,missing,2026-07-23 18:00:00,3.5,14 readings missing,fault
+Gavalinagar,sunlight,2026-07-23 21:30:00,32.5,4.9 to 230.8 W/m²,fault
+Savta Mali Nagar,missing,2026-07-23 23:00:00,160.75,643 readings missing,fault
+Thergaon,missing,2026-07-24 10:15:00,3.5,14 readings missing,fault
+Thergaon,temperature,2026-07-24 15:45:00,0.25,1.84 to 1.84 °C,fault
+Thergaon,humidity,2026-07-24 17:15:00,0.25,0.2 to 0.2 %,fault
+Park Street Wakad,missing,2026-07-25 11:00:00,3.0,12 readings missing,fault
+Transport Nagar,temperature,2026-07-25 14:15:00,25.75,-29.95 to -29.01 °C,fault
+Shivajinagar,missing,2026-07-26 06:00:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-07-26 11:30:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-07-26 16:00:00,5.0,20 readings missing,fault
+Transport Nagar,missing,2026-07-26 21:15:00,12.0,48 readings missing,fault
+Hadapsar,humidity,2026-07-27 12:30:00,1.5,0 to 0 %,fault
+Hadapsar,temperature,2026-07-27 12:30:00,1.5,-32 to 0 °C,fault
+Thergaon,missing,2026-07-27 12:45:00,2.75,11 readings missing,fault
+Thergaon,temperature,2026-07-27 17:15:00,11.0,0.16 to 20.92 °C,fault
+Transport Nagar,temperature,2026-07-28 11:15:00,55.25,-29.99 to -28.47 °C,fault
+Shivajinagar,drift,2026-07-28 12:00:00,60.0,for about 2.5 days,fault
+Shivajinagar,humidity,2026-07-28 17:30:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-07-28 17:30:00,0.25,0 to 0 °C,fault
+Thergaon,drift,2026-07-29 11:00:00,37.0,for about 1.5 days,fault
+Park Street Wakad,missing,2026-07-30 00:15:00,16.75,67 readings missing,fault
+Gavalinagar,missing,2026-07-30 04:30:00,2.25,9 readings missing,fault
+Shivajinagar,missing,2026-07-30 06:00:00,10.5,42 readings missing,fault
+Katraj Dairy,missing,2026-07-30 10:15:00,4.75,19 readings missing,fault
+Gavalinagar,missing,2026-07-30 10:30:00,2.0,8 readings missing,fault
+Gavalinagar,missing,2026-07-30 12:45:00,5.75,23 readings missing,fault
+Shivajinagar,humidity,2026-07-30 17:15:00,0.25,0 to 0 %,fault
+Shivajinagar,temperature,2026-07-30 17:15:00,0.25,0 to 0 °C,fault
+Bhosari,missing,2026-07-30 17:30:00,22.25,89 readings missing,fault
+Gavalinagar,sunlight,2026-07-30 19:45:00,34.25,17.4 to 128.4 W/m²,fault
+Mhada Colony,missing,2026-07-31 08:30:00,3.75,15 readings missing,fault
+Thergaon,temperature,2026-07-31 09:00:00,1.75,1.23 to 8.05 °C,fault
+Bhosari,temperature,2026-07-31 10:15:00,147.5,30.57 to 53.78 °C,fault
+Dhankawadi,temperature,2026-07-31 11:15:00,25.0,-27.24 to 49.84 °C,fault
+Park Street Wakad,missing,2026-08-01 10:00:00,73.0,292 readings missing,fault
+Transport Nagar,temperature,2026-08-01 16:15:00,32.5,-29.96 to -25.67 °C,fault
+Transport Nagar,missing,2026-08-03 03:00:00,4.5,18 readings missing,fault
+Thergaon,temperature,2026-08-03 05:00:00,0.25,0.26 to 0.26 °C,fault
+Transport Nagar,missing,2026-08-03 07:45:00,2.75,11 readings missing,fault
+Savta Mali Nagar,missing,2026-08-03 11:00:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-08-03 11:30:00,4.5,18 readings missing,fault
+Katraj Dairy,missing,2026-08-04 08:45:00,21.75,87 readings missing,fault
+Park Street Wakad,missing,2026-08-04 11:15:00,2.0,8 readings missing,fault
+Shivajinagar,missing,2026-08-04 12:00:00,3.5,14 readings missing,fault
+Transport Nagar,temperature,2026-08-04 12:15:00,51.75,-29.98 to -27.41 °C,fault
+Gavalinagar,sunlight,2026-08-05 02:30:00,3.5,8.5 to 37.3 W/m²,fault
+Shivajinagar,missing,2026-08-05 04:45:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-08-05 12:00:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-08-05 15:15:00,2.75,11 readings missing,fault
+Katraj Dairy,missing,2026-08-06 11:15:00,9.5,38 readings missing,fault
+Thergaon,missing,2026-08-06 11:15:00,2.25,9 readings missing,fault
+Panchawati Pashan,missing,2026-08-06 14:30:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-08-06 15:30:00,6.0,24 readings missing,fault
+Transport Nagar,missing,2026-08-07 01:30:00,5.75,23 readings missing,fault
+Katraj Dairy,missing,2026-08-07 06:15:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-08-07 07:30:00,4.5,18 readings missing,fault
+Gavalinagar,missing,2026-08-08 01:15:00,6.75,27 readings missing,fault
+Park Street Wakad,missing,2026-08-08 07:00:00,2.25,9 readings missing,fault
+Park Street Wakad,stuck,2026-08-08 09:15:00,7.25,"19.69 µg/m³, 29 times in a row",fault
+Katraj Dairy,missing,2026-08-08 10:00:00,46.25,185 readings missing,fault
+Park Street Wakad,stuck,2026-08-08 22:45:00,40.0,"19.69 µg/m³, 160 times in a row",fault
+Park Street Wakad,drift,2026-08-09 03:00:00,31.0,for about 1.3 days,fault
+Mhada Colony,missing,2026-08-10 11:30:00,3.0,12 readings missing,fault
+Katraj Dairy,missing,2026-08-10 13:15:00,5.75,23 readings missing,fault
+Bhosari,missing,2026-08-10 13:45:00,5.75,23 readings missing,fault
+Katraj Dairy,missing,2026-08-11 02:00:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-08-11 09:45:00,2.5,10 readings missing,fault
+Katraj Dairy,missing,2026-08-11 12:00:00,21.0,84 readings missing,fault
+Pune University,missing,2026-08-11 12:30:00,4.25,17 readings missing,fault
+Savta Mali Nagar,missing,2026-08-12 13:00:00,2.0,8 readings missing,fault
+Savta Mali Nagar,missing,2026-08-12 16:30:00,4.5,18 readings missing,fault
+Park Street Wakad,missing,2026-08-12 18:45:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-08-13 10:30:00,3.25,13 readings missing,fault
+Hadapsar,missing,2026-08-13 16:15:00,72.0,288 readings missing,fault
+Park Street Wakad,sunlight,2026-08-13 19:30:00,10.5,29.1 to 29.7 W/m²,fault
+Transport Nagar,missing,2026-08-14 03:15:00,4.75,19 readings missing,fault
+Savta Mali Nagar,missing,2026-08-14 09:30:00,54.75,219 readings missing,fault
+Bhosari,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Dhankawadi,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Mhada Colony,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Panchawati Pashan,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Park Street Wakad,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Shivajinagar,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Thergaon,missing,2026-08-14 10:00:00,58.25,233 readings missing,fault
+Transport Nagar,missing,2026-08-14 10:00:00,54.25,217 readings missing,fault
+Gavalinagar,missing,2026-08-14 10:15:00,54.0,216 readings missing,fault
+Katraj Dairy,missing,2026-08-14 10:15:00,54.0,216 readings missing,fault
+Pune University,missing,2026-08-14 10:15:00,54.0,216 readings missing,fault
+Park Street Wakad,missing,2026-08-16 19:30:00,5.0,20 readings missing,fault
+Park Street Wakad,sunlight,2026-08-17 00:30:00,29.5,28.9 to 363.5 W/m²,fault
+Thergaon,missing,2026-08-17 01:15:00,2.75,11 readings missing,fault
+Katraj Dairy,missing,2026-08-17 14:00:00,9.25,37 readings missing,fault
+Katraj Dairy,missing,2026-08-18 07:45:00,6.5,26 readings missing,fault
+Thergaon,missing,2026-08-18 12:15:00,22.5,90 readings missing,fault
+Katraj Dairy,missing,2026-08-18 15:15:00,44.5,178 readings missing,fault
+Savta Mali Nagar,missing,2026-08-18 15:30:00,19.25,77 readings missing,fault
+Bhosari,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Mhada Colony,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Panchawati Pashan,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Pune University,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Shivajinagar,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Transport Nagar,missing,2026-08-18 15:45:00,18.75,75 readings missing,fault
+Dhankawadi,missing,2026-08-18 16:00:00,18.5,74 readings missing,fault
+Gavalinagar,missing,2026-08-18 16:00:00,18.5,74 readings missing,fault
+Hadapsar,missing,2026-08-18 16:00:00,18.5,74 readings missing,fault
+Park Street Wakad,missing,2026-08-18 16:00:00,18.5,74 readings missing,fault
+Dhankawadi,missing,2026-08-19 11:15:00,2.0,8 readings missing,fault
+Park Street Wakad,sunlight,2026-08-19 19:30:00,2627.25,0 to 748.1 W/m²,fault
+Mhada Colony,missing,2026-08-21 15:15:00,6.25,25 readings missing,fault
+Hadapsar,missing,2026-08-22 02:45:00,5.25,21 readings missing,fault
+Katraj Dairy,missing,2026-08-22 06:45:00,3.75,15 readings missing,fault
+Pune University,missing,2026-08-22 19:45:00,158.75,635 readings missing,fault
+Gavalinagar,sunlight,2026-08-23 19:30:00,9.0,8.6 to 41.5 W/m²,fault
+Thergaon,humidity,2026-08-24 02:30:00,0.25,0.34 to 0.34 %,fault
+Katraj Dairy,missing,2026-08-24 05:15:00,2.0,8 readings missing,fault
+Thergaon,temperature,2026-08-24 07:15:00,5.75,0.2 to 4.42 °C,fault
+Bhosari,missing,2026-08-24 14:00:00,5.75,23 readings missing,fault
+Katraj Dairy,missing,2026-08-25 05:00:00,2.5,10 readings missing,fault
+Bhosari,missing,2026-08-25 17:30:00,4.25,17 readings missing,fault
+Hadapsar,missing,2026-08-26 07:45:00,2.5,10 readings missing,fault
+Thergaon,missing,2026-08-26 13:30:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-08-26 22:30:00,29.0,1.9 to 811.3 W/m²,fault
+Bhumkar Nagar,missing,2026-08-27 04:30:00,12.25,49 readings missing,fault
+Thergaon,missing,2026-08-27 18:15:00,2.0,8 readings missing,fault
+Bhumkar Nagar,sunlight,2026-08-28 00:00:00,54.0,0 to 333.4 W/m²,fault
+Shivajinagar,stuck,2026-08-28 19:45:00,3.75,"80.43 µg/m³, 15 times in a row",fault
+Shivajinagar,stuck,2026-08-29 00:00:00,23.5,"80.43 µg/m³, 94 times in a row",fault
+Pune University,sunlight,2026-08-29 19:15:00,155.0,0 to 926.6 W/m²,fault
+Mhada Colony,missing,2026-08-29 23:00:00,20.0,80 readings missing,fault
+Shivajinagar,stuck,2026-08-30 03:00:00,20.5,"80.43 µg/m³, 82 times in a row",fault
+Hadapsar,missing,2026-08-30 04:45:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-08-30 22:30:00,103.5,0 to 840.3 W/m²,fault
+Shivajinagar,stuck,2026-08-31 00:00:00,12.75,"80.43 µg/m³, 51 times in a row",fault
+Shivajinagar,missing,2026-08-31 13:00:00,21.0,84 readings missing,fault
+Bhumkar Nagar,sunlight,2026-08-31 19:15:00,131.0,0 to 545.1 W/m²,fault
+Dhankawadi,missing,2026-09-01 09:45:00,8.25,33 readings missing,fault
+Hadapsar,missing,2026-09-01 10:45:00,2.5,10 readings missing,fault
+Gavalinagar,missing,2026-09-01 17:15:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-09-02 14:00:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-09-03 10:00:00,4.0,16 readings missing,fault
+Savta Mali Nagar,missing,2026-09-04 12:00:00,2.25,9 readings missing,fault
+Dhankawadi,missing,2026-09-05 05:00:00,72.0,288 readings missing,fault
+Gavalinagar,sunlight,2026-09-05 21:15:00,2.0,36.3 to 44.7 W/m²,fault
+Dhankawadi,sunlight,2026-09-06 00:00:00,30.25,219.9 to 221.8 W/m²,fault
+Thergaon,missing,2026-09-06 12:00:00,11.0,44 readings missing,fault
+Park Street Wakad,missing,2026-09-06 12:30:00,3.25,13 readings missing,fault
+Bhumkar Nagar,missing,2026-09-06 15:30:00,21.5,86 readings missing,fault
+Savta Mali Nagar,missing,2026-09-06 18:00:00,16.75,67 readings missing,fault
+Gavalinagar,sunlight,2026-09-07 05:15:00,25.0,0 to 779.5 W/m²,fault
+Thergaon,drift,2026-09-07 08:00:00,38.0,for about 1.6 days,fault
+Park Street Wakad,missing,2026-09-07 11:15:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-09-07 14:00:00,2.5,10 readings missing,fault
+Bhumkar Nagar,sunlight,2026-09-07 19:15:00,179.0,0 to 655.5 W/m²,fault
+Shivajinagar,missing,2026-09-08 09:45:00,3.5,14 readings missing,fault
+Mhada Colony,missing,2026-09-09 10:45:00,3.5,14 readings missing,fault
+Panchawati Pashan,missing,2026-09-09 14:30:00,2.25,9 readings missing,fault
+Gavalinagar,missing,2026-09-09 15:00:00,3.75,15 readings missing,fault
+Katraj Dairy,missing,2026-09-10 09:15:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-09-10 10:30:00,7.0,28 readings missing,fault
+Hadapsar,missing,2026-09-10 11:45:00,2.0,8 readings missing,fault
+Pune University,missing,2026-09-10 20:30:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-09-10 21:15:00,129.0,0 to 803 W/m²,fault
+Katraj Dairy,drift,2026-09-13 12:00:00,34.0,for about 1.4 days,fault
+Hadapsar,missing,2026-09-13 14:15:00,4.75,19 readings missing,fault
+Katraj Dairy,missing,2026-09-14 02:00:00,2.0,8 readings missing,fault
+Katraj Dairy,missing,2026-09-14 05:15:00,3.5,14 readings missing,fault
+Katraj Dairy,missing,2026-09-14 15:15:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-09-15 03:00:00,42.5,170 readings missing,fault
+Mhada Colony,missing,2026-09-15 22:00:00,2.5,10 readings missing,fault
+Gavalinagar,missing,2026-09-16 13:15:00,23.25,93 readings missing,fault
+Bhumkar Nagar,sunlight,2026-09-16 19:30:00,298.75,0 to 649.5 W/m²,fault
+Hadapsar,missing,2026-09-17 08:45:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-09-17 19:00:00,10.0,14.2 to 47.6 W/m²,fault
+Park Street Wakad,missing,2026-09-18 13:00:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-09-18 18:00:00,2.25,9 readings missing,fault
+Savta Mali Nagar,missing,2026-09-19 04:00:00,55.75,223 readings missing,fault
+Gavalinagar,sunlight,2026-09-19 19:00:00,35.25,3.2 to 507.5 W/m²,fault
+Katraj Dairy,drift,2026-09-19 21:00:00,97.0,for about 4.0 days,fault
+Hadapsar,missing,2026-09-20 08:45:00,4.0,16 readings missing,fault
+Hadapsar,missing,2026-09-20 20:45:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-09-21 00:45:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-09-21 06:45:00,3.25,13 readings missing,fault
+Savta Mali Nagar,missing,2026-09-21 12:00:00,2.25,9 readings missing,fault
+Katraj Dairy,missing,2026-09-22 06:45:00,2.0,8 readings missing,fault
+Thergaon,missing,2026-09-22 23:15:00,16.5,66 readings missing,fault
+Bhumkar Nagar,missing,2026-09-23 04:45:00,6.0,24 readings missing,fault
+Transport Nagar,missing,2026-09-23 15:30:00,3.5,14 readings missing,fault
+Park Street Wakad,missing,2026-09-23 18:15:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-09-23 20:00:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-09-23 22:15:00,9.25,37 readings missing,fault
+Pune University,sunlight,2026-09-24 05:00:00,0.25,20.6 to 20.6 W/m²,fault
+Transport Nagar,missing,2026-09-24 08:30:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-09-24 11:30:00,3.0,12 readings missing,fault
+Transport Nagar,missing,2026-09-24 11:45:00,21.75,87 readings missing,fault
+Park Street Wakad,missing,2026-09-24 14:45:00,4.0,16 readings missing,fault
+Pune University,missing,2026-09-24 16:30:00,43.0,172 readings missing,fault
+Gavalinagar,sunlight,2026-09-25 02:15:00,4.0,21.5 to 27.1 W/m²,fault
+Bhumkar Nagar,missing,2026-09-25 07:15:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-09-25 12:30:00,32.75,131 readings missing,fault
+Park Street Wakad,drift,2026-09-26 06:00:00,71.0,for about 3.0 days,fault
+Transport Nagar,missing,2026-09-26 22:15:00,23.75,95 readings missing,fault
+Gavalinagar,sunlight,2026-09-27 18:45:00,11.5,46 to 63 W/m²,fault
+Pune University,sunlight,2026-09-27 18:45:00,32.75,0 to 754.7 W/m²,fault
+Bhosari,missing,2026-09-27 21:45:00,12.75,51 readings missing,fault
+Dhankawadi,missing,2026-09-28 01:00:00,7.0,28 readings missing,fault
+Katraj Dairy,missing,2026-09-28 16:15:00,2.0,8 readings missing,fault
+Gavalinagar,missing,2026-09-28 17:15:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-09-28 19:45:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-09-29 16:45:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-09-29 17:45:00,2.5,10 readings missing,fault
+Mhada Colony,missing,2026-09-30 07:45:00,143.0,572 readings missing,fault
+Gavalinagar,sunlight,2026-10-01 02:00:00,98.25,0 to 745.8 W/m²,fault
+Bhumkar Nagar,missing,2026-10-01 12:45:00,3.0,12 readings missing,fault
+Bhumkar Nagar,missing,2026-10-01 17:45:00,5.0,20 readings missing,fault
+Dhankawadi,missing,2026-10-01 19:15:00,2.75,11 readings missing,fault
+Pune University,stuck,2026-10-03 01:15:00,33.5,"128.9 µg/m³, 134 times in a row",fault
+Dhankawadi,missing,2026-10-03 06:15:00,2.75,11 readings missing,fault
+Thergaon,missing,2026-10-03 10:45:00,6.5,26 readings missing,fault
+Shivajinagar,drift,2026-10-04 07:00:00,38.0,for about 1.6 days,fault
+Pune University,missing,2026-10-04 10:45:00,2.75,11 readings missing,fault
+Thergaon,missing,2026-10-04 12:00:00,2.0,8 readings missing,fault
+Pune University,stuck,2026-10-04 13:30:00,6.0,"128.9 µg/m³, 24 times in a row",fault
+Pune University,missing,2026-10-04 22:45:00,3.5,14 readings missing,fault
+Pune University,missing,2026-10-05 02:30:00,11.0,44 readings missing,fault
+Transport Nagar,missing,2026-10-05 07:00:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-10-05 11:00:00,19.25,77 readings missing,fault
+Thergaon,missing,2026-10-05 13:00:00,5.0,20 readings missing,fault
+Pune University,missing,2026-10-05 13:45:00,20.0,80 readings missing,fault
+Dhankawadi,missing,2026-10-05 15:45:00,3.5,14 readings missing,fault
+Park Street Wakad,missing,2026-10-05 22:00:00,2.25,9 readings missing,fault
+Shivajinagar,missing,2026-10-06 05:45:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-10-06 08:30:00,3.0,12 readings missing,fault
+Shivajinagar,missing,2026-10-06 08:45:00,6.0,24 readings missing,fault
+Gavalinagar,missing,2026-10-06 11:30:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-10-06 11:45:00,3.25,13 readings missing,fault
+Pune University,missing,2026-10-06 12:00:00,5.0,20 readings missing,fault
+Thergaon,missing,2026-10-06 12:45:00,2.25,9 readings missing,fault
+Bhosari,missing,2026-10-06 14:15:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-10-06 15:15:00,15.75,63 readings missing,fault
+Park Street Wakad,missing,2026-10-06 22:00:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-10-07 00:15:00,54.0,0 to 712.1 W/m²,fault
+Park Street Wakad,missing,2026-10-07 04:00:00,4.0,16 readings missing,fault
+Dhankawadi,missing,2026-10-07 07:00:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-10-07 08:45:00,7.75,31 readings missing,fault
+Hadapsar,missing,2026-10-07 11:45:00,6.25,25 readings missing,fault
+Dhankawadi,missing,2026-10-07 19:00:00,2.75,11 readings missing,fault
+Park Street Wakad,missing,2026-10-08 04:45:00,4.0,16 readings missing,fault
+Bhosari,missing,2026-10-08 06:15:00,26.75,107 readings missing,fault
+Dhankawadi,missing,2026-10-08 08:00:00,2.75,11 readings missing,fault
+Gavalinagar,missing,2026-10-08 17:00:00,3.5,14 readings missing,fault
+Dhankawadi,missing,2026-10-08 19:00:00,5.0,20 readings missing,fault
+Katraj Dairy,missing,2026-10-08 19:30:00,17.5,70 readings missing,fault
+Park Street Wakad,missing,2026-10-08 23:15:00,15.25,61 readings missing,fault
+Park Street Wakad,drift,2026-10-09 05:00:00,261.0,for about 10.9 days,fault
+Mhada Colony,missing,2026-10-09 11:00:00,27.25,109 readings missing,fault
+Savta Mali Nagar,missing,2026-10-09 11:15:00,4.0,16 readings missing,fault
+Park Street Wakad,humidity,2026-10-09 14:30:00,668.0,0.02 to 1.43 %,fault
+Hadapsar,missing,2026-10-09 17:00:00,4.75,19 readings missing,fault
+Dhankawadi,missing,2026-10-09 19:00:00,2.75,11 readings missing,fault
+Bhumkar Nagar,sunlight,2026-10-09 21:00:00,0.25,77.9 to 77.9 W/m²,fault
+Katraj Dairy,missing,2026-10-10 04:00:00,4.0,16 readings missing,fault
+Park Street Wakad,missing,2026-10-10 05:45:00,2.75,11 readings missing,fault
+Shivajinagar,drift,2026-10-10 17:00:00,38.0,for about 1.6 days,fault
+Park Street Wakad,missing,2026-10-11 05:45:00,2.0,8 readings missing,fault
+Shivajinagar,swapped,2026-10-11 07:45:00,0.5,"PM2.5 63.13, PM10 62.32 µg/m³",fault
+Shivajinagar,missing,2026-10-11 08:15:00,2.5,10 readings missing,fault
+Gavalinagar,sunlight,2026-10-11 19:00:00,35.25,0 to 698 W/m²,fault
+Shivajinagar,swapped,2026-10-11 19:45:00,0.5,"PM2.5 80.41, PM10 70.23 µg/m³",fault
+Dhankawadi,missing,2026-10-11 20:00:00,4.0,16 readings missing,fault
+Park Street Wakad,missing,2026-10-11 23:00:00,10.0,40 readings missing,fault
+Dhankawadi,missing,2026-10-12 07:00:00,3.75,15 readings missing,fault
+Bhumkar Nagar,missing,2026-10-12 11:45:00,4.0,16 readings missing,fault
+Hadapsar,missing,2026-10-12 15:45:00,92.75,371 readings missing,fault
+Dhankawadi,missing,2026-10-12 19:00:00,7.75,31 readings missing,fault
+Park Street Wakad,missing,2026-10-12 19:30:00,13.25,53 readings missing,fault
+Bhosari,missing,2026-10-12 19:45:00,7.75,31 readings missing,fault
+Dhankawadi,missing,2026-10-13 07:00:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-10-13 08:45:00,26.25,105 readings missing,fault
+Park Street Wakad,missing,2026-10-13 12:00:00,2.5,10 readings missing,fault
+Savta Mali Nagar,missing,2026-10-13 13:00:00,2.0,8 readings missing,fault
+Dhankawadi,missing,2026-10-13 16:00:00,58.0,232 readings missing,fault
+Katraj Dairy,missing,2026-10-13 18:00:00,15.5,62 readings missing,fault
+Bhosari,missing,2026-10-13 18:45:00,4.75,19 readings missing,fault
+Park Street Wakad,stuck,2026-10-13 23:15:00,9.75,"7.67 µg/m³, 39 times in a row",fault
+Bhosari,missing,2026-10-14 04:45:00,4.75,19 readings missing,fault
+Bhumkar Nagar,spike,2026-10-14 07:15:00,0.25,"172.56, then 383.77, then 172.56 µg/m³",fault
+Thergaon,missing,2026-10-14 14:15:00,2.5,10 readings missing,fault
+Bhosari,missing,2026-10-14 17:45:00,5.75,23 readings missing,fault
+Transport Nagar,missing,2026-10-14 18:45:00,20.75,83 readings missing,fault
+Park Street Wakad,missing,2026-10-14 19:45:00,4.75,19 readings missing,fault
+Park Street Wakad,missing,2026-10-15 01:30:00,7.25,29 readings missing,fault
+Bhosari,missing,2026-10-15 06:45:00,2.75,11 readings missing,fault
+Gavalinagar,missing,2026-10-15 13:45:00,7.75,31 readings missing,fault
+Bhosari,missing,2026-10-15 14:30:00,140.25,561 readings missing,fault
+Katraj Dairy,missing,2026-10-15 18:45:00,12.75,51 readings missing,fault
+Thergaon,temperature,2026-10-16 03:15:00,0.5,0.72 to 1.05 °C,fault
+Park Street Wakad,missing,2026-10-16 04:45:00,3.75,15 readings missing,fault
+Hadapsar,drift,2026-10-16 06:00:00,45.0,for about 1.9 days,fault
+Dhankawadi,missing,2026-10-16 07:15:00,3.75,15 readings missing,fault
+Thergaon,missing,2026-10-16 07:15:00,128.75,515 readings missing,fault
+Pune University,drift,2026-10-16 10:00:00,43.0,for about 1.8 days,fault
+Hadapsar,missing,2026-10-16 12:45:00,5.0,20 readings missing,fault
+Park Street Wakad,missing,2026-10-16 13:30:00,13.5,54 readings missing,fault
+Savta Mali Nagar,missing,2026-10-16 15:30:00,2.25,9 readings missing,fault
+Dhankawadi,missing,2026-10-16 19:15:00,4.75,19 readings missing,fault
+Shivajinagar,missing,2026-10-16 22:30:00,12.0,48 readings missing,fault
+Park Street Wakad,stuck,2026-10-17 03:00:00,4.0,"33.38 µg/m³, 16 times in a row",fault
+Bhumkar Nagar,sunlight,2026-10-17 04:00:00,65.75,11.4 to 301.3 W/m²,fault
+Dhankawadi,missing,2026-10-17 07:15:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-10-17 08:15:00,2.75,11 readings missing,fault
+Park Street Wakad,stuck,2026-10-17 21:30:00,3.25,"31.31 µg/m³, 13 times in a row",fault
+Park Street Wakad,stuck,2026-10-18 01:15:00,5.75,"31.31 µg/m³, 23 times in a row",fault
+Shivajinagar,missing,2026-10-18 01:45:00,9.75,39 readings missing,fault
+Park Street Wakad,missing,2026-10-18 07:00:00,7.25,29 readings missing,fault
+Dhankawadi,missing,2026-10-18 07:15:00,2.75,11 readings missing,fault
+Shivajinagar,missing,2026-10-18 11:45:00,6.0,24 readings missing,fault
+Hadapsar,missing,2026-10-18 12:45:00,2.75,11 readings missing,fault
+Park Street Wakad,temperature,2026-10-18 14:30:00,0.25,0.08 to 0.08 °C,fault
+Hadapsar,missing,2026-10-18 16:45:00,4.0,16 readings missing,fault
+Shivajinagar,missing,2026-10-18 23:30:00,17.25,69 readings missing,fault
+Park Street Wakad,stuck,2026-10-19 02:15:00,6.5,"26.47 µg/m³, 26 times in a row",fault
+Park Street Wakad,missing,2026-10-19 19:30:00,6.75,27 readings missing,fault
+Park Street Wakad,missing,2026-10-20 04:15:00,15.75,63 readings missing,fault
+Gavalinagar,sunlight,2026-10-20 19:30:00,6.25,0 to 35.1 W/m²,fault
+Hadapsar,missing,2026-10-20 19:45:00,8.75,35 readings missing,fault
+Park Street Wakad,temperature,2026-10-20 20:15:00,0.25,0.59 to 0.59 °C,fault
+Park Street Wakad,missing,2026-10-21 01:00:00,7.75,31 readings missing,fault
+Pune University,sunlight,2026-10-21 01:45:00,148.25,0 to 709.6 W/m²,fault
+Park Street Wakad,drift,2026-10-21 04:00:00,77.0,for about 3.2 days,fault
+Dhankawadi,missing,2026-10-21 07:15:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-10-21 11:00:00,2.5,10 readings missing,fault
+Panchawati Pashan,missing,2026-10-21 11:00:00,22.25,89 readings missing,fault
+Bhosari,missing,2026-10-21 14:45:00,9.25,37 readings missing,fault
+Park Street Wakad,missing,2026-10-21 17:45:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-10-21 18:15:00,9.75,39 readings missing,fault
+Bhumkar Nagar,sunlight,2026-10-21 18:30:00,120.25,0 to 316.3 W/m²,fault
+Savta Mali Nagar,missing,2026-10-21 19:30:00,3.75,15 readings missing,fault
+Park Street Wakad,temperature,2026-10-21 22:00:00,41.25,0.23 to 6.53 °C,fault
+Park Street Wakad,stuck,2026-10-22 00:15:00,6.75,"7.38 µg/m³, 27 times in a row",fault
+Gavalinagar,sunlight,2026-10-22 05:00:00,49.25,0 to 670.5 W/m²,fault
+Park Street Wakad,missing,2026-10-22 07:00:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-10-22 18:00:00,7.0,28 readings missing,fault
+Shivajinagar,missing,2026-10-22 18:45:00,2.0,8 readings missing,fault
+Savta Mali Nagar,missing,2026-10-22 19:30:00,4.75,19 readings missing,fault
+Bhosari,missing,2026-10-22 20:15:00,7.75,31 readings missing,fault
+Dhankawadi,missing,2026-10-22 20:15:00,5.75,23 readings missing,fault
+Shivajinagar,missing,2026-10-22 22:00:00,70.75,283 readings missing,fault
+Park Street Wakad,missing,2026-10-23 01:45:00,7.0,28 readings missing,fault
+Dhankawadi,missing,2026-10-23 07:15:00,3.75,15 readings missing,fault
+Park Street Wakad,missing,2026-10-23 17:45:00,3.0,12 readings missing,fault
+Dhankawadi,missing,2026-10-23 19:15:00,2.75,11 readings missing,fault
+Savta Mali Nagar,missing,2026-10-23 20:30:00,2.25,9 readings missing,fault
+Mhada Colony,missing,2026-10-24 06:00:00,27.25,109 readings missing,fault
+Dhankawadi,missing,2026-10-24 07:15:00,3.75,15 readings missing,fault
+Park Street Wakad,stuck,2026-10-24 19:00:00,10.0,"52.03 µg/m³, 40 times in a row",fault
+Park Street Wakad,stuck,2026-10-25 05:15:00,4.5,"52.03 µg/m³, 18 times in a row",fault
+Dhankawadi,missing,2026-10-25 07:15:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-10-25 19:15:00,4.75,19 readings missing,fault
+Shivajinagar,missing,2026-10-25 22:00:00,5.75,23 readings missing,fault
+Park Street Wakad,missing,2026-10-26 00:45:00,8.25,33 readings missing,fault
+Shivajinagar,missing,2026-10-26 06:00:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-10-26 06:15:00,3.75,15 readings missing,fault
+Dhankawadi,missing,2026-10-26 07:15:00,3.75,15 readings missing,fault
+Pune University,missing,2026-10-26 12:15:00,2.0,8 readings missing,fault
+Shivajinagar,missing,2026-10-26 19:00:00,10.75,43 readings missing,fault
+Park Street Wakad,missing,2026-10-26 19:30:00,13.25,53 readings missing,fault
+Bhosari,missing,2026-10-26 20:15:00,4.75,19 readings missing,fault
+Dhankawadi,missing,2026-10-26 20:15:00,7.75,31 readings missing,fault
+Savta Mali Nagar,missing,2026-10-26 21:30:00,4.25,17 readings missing,fault
+Bhumkar Nagar,spike,2026-10-27 07:15:00,0.25,"145.1, then 327.19, then 145.1 µg/m³",fault
+Dhankawadi,missing,2026-10-27 08:15:00,2.75,11 readings missing,fault
+Savta Mali Nagar,missing,2026-10-27 09:30:00,11.75,47 readings missing,fault
+Hadapsar,missing,2026-10-27 12:45:00,27.25,109 readings missing,fault
+Panchawati Pashan,missing,2026-10-27 14:45:00,2.25,9 readings missing,fault
+Shivajinagar,missing,2026-10-27 19:00:00,5.0,20 readings missing,fault
+Gavalinagar,sunlight,2026-10-28 00:15:00,0.75,25.3 to 32.5 W/m²,fault
+Park Street Wakad,missing,2026-10-28 01:30:00,7.25,29 readings missing,fault
+Shivajinagar,missing,2026-10-28 06:45:00,3.0,12 readings missing,fault
+Bhosari,missing,2026-10-28 07:15:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-10-28 08:15:00,2.75,11 readings missing,fault
+Thergaon,missing,2026-10-28 09:45:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-10-28 10:30:00,4.25,17 readings missing,fault
+Bhumkar Nagar,missing,2026-10-28 10:45:00,3.0,12 readings missing,fault
+Gavalinagar,missing,2026-10-28 15:30:00,5.25,21 readings missing,fault
+Transport Nagar,missing,2026-10-28 17:30:00,15.0,60 readings missing,fault
+Shivajinagar,missing,2026-10-28 18:00:00,2.75,11 readings missing,fault
+Bhumkar Nagar,sunlight,2026-10-28 18:30:00,0.25,20.5 to 20.5 W/m²,fault
+Gavalinagar,missing,2026-10-28 21:00:00,2.75,11 readings missing,fault
+Shivajinagar,missing,2026-10-28 22:00:00,3.75,15 readings missing,fault
+Gavalinagar,missing,2026-10-29 00:00:00,6.75,27 readings missing,fault
+Pune University,missing,2026-10-29 03:45:00,7.5,30 readings missing,fault
+Park Street Wakad,missing,2026-10-29 05:00:00,3.5,14 readings missing,fault
+Shivajinagar,missing,2026-10-29 05:00:00,5.75,23 readings missing,fault
+Transport Nagar,missing,2026-10-29 09:45:00,3.25,13 readings missing,fault
+Shivajinagar,missing,2026-10-29 11:45:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-10-29 13:15:00,6.0,24 readings missing,fault
+Park Street Wakad,missing,2026-10-29 13:45:00,3.0,12 readings missing,fault
+Katraj Dairy,drift,2026-10-29 21:00:00,31.0,for about 1.3 days,fault
+Gavalinagar,sunlight,2026-10-29 22:30:00,31.75,0 to 663.8 W/m²,fault
+Katraj Dairy,missing,2026-10-30 09:00:00,2.0,8 readings missing,fault
+Mhada Colony,missing,2026-10-30 10:45:00,4.0,16 readings missing,fault
+Shivajinagar,missing,2026-10-30 11:45:00,2.5,10 readings missing,fault
+Transport Nagar,missing,2026-10-30 14:45:00,2.75,11 readings missing,fault
+Park Street Wakad,stuck,2026-10-30 16:45:00,7.5,"43.19 µg/m³, 30 times in a row",fault
+Pune University,sunlight,2026-10-30 21:15:00,105.25,6.9 to 701.6 W/m²,fault
+Shivajinagar,drift,2026-10-31 04:00:00,27.0,for about 1.1 days,fault
+Dhankawadi,missing,2026-10-31 08:45:00,6.0,24 readings missing,fault
+Transport Nagar,missing,2026-10-31 12:15:00,4.0,16 readings missing,fault
+Pune University,missing,2026-10-31 13:45:00,2.25,9 readings missing,fault
+Pune University,missing,2026-10-31 16:30:00,2.5,10 readings missing,fault
+Park Street Wakad,missing,2026-10-31 20:00:00,2.5,10 readings missing,fault
+Gavalinagar,missing,2026-11-01 06:15:00,6.75,27 readings missing,fault
+Transport Nagar,missing,2026-11-01 09:15:00,2.5,10 readings missing,fault
+Pune University,missing,2026-11-01 10:00:00,3.25,13 readings missing,fault
+Gavalinagar,missing,2026-11-01 16:30:00,2.0,8 readings missing,fault
+Katraj Dairy,missing,2026-11-01 16:30:00,16.25,65 readings missing,fault
+Transport Nagar,missing,2026-11-01 21:00:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-11-01 22:30:00,32.0,17.6 to 258.3 W/m²,fault
+Savta Mali Nagar,missing,2026-11-02 04:00:00,8.75,35 readings missing,fault
+Park Street Wakad,missing,2026-11-02 08:00:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-11-02 11:45:00,4.0,16 readings missing,fault
+Park Street Wakad,stuck,2026-11-02 13:30:00,3.25,"9.53 µg/m³, 13 times in a row",fault
+Park Street Wakad,stuck,2026-11-02 16:45:00,5.0,"18.51 µg/m³, 20 times in a row",fault
+Park Street Wakad,missing,2026-11-02 22:15:00,11.25,45 readings missing,fault
+Shivajinagar,missing,2026-11-03 09:00:00,2.75,11 readings missing,fault
+Mhada Colony,missing,2026-11-03 16:30:00,22.25,89 readings missing,fault
+Park Street Wakad,missing,2026-11-03 18:45:00,15.0,60 readings missing,fault
+Gavalinagar,missing,2026-11-03 19:15:00,2.0,8 readings missing,fault
+Bhosari,missing,2026-11-03 20:00:00,8.75,35 readings missing,fault
+Savta Mali Nagar,missing,2026-11-03 20:15:00,5.75,23 readings missing,fault
+Dhankawadi,missing,2026-11-03 20:30:00,4.75,19 readings missing,fault
+Shivajinagar,missing,2026-11-03 21:00:00,3.0,12 readings missing,fault
+Gavalinagar,missing,2026-11-04 00:15:00,2.0,8 readings missing,fault
+Gavalinagar,missing,2026-11-04 05:00:00,2.0,8 readings missing,fault
+Shivajinagar,missing,2026-11-04 09:00:00,2.25,9 readings missing,fault
+Park Street Wakad,missing,2026-11-04 16:45:00,16.25,65 readings missing,fault
+Bhosari,missing,2026-11-04 19:00:00,9.75,39 readings missing,fault
+Savta Mali Nagar,missing,2026-11-04 19:15:00,7.75,31 readings missing,fault
+Dhankawadi,missing,2026-11-04 20:30:00,5.75,23 readings missing,fault
+Park Street Wakad,missing,2026-11-05 10:15:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-11-05 12:30:00,3.75,15 readings missing,fault
+Park Street Wakad,missing,2026-11-05 16:30:00,3.0,12 readings missing,fault
+Gavalinagar,sunlight,2026-11-05 18:30:00,12.0,25.9 to 34.3 W/m²,fault
+Park Street Wakad,missing,2026-11-05 20:00:00,4.25,17 readings missing,fault
+Bhosari,limits,2026-11-05 23:00:00,0.75,998.87 to 998.87 µg/m³,fault
+Bhosari,missing,2026-11-05 23:45:00,3.0,12 readings missing,fault
+Park Street Wakad,missing,2026-11-06 01:15:00,8.5,34 readings missing,fault
+Bhosari,limits,2026-11-06 02:45:00,1.0,905.58 to 905.58 µg/m³,fault
+Park Street Wakad,drift,2026-11-06 08:00:00,192.0,for about 8.0 days,fault
+Mhada Colony,missing,2026-11-06 14:30:00,5.0,20 readings missing,fault
+Bhosari,missing,2026-11-06 17:30:00,19.25,77 readings missing,fault
+Bhumkar Nagar,limits,2026-11-06 17:45:00,0.75,999.99 to 999.99 µg/m³,fault
+Bhumkar Nagar,sunlight,2026-11-06 18:30:00,12.0,25.8 to 36.3 W/m²,fault
+Park Street Wakad,missing,2026-11-07 00:15:00,6.5,26 readings missing,fault
+Pune University,sunlight,2026-11-07 05:15:00,214.25,0 to 680.7 W/m²,fault
+Thergaon,missing,2026-11-07 15:30:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-11-07 18:45:00,35.75,24.1 to 734.8 W/m²,fault
+Mhada Colony,missing,2026-11-08 04:00:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-11-08 09:30:00,2.5,10 readings missing,fault
+Park Street Wakad,missing,2026-11-08 11:45:00,2.5,10 readings missing,fault
+Park Street Wakad,stuck,2026-11-08 14:30:00,3.75,"134.6 µg/m³, 15 times in a row",fault
+Thergaon,drift,2026-11-08 17:00:00,40.0,for about 1.7 days,fault
+Gavalinagar,missing,2026-11-08 21:00:00,4.0,16 readings missing,fault
+Hadapsar,limits,2026-11-08 21:00:00,0.5,"923.25 to 923.25 µg/m³, others at 303",probably real
+Shivajinagar,missing,2026-11-08 21:00:00,7.75,31 readings missing,fault
+Katraj Dairy,missing,2026-11-08 21:30:00,3.25,13 readings missing,fault
+Thergaon,missing,2026-11-08 21:30:00,3.25,13 readings missing,fault
+Bhumkar Nagar,limits,2026-11-08 21:45:00,0.75,"997.02 to 997.02 µg/m³, others at 531",probably real
+Hadapsar,limits,2026-11-08 21:45:00,1.25,"923.25 to 999.99 µg/m³, others at 555",probably real
+Savta Mali Nagar,missing,2026-11-08 22:15:00,5.75,23 readings missing,fault
+Bhumkar Nagar,limits,2026-11-08 22:45:00,1.0,"997.02 to 999.99 µg/m³, others at 574",probably real
+Pune University,limits,2026-11-08 22:45:00,0.75,"952.71 to 952.71 µg/m³, others at 558",probably real
+Transport Nagar,limits,2026-11-08 23:15:00,0.25,"920.19 to 920.19 µg/m³, others at 656",probably real
+Hadapsar,limits,2026-11-08 23:30:00,0.25,"999.99 to 999.99 µg/m³, others at 589",probably real
+Pune University,missing,2026-11-08 23:30:00,4.75,19 readings missing,fault
+Hadapsar,missing,2026-11-08 23:45:00,2.0,8 readings missing,fault
+Bhumkar Nagar,limits,2026-11-09 00:00:00,2.75,"999.99 to 999.99 µg/m³, others at 817",probably real
+Dhankawadi,limits,2026-11-09 00:15:00,1.0,"963.99 to 963.99 µg/m³, others at 817",probably real
+Mhada Colony,limits,2026-11-09 00:30:00,1.75,"949.33 to 987.11 µg/m³, others at 817",probably real
+Thergaon,limits,2026-11-09 00:45:00,0.75,"900 to 1000 µg/m³, others at 861",probably real
+Gavalinagar,limits,2026-11-09 01:00:00,0.75,"924.66 to 926.81 µg/m³, others at 886",probably real
+Panchawati Pashan,limits,2026-11-09 01:00:00,2.0,"913.67 to 983.9 µg/m³, others at 814",probably real
+Hadapsar,limits,2026-11-09 01:45:00,0.75,"999.99 to 999.99 µg/m³, others at 831",probably real
+Transport Nagar,limits,2026-11-09 02:00:00,1.0,"952.39 to 953.15 µg/m³, others at 794",probably real
+Hadapsar,limits,2026-11-09 02:45:00,1.0,"999.99 to 999.99 µg/m³, others at 715",probably real
+Gavalinagar,limits,2026-11-09 03:00:00,0.25,"950.74 to 950.74 µg/m³, others at 726",probably real
+Hadapsar,missing,2026-11-09 03:45:00,3.25,13 readings missing,fault
+Gavalinagar,limits,2026-11-09 04:15:00,2.25,"971.98 to 983.15 µg/m³, others at 536",probably real
+Pune University,limits,2026-11-09 04:15:00,0.25,"990.9 to 990.9 µg/m³, others at 570",probably real
+Shivajinagar,limits,2026-11-09 04:45:00,1.25,"900.27 to 904.16 µg/m³, others at 522",probably real
+Pune University,limits,2026-11-09 05:45:00,0.75,"931.38 to 931.38 µg/m³, others at 606",probably real
+Shivajinagar,missing,2026-11-09 06:00:00,2.0,8 readings missing,fault
+Mhada Colony,limits,2026-11-09 08:15:00,1.0,"959.14 to 959.14 µg/m³, others at 432",probably real
+Savta Mali Nagar,missing,2026-11-10 01:00:00,2.75,11 readings missing,fault
+Thergaon,missing,2026-11-10 04:30:00,2.25,9 readings missing,fault
+Savta Mali Nagar,missing,2026-11-10 07:00:00,2.25,9 readings missing,fault
+Savta Mali Nagar,missing,2026-11-10 10:15:00,3.5,14 readings missing,fault
+Gavalinagar,sunlight,2026-11-10 22:45:00,7.75,21.3 to 50.2 W/m²,fault
+Katraj Dairy,missing,2026-11-11 05:00:00,6.0,24 readings missing,fault
+Gavalinagar,missing,2026-11-12 03:15:00,2.25,9 readings missing,fault
+Gavalinagar,missing,2026-11-12 08:15:00,2.0,8 readings missing,fault
+Gavalinagar,missing,2026-11-12 11:45:00,2.0,8 readings missing,fault
+Gavalinagar,sunlight,2026-11-14 06:15:00,23.5,9.2 to 726.1 W/m²,fault
+Gavalinagar,missing,2026-11-14 21:45:00,3.0,12 readings missing,fault
+Gavalinagar,missing,2026-11-15 01:00:00,4.25,17 readings missing,fault
+Gavalinagar,missing,2026-11-15 05:45:00,7.0,28 readings missing,fault
+Transport Nagar,missing,2026-11-15 09:00:00,8.75,35 readings missing,fault
+Park Street Wakad,missing,2026-11-15 14:45:00,3.0,12 readings missing,fault
+Pune University,missing,2026-11-16 11:15:00,22.5,90 readings missing,fault
+Park Street Wakad,missing,2026-11-17 01:45:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-11-17 07:45:00,2.5,10 readings missing,fault
+Hadapsar,missing,2026-11-17 15:45:00,5.25,21 readings missing,fault
+Hadapsar,missing,2026-11-17 21:45:00,6.5,26 readings missing,fault
+Gavalinagar,sunlight,2026-11-18 04:45:00,0.25,102.1 to 102.1 W/m²,fault
+Hadapsar,missing,2026-11-18 04:45:00,2.25,9 readings missing,fault
+Gavalinagar,missing,2026-11-18 05:00:00,4.25,17 readings missing,fault
+Pune University,sunlight,2026-11-18 06:00:00,24.0,0 to 340.8 W/m²,fault
+Pune University,missing,2026-11-18 08:00:00,2.75,11 readings missing,fault
+Gavalinagar,missing,2026-11-18 10:15:00,2.25,9 readings missing,fault
+Pune University,missing,2026-11-18 12:45:00,2.5,10 readings missing,fault
+Gavalinagar,missing,2026-11-18 14:15:00,2.75,11 readings missing,fault
+Bhosari,missing,2026-11-18 17:15:00,3.5,14 readings missing,fault
+Transport Nagar,missing,2026-11-19 11:45:00,4.25,17 readings missing,fault
+Dhankawadi,missing,2026-11-19 14:15:00,3.25,13 readings missing,fault
+Transport Nagar,missing,2026-11-19 16:30:00,15.0,60 readings missing,fault
+Pune University,missing,2026-11-20 02:45:00,2.25,9 readings missing,fault
+Transport Nagar,missing,2026-11-20 11:45:00,7.25,29 readings missing,fault
+Pune University,missing,2026-11-20 17:15:00,2.25,9 readings missing,fault
+Gavalinagar,sunlight,2026-11-20 23:45:00,30.75,2.4 to 713.3 W/m²,fault
+Pune University,missing,2026-11-20 23:45:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-11-21 14:45:00,2.75,11 readings missing,fault
+Hadapsar,missing,2026-11-21 19:00:00,13.75,55 readings missing,fault
+Pune University,missing,2026-11-21 19:45:00,2.0,8 readings missing,fault
+Pune University,missing,2026-11-22 08:45:00,2.5,10 readings missing,fault
+Hadapsar,missing,2026-11-22 13:45:00,5.75,23 readings missing,fault
+Pune University,sunlight,2026-11-23 03:30:00,87.75,0 to 582 W/m²,fault
+Katraj Dairy,missing,2026-11-25 16:15:00,2.0,8 readings missing,fault
+Katraj Dairy,missing,2026-11-26 14:45:00,3.75,15 readings missing,fault
+Transport Nagar,missing,2026-11-26 15:45:00,19.75,79 readings missing,fault
+Pune University,sunlight,2026-11-28 03:45:00,24.25,0 to 546.4 W/m²,fault
+Pune University,sunlight,2026-11-30 04:30:00,68.5,0 to 576.9 W/m²,fault
+Hadapsar,missing,2026-11-30 20:15:00,11.25,45 readings missing,fault
+Shivajinagar,missing,2026-12-01 09:45:00,4.75,19 readings missing,fault
+Savta Mali Nagar,missing,2026-12-01 10:15:00,2.75,11 readings missing,fault
+Mhada Colony,missing,2026-12-01 11:15:00,2.5,10 readings missing,fault
+Hadapsar,missing,2026-12-01 11:30:00,4.75,19 readings missing,fault
+Panchawati Pashan,missing,2026-12-01 15:00:00,2.75,11 readings missing,fault
+Gavalinagar,sunlight,2026-12-02 03:45:00,51.0,0 to 738.1 W/m²,fault
+Bhosari,missing,2026-12-02 12:00:00,3.5,14 readings missing,fault
+Hadapsar,missing,2026-12-03 11:45:00,3.5,14 readings missing,fault
+Park Street Wakad,missing,2026-12-03 13:00:00,2.0,8 readings missing,fault
+Bhumkar Nagar,missing,2026-12-03 14:45:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-12-04 05:15:00,2.75,11 readings missing,fault
+Dhankawadi,missing,2026-12-04 09:00:00,7.5,30 readings missing,fault
+Transport Nagar,missing,2026-12-04 17:00:00,2.75,11 readings missing,fault
+Transport Nagar,missing,2026-12-04 20:15:00,20.25,81 readings missing,fault
+Bhumkar Nagar,spike,2026-12-05 02:30:00,0.25,"119.92, then 269.13, then 115.61 µg/m³",fault
+Gavalinagar,sunlight,2026-12-05 23:45:00,31.0,15.8 to 615.6 W/m²,fault
+Savta Mali Nagar,missing,2026-12-06 00:00:00,34.0,136 readings missing,fault
+Dhankawadi,missing,2026-12-07 02:30:00,8.5,34 readings missing,fault
+Thergaon,missing,2026-12-07 12:45:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-12-07 13:30:00,20.25,81 readings missing,fault
+Pune University,missing,2026-12-07 15:00:00,2.0,8 readings missing,fault
+Transport Nagar,missing,2026-12-07 16:15:00,16.0,64 readings missing,fault
+Pune University,sunlight,2026-12-07 18:30:00,84.0,0 to 531.5 W/m²,fault
+Gavalinagar,missing,2026-12-08 06:45:00,2.0,8 readings missing,fault
+Hadapsar,missing,2026-12-08 11:45:00,3.5,14 readings missing,fault
+Park Street Wakad,missing,2026-12-08 12:00:00,3.25,13 readings missing,fault
+Park Street Wakad,sunlight,2026-12-08 18:30:00,84.25,128.5 to 557.7 W/m²,fault
+Gavalinagar,sunlight,2026-12-09 04:30:00,2.25,25.9 to 38.5 W/m²,fault
+Park Street Wakad,missing,2026-12-09 13:45:00,5.0,20 readings missing,fault
+Park Street Wakad,missing,2026-12-10 12:00:00,2.0,8 readings missing,fault
+Park Street Wakad,missing,2026-12-10 14:30:00,2.5,10 readings missing,fault
+Gavalinagar,sunlight,2026-12-10 18:30:00,12.25,29.6 to 132 W/m²,fault
+Hadapsar,missing,2026-12-10 21:45:00,7.25,29 readings missing,fault
+Hadapsar,missing,2026-12-11 17:45:00,14.75,59 readings missing,fault
+Park Street Wakad,missing,2026-12-12 11:15:00,46.5,186 readings missing,fault
+Gavalinagar,sunlight,2026-12-13 19:45:00,11.0,22.4 to 94.9 W/m²,fault
+Pune University,sunlight,2026-12-14 05:15:00,25.25,0 to 573 W/m²,fault
+Park Street Wakad,sunlight,2026-12-14 18:30:00,53.5,128.6 to 536.6 W/m²,fault
+Park Street Wakad,stuck,2026-12-15 10:30:00,5.25,"122.15 µg/m³, 21 times in a row",fault
+Transport Nagar,missing,2026-12-15 14:00:00,18.25,73 readings missing,fault
+Hadapsar,missing,2026-12-16 02:45:00,4.25,17 readings missing,fault
+Park Street Wakad,stuck,2026-12-16 10:30:00,6.0,"182.29 µg/m³, 24 times in a row",fault
+Mhada Colony,missing,2026-12-16 11:00:00,3.75,15 readings missing,fault
+Mhada Colony,missing,2026-12-16 19:30:00,2.75,11 readings missing,fault
