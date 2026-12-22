@@ -1,0 +1,19 @@
+data: data/pune_2026.parquet
+label_offset_hours: 5.5      # the file says UTC; sunlight shows the times are already Indian time
+split: 2026-07-01            # settings are chosen before this day and tested after it
+window_steps: 384            # 4 days of 15-minute readings
+windows: 500                 # test windows in each half
+seed: 7
+max_false_rate: 0.02         # a setting is allowed if it flags at most 2% of untouched windows
+
+# Every setting tried, strictest first. The first one within max_false_rate is not enough: the loosest one is used.
+try:
+  stuck: [24, 20, 16, 12, 10, 8, 6]          # equal readings in a row
+  spike: [5, 4, 3, 2.5, 2, 1.7, 1.5]         # times higher than both neighbours
+  drift: [3, 2.5, 2.2, 2, 1.8, 1.6, 1.4]     # times away from the station's usual gap to its neighbours
+  clock: [0.5, 0.4, 0.3, 0.2, 0.15, 0.1, 0.05] # how much better a 5.5-hour shift must match
+
+limits:                       # 24-hour limits, India's National Ambient Air Quality Standards 2009
+  pm10: 100
+  pm25: 60
+day_needs: 64                 # readings needed (of 96) before a daily average is trusted
