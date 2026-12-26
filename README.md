@@ -1,5 +1,7 @@
 # Dust sensor detective
 
+> **Which dust sensor is lying?** 1,420 problems in a year of real readings, and the clock label was wrong too.
+
 [![tests](https://github.com/harshpaswanpro/dust-sensor-detective/actions/workflows/ci.yml/badge.svg)](https://github.com/harshpaswanpro/dust-sensor-detective/actions/workflows/ci.yml)
 
 A dust monitoring dashboard is only as good as its sensors. This project finds the faulty ones in a year of real readings from Pune, logs each problem, and **measures how many faults it misses**.
@@ -103,3 +105,5 @@ GitHub runs the code checks, the tests and the full build on Python 3.11 and 3.1
 ## Credit
 
 Readings: Central Pollution Control Board, through [india-cpcb-aqi](https://github.com/Vonter/india-cpcb-aqi) by Vonter, under the Open Database License. The code is under the MIT License.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
